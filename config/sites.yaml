@@ -53,14 +53,14 @@ sites:
   # ============================================================================
   - id: upsc_active
     name: "UPSC Active Examinations"
-    url: "https://upsc.gov.in/examinations/active-examinations"
+    url: "https://www.upsc.gov.in/examination-calendar/"
     mode: http
     container_selector: ".view-content, main"
     item_selector: "tr, .views-row, li"
 
   - id: upsc_recruitment
     name: "UPSC Direct Recruitment"
-    url: "https://upsc.gov.in/recruitment/recruitment-advertisement"
+    url: "https://www.upsc.gov.in/advertisements/"
     mode: http
     container_selector: ".view-content, main"
 
