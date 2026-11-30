@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-11-30 19:46:38 UTC | Showing latest 150 entries._
+_Last updated: 2026-11-30 20:34:24 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-lucknow-recruitment-2027-professor-associate-professor-3086106) | - | New | 2026-11-30 20:34:23 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zilla-parishad-dharashiv-contractual-ad-hoc-medical-recruitment-2026-3086102) | - | New | 2026-11-30 20:34:23 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/union-bank-of-india-chief-risk-officer-cro-recruitment-2026-3086104) | - | New | 2026-11-30 20:34:23 UTC |
 | `rojgarresult_latest` | [UPSSSC Lower PCS 10+2 Online Form 2026 for 1784 Post](https://rojgarresult.com/upsssc-lower-pcs-inter-2026/) | - | New | 2026-11-30 19:46:37 UTC |
 | `rojgarresult_latest` | [SBI SCO Rajbhasha Adhikari Online Form 2026](https://rojgarresult.com/sbi-sco-rajbhasha-adhikar-2026/) | - | New | 2026-11-30 19:46:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-lucknow-recruitment-2027-junior-assistant-junior-engineer-3086098) | - | New | 2026-11-30 19:46:37 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-11-30 19:46:38 UTC | Showing latest 150 entries._
 | `sarkariresult_latest` | [Bihar SSC BSSC Stenographer Online Form 2016](https://www.sarkariresult.com/page/bsscstenographer/) | - | New | 2026-11-30 17:31:32 UTC |
 | `sarkariresult_latest` | [State Bank SBI Specialist Officer SO Online Form 2016](https://www.sarkariresult.com/page/sbiso2016/) | - | New | 2026-11-30 17:31:32 UTC |
 | `sarkariresult_latest` | [UPSSSC Tubewell Mistry Online Form 2016](https://www.sarkariresult.com/upsssc/tubewell/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [Samajwadi Free Smart Phone Online Form 2016](https://www.sarkariresult.com/page/samajwadisp/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [UPPCL Assistant Engineer, Junior Engineer, TG II Online Form 2016](https://www.sarkariresult.com/page/uppclaejetgii/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [UKPSC Uttrakhand PCS Pre Online Form 2016](https://www.sarkariresult.com/page/ukpcspre2016/) | - | New | 2026-11-30 17:31:32 UTC |
