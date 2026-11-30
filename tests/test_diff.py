@@ -118,5 +118,6 @@ def test_parse_and_diff_new_and_updated(tmp_path: Path) -> None:
 
 def test_sites_yaml_loads_cleanly() -> None:
     sites = load_sites(Path("config/sites.yaml"))
-    assert len(sites) >= 15
+    assert len(sites) >= 100
+    assert len({s.id for s in sites}) == len(sites)
     assert all(s.url.startswith("https://") for s in sites)

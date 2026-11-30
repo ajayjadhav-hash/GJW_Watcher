@@ -4,7 +4,13 @@ on:
   schedule:
     # Runs roughly every 5-15 minutes on GitHub's free runners
     - cron: "*/5 * * * *"
-  workflow_dispatch: # Allows manual trigger from the Actions tab
+  workflow_dispatch:
+    inputs:
+      test_notify:
+        description: "Send a test Telegram & Email alert without scraping"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -30,7 +36,23 @@ jobs:
           pip install -e ".[playwright]"
           playwright install chromium --with-deps
 
+      - name: Send test notification (if requested)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.test_notify == true }}
+        env:
+          TELEGRAM_ENABLED: ${{ vars.TELEGRAM_ENABLED || 'true' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          EMAIL_ENABLED: ${{ vars.EMAIL_ENABLED || 'false' }}
+          SMTP_HOST: smtp.gmail.com
+          SMTP_PORT: "587"
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: |
+          gjw-watcher test-notify
+
       - name: Run vacancy check
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test_notify == true) }}
         env:
           TELEGRAM_ENABLED: ${{ vars.TELEGRAM_ENABLED || 'true' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -45,6 +67,7 @@ jobs:
           gjw-watcher check-once
 
       - name: Commit updated database and vacancy log
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test_notify == true) }}
         run: |
           git config user.name "gjw-watcher-bot"
           git config user.email "actions@github.com"

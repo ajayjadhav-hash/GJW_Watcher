@@ -1,19 +1,56 @@
 # ==============================================================================
-# GJW_Watcher — Government & PSU Recruitment Portals Configuration
+# GJW_Watcher — 100+ Government, PSU, State PSC & Fast Job Portals
 # ==============================================================================
-# How to add a new site:
-#   - id: unique_slug (no spaces)
-#   - name: "Display Name"
-#   - url: "https://..."
-#   - mode: http (fast, default) | playwright (for JS-rendered SPAs) | rss
-#   - verify_ssl: true (set false only if a .gov.in site has broken SSL chain)
-#   - container_selector: optional CSS selector to narrow down the job section
-#   - item_selector: optional CSS selector for each job row/card
+# How to add/disable a site:
+#   - Set enabled: false to pause any portal without deleting it.
 #   - keywords_include: []  (empty = notify on ALL postings)
 # ==============================================================================
 
 sites:
-  # --- Central Government Commissions & Boards ---
+  # ============================================================================
+  # 1. FAST JOB AGGREGATORS & EMPLOYMENT NEWS (Fastest consolidated updates)
+  # ============================================================================
+  - id: freejobalert_govt
+    name: "FreeJobAlert Latest Govt Jobs"
+    url: "https://www.freejobalert.com/latest-notifications/"
+    mode: http
+    container_selector: "main, .entry-content, table"
+
+  - id: sarkariresult_latest
+    name: "SarkariResult Latest Jobs"
+    url: "https://www.sarkariresult.com/latestjob/"
+    mode: http
+    container_selector: "#post, main, table"
+
+  - id: indgovtjobs_latest
+    name: "IndGovtJobs Latest Notifications"
+    url: "https://www.indgovtjobs.in/2015/10/Government-Jobs.html"
+    mode: http
+    container_selector: "main, .post-body, table"
+
+  - id: rojgarresult_latest
+    name: "RojgarResult Latest Jobs"
+    url: "https://www.rojgarresult.com/"
+    mode: http
+    container_selector: "main, table, .content"
+
+  - id: employmentnews_gov
+    name: "Employment News (Govt of India)"
+    url: "https://employmentnews.gov.in/NewEmp/Home.aspx"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, form, table"
+
+  - id: ncs_gov_jobs
+    name: "National Career Service (NCS)"
+    url: "https://www.ncs.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, .content"
+
+  # ============================================================================
+  # 2. CENTRAL GOVERNMENT COMMISSIONS, BOARDS & MINISTRIES
+  # ============================================================================
   - id: upsc_active
     name: "UPSC Active Examinations"
     url: "https://upsc.gov.in/examinations/active-examinations"
@@ -21,26 +58,256 @@ sites:
     container_selector: ".view-content, main"
     item_selector: "tr, .views-row, li"
 
+  - id: upsc_recruitment
+    name: "UPSC Direct Recruitment"
+    url: "https://upsc.gov.in/recruitment/recruitment-advertisement"
+    mode: http
+    container_selector: ".view-content, main"
+
   - id: ssc_notices
     name: "SSC Latest Notices"
     url: "https://ssc.gov.in/home/notice-board"
     mode: playwright
     container_selector: "main, .notice-board, table"
 
+  - id: epfo_recruitments
+    name: "EPFO Recruitment"
+    url: "https://www.epfindia.gov.in/site_en/Recruitments.php"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: esic_recruitments
+    name: "ESIC Recruitment"
+    url: "https://www.esic.gov.in/recruitments"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: indiapost_recruitments
+    name: "India Post Recruitment"
+    url: "https://www.indiapost.gov.in/VAS/Pages/Content/Recruitments.aspx"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: fci_recruitment
+    name: "Food Corporation of India (FCI)"
+    url: "https://fci.gov.in/personnel-adv.php"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: nhai_vacancies
+    name: "NHAI Vacancies"
+    url: "https://nhai.gov.in/vacancies.htm"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: aai_careers
+    name: "Airports Authority of India (AAI)"
+    url: "https://www.aai.aero/en/careers/recruitment"
+    mode: http
+    container_selector: "main, .view-content, table"
+
+  - id: dmrc_careers
+    name: "Delhi Metro (DMRC) Careers"
+    url: "https://www.delhimetrorail.com/pages/en/careers"
+    mode: http
+    container_selector: "main, table, .content"
+
+  - id: nta_exams
+    name: "NTA Latest Examinations"
+    url: "https://www.nta.ac.in/NoticeBoardArchive"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: kvs_announcements
+    name: "Kendriya Vidyalaya Sangathan (KVS)"
+    url: "https://kvsangathan.nic.in/en/announcement/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: nvs_recruitment
+    name: "Navodaya Vidyalaya Samiti (NVS)"
+    url: "https://navodaya.gov.in/nvs/en/Recruitment/Notification-Vacancies/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: sci_recruitments
+    name: "Supreme Court of India Recruitment"
+    url: "https://www.sci.gov.in/recruitments/"
+    mode: http
+    container_selector: "main, table, .content"
+
+  - id: cag_recruitment
+    name: "CAG India Recruitment"
+    url: "https://cag.gov.in/en/recruitment-notices"
+    mode: http
+    container_selector: "main, table, .content"
+
+  # ============================================================================
+  # 3. RAILWAYS (RRBs & Railway PSUs)
+  # ============================================================================
   - id: rrb_cdg
-    name: "RRB Chandigarh (Centralised Notifications)"
+    name: "RRB Chandigarh"
     url: "https://www.rrbcdg.gov.in/"
     mode: http
     verify_ssl: false
     container_selector: "main, .content, table"
 
+  - id: rrb_mumbai
+    name: "RRB Mumbai"
+    url: "https://www.rrbmumbai.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: rrb_prayagraj
+    name: "RRB Prayagraj (Allahabad)"
+    url: "https://www.rrbald.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: rrb_kolkata
+    name: "RRB Kolkata"
+    url: "https://www.rrbkolkata.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: rrb_chennai
+    name: "RRB Chennai"
+    url: "https://www.rrbchennai.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: rrb_secunderabad
+    name: "RRB Secunderabad"
+    url: "https://rrbsecunderabad.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: rrb_bhopal
+    name: "RRB Bhopal"
+    url: "https://rrbbhopal.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: rrb_patna
+    name: "RRB Patna"
+    url: "https://www.rrbpatna.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: rrb_bengaluru
+    name: "RRB Bengaluru"
+    url: "https://www.rrbbnc.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: rrb_ahmedabad
+    name: "RRB Ahmedabad"
+    url: "https://www.rrbahmedabad.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  # ============================================================================
+  # 4. BANKING, FINANCE & INSURANCE
+  # ============================================================================
   - id: ibps_recruitments
     name: "IBPS Recruitment"
     url: "https://www.ibps.in/career/"
     mode: http
     container_selector: "main, .entry-content, article"
 
-  # --- Defence & Space Research ---
+  - id: sbi_careers
+    name: "State Bank of India (SBI) Careers"
+    url: "https://sbi.co.in/web/careers/current-openings"
+    mode: http
+    container_selector: "main, .current-openings, table"
+
+  - id: rbi_opportunities
+    name: "Reserve Bank of India (RBI) Opportunities"
+    url: "https://opportunities.rbi.org.in/Scripts/vacancies.aspx"
+    mode: http
+    verify_ssl: false
+    container_selector: "form, table, .tablebg"
+
+  - id: nabard_careers
+    name: "NABARD Career Notices"
+    url: "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: sebi_careers
+    name: "SEBI Careers"
+    url: "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: sidbi_careers
+    name: "SIDBI Careers"
+    url: "https://www.sidbi.in/en/careers"
+    mode: http
+    container_selector: "main, table, .content"
+
+  - id: lic_careers
+    name: "LIC India Careers"
+    url: "https://licindia.in/web/guest/careers"
+    mode: http
+    container_selector: "main, table, .content"
+
+  - id: niacl_recruitment
+    name: "New India Assurance (NIACL) Recruitment"
+    url: "https://www.newindia.co.in/portal/readMore/Recruitment"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: nicl_recruitment
+    name: "National Insurance (NICL) Recruitment"
+    url: "https://nationalinsurance.nic.co.in/en/about-us/recruitment"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: uiic_recruitment
+    name: "United India Insurance (UIIC) Recruitment"
+    url: "https://uiic.co.in/en/about-us/recruitment"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: bob_careers
+    name: "Bank of Baroda Careers"
+    url: "https://www.bankofbaroda.in/career/current-opportunities"
+    mode: http
+    container_selector: "main, .content, table"
+
+  - id: pnb_recruitment
+    name: "Punjab National Bank (PNB) Recruitment"
+    url: "https://www.pnbindia.in/Recruitments.aspx"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  # ============================================================================
+  # 5. DEFENCE, SPACE, ATOMIC & SCIENTIFIC RESEARCH
+  # ============================================================================
   - id: isro_careers
     name: "ISRO Careers"
     url: "https://www.isro.gov.in/Careers.html"
@@ -53,6 +320,13 @@ sites:
     mode: http
     container_selector: "main, .view-content, table"
 
+  - id: drdo_rac
+    name: "DRDO RAC (Scientist Recruitment)"
+    url: "https://rac.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
   - id: barc_recruitments
     name: "BARC Recruitment"
     url: "https://recruit.barc.gov.in/barcrecruit/"
@@ -60,7 +334,93 @@ sites:
     verify_ssl: false
     container_selector: "main, table, .content"
 
-  # --- Maharatna & Navratna PSUs ---
+  - id: csir_jobs
+    name: "CSIR Recruitment"
+    url: "https://www.csir.res.in/career-opportunities/recruitment"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: icmr_jobs
+    name: "ICMR Career Opportunities"
+    url: "https://www.icmr.gov.in/career-opportunity"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: icar_asrb
+    name: "ICAR ASRB Vacancies"
+    url: "https://www.asrb.org.in/vacancies"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: aiims_exams
+    name: "AIIMS New Delhi Recruitment"
+    url: "https://www.aiims.edu/index.php?option=com_content&view=article&id=1336&Itemid=485"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: indian_army
+    name: "Join Indian Army"
+    url: "https://joinindianarmy.nic.in/latest-news.htm"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: indian_navy
+    name: "Join Indian Navy"
+    url: "https://www.joinindiannavy.gov.in/en/page/officer-entry.html"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: indian_airforce
+    name: "Indian Air Force (Agniveer / AFCAT)"
+    url: "https://afcat.cdac.in/AFCAT/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: coast_guard
+    name: "Indian Coast Guard Recruitment"
+    url: "https://joinindiancoastguard.cdac.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: bsf_recruitment
+    name: "BSF Recruitment"
+    url: "https://rectt.bsf.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: crpf_recruitment
+    name: "CRPF Recruitment"
+    url: "https://rect.crpf.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: cisf_recruitment
+    name: "CISF Recruitment"
+    url: "https://cisfrectt.cisf.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: itbp_recruitment
+    name: "ITBP Recruitment"
+    url: "https://recruitment.itbpolice.nic.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  # ============================================================================
+  # 6. MAHARATNA, NAVRATNA & MINIRATNA PSUs
+  # ============================================================================
   - id: ongc_careers
     name: "ONGC Recruitment"
     url: "https://ongcindia.com/web/eng/career/recruitment-notices"
@@ -110,6 +470,27 @@ sites:
     mode: http
     container_selector: "main, table, .entry-content"
 
+  - id: bpcl_careers
+    name: "BPCL Careers"
+    url: "https://www.bharatpetroleum.in/careers/current-openings.aspx"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: hpcl_careers
+    name: "HPCL Careers"
+    url: "https://www.hindustanpetroleum.com/careers"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: oil_india_careers
+    name: "Oil India Limited (OIL) Careers"
+    url: "https://www.oil-india.com/Current_opennew.aspx"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
   - id: bel_careers
     name: "Bharat Electronics (BEL) Recruitment"
     url: "https://bel-india.in/careers/"
@@ -128,3 +509,377 @@ sites:
     mode: http
     verify_ssl: false
     container_selector: "form, table, .content"
+
+  - id: rec_careers
+    name: "REC Limited Careers"
+    url: "https://recindia.nic.in/careers"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: pfc_careers
+    name: "Power Finance Corporation (PFC) Careers"
+    url: "https://www.pfcindia.com/Home/VS/38"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: eil_careers
+    name: "Engineers India Limited (EIL)"
+    url: "https://recruitment.eil.co.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: nbcc_careers
+    name: "NBCC (India) Limited Careers"
+    url: "https://www.nbccindia.in/web/en/career"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: nmdc_careers
+    name: "NMDC Careers"
+    url: "https://www.nmdc.co.in/careers"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: nalco_careers
+    name: "NALCO Careers"
+    url: "https://nalcoindia.com/career/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: vizagsteel_careers
+    name: "RINL (Vizag Steel) Careers"
+    url: "https://www.vizagsteel.com/myindex.asp?tm=9&url=code/tenders/jobportal.asp"
+    mode: http
+    verify_ssl: false
+    container_selector: "body"
+
+  - id: nlc_careers
+    name: "NLC India Careers"
+    url: "https://www.nlcindia.in/new_website/careers/CAREER.htm"
+    mode: http
+    verify_ssl: false
+    container_selector: "body"
+
+  - id: nhpc_careers
+    name: "NHPC Careers"
+    url: "https://www.nhpcindia.com/welcome/career"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: sjvn_careers
+    name: "SJVN Limited Careers"
+    url: "https://sjvn.nic.in/current-jobs/10"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: mdl_careers
+    name: "Mazagon Dock (MDL) Careers"
+    url: "https://mazagondock.in/Career-Non-Executive"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: grse_careers
+    name: "Garden Reach Shipbuilders (GRSE)"
+    url: "https://grse.in/careers/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: cochinshipyard_careers
+    name: "Cochin Shipyard (CSL) Careers"
+    url: "https://cochinshipyard.in/career"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: bdl_careers
+    name: "Bharat Dynamics (BDL) Careers"
+    url: "https://bdl-india.in/recruitment"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: beml_careers
+    name: "BEML Limited Careers"
+    url: "https://www.bemlindia.in/current-openings/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: rites_careers
+    name: "RITES Limited Careers"
+    url: "https://www.rites.com/Career"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: ircon_careers
+    name: "IRCON International Careers"
+    url: "https://www.ircon.org/index.php?option=com_content&view=article&id=42&Itemid=491&lang=en"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: rvnl_careers
+    name: "RVNL Careers"
+    url: "https://rvnl.org/career"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: dfccil_careers
+    name: "DFCCIL Careers"
+    url: "https://dfccil.com/Home/ActiveCareer"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: conCor_careers
+    name: "CONCOR Careers"
+    url: "https://concorindia.co.in/hr.asp"
+    mode: http
+    verify_ssl: false
+    container_selector: "body"
+
+  - id: irctc_careers
+    name: "IRCTC Careers"
+    url: "https://www.irctc.com/recruitment.html"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: railtel_careers
+    name: "RailTel Careers"
+    url: "https://www.railtelindia.com/careers.html"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: bsnl_recruitment
+    name: "BSNL Recruitment"
+    url: "https://www.bsnl.co.in/opencms/bsnl/BSNL/about_us/hrd/recruitments.html"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: cdac_careers
+    name: "C-DAC Careers"
+    url: "https://www.cdac.in/index.aspx?id=ca_current_job_opportunities"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: ecil_careers
+    name: "ECIL Careers"
+    url: "https://www.ecil.co.in/jobs.html"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: nfl_careers
+    name: "National Fertilizers (NFL) Careers"
+    url: "https://www.nationalfertilizers.com/career/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: rcf_careers
+    name: "RCF Limited Careers"
+    url: "https://www.rcfltd.com/hr/recruitment"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: wapcos_careers
+    name: "WAPCOS Careers"
+    url: "https://www.wapcos.co.in/careers.aspx"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: mecon_careers
+    name: "MECON Limited Careers"
+    url: "https://www.meconlimited.co.in/Career.aspx"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  # ============================================================================
+  # 7. STATE PSCs & STATE GOVERNMENT RECRUITMENT BOARDS
+  # ============================================================================
+  - id: mpsc_maharashtra
+    name: "MPSC (Maharashtra PSC)"
+    url: "https://mpsc.gov.in/adv_notification"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: uppsc_up
+    name: "UPPSC (Uttar Pradesh PSC)"
+    url: "https://uppsc.up.nic.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: upsssc_up
+    name: "UPSSSC (UP Subordinate Services)"
+    url: "https://upsssc.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: bpsc_bihar
+    name: "BPSC (Bihar PSC)"
+    url: "https://www.bpsc.bih.nic.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "body"
+
+  - id: rpsc_rajasthan
+    name: "RPSC (Rajasthan PSC)"
+    url: "https://rpsc.rajasthan.gov.in/advertisements"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: rsmssb_rajasthan
+    name: "RSSB / RSMSSB Rajasthan"
+    url: "https://rsmssb.rajasthan.gov.in/page?menuName=Home"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: mppsc_mp
+    name: "MPPSC (Madhya Pradesh PSC)"
+    url: "https://mppsc.mp.gov.in/Advertisement"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: mpesb_vyapam
+    name: "MPESB (MP Employees Selection Board)"
+    url: "https://esb.mp.gov.in/e_default.html"
+    mode: http
+    verify_ssl: false
+    container_selector: "body"
+
+  - id: gpsc_gujarat
+    name: "GPSC (Gujarat PSC)"
+    url: "https://gpsc.gujarat.gov.in/Advertisements"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: kpsc_karnataka
+    name: "KPSC (Karnataka PSC)"
+    url: "https://kpsc.kar.nic.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "body"
+
+  - id: tnpsc_tamilnadu
+    name: "TNPSC (Tamil Nadu PSC)"
+    url: "https://www.tnpsc.gov.in/English/notifications.aspx"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: wbpsc_westbengal
+    name: "WBPSC (West Bengal PSC)"
+    url: "https://psc.wb.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: opsc_odisha
+    name: "OPSC (Odisha PSC)"
+    url: "https://www.opsc.gov.in/Public/OPSC/Default.aspx"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: ppsc_punjab
+    name: "PPSC (Punjab PSC)"
+    url: "https://www.ppsc.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: hpsc_haryana
+    name: "HPSC (Haryana PSC)"
+    url: "https://hpsc.gov.in/en-us/Instructions"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: hssc_haryana
+    name: "HSSC (Haryana Staff Selection)"
+    url: "https://hssc.gov.in/Advertisements"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: ukpsc_uttarakhand
+    name: "UKPSC (Uttarakhand PSC)"
+    url: "https://psc.uk.gov.in/candidate-corner/recruitment"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: jpsc_jharkhand
+    name: "JPSC (Jharkhand PSC)"
+    url: "https://www.jpsc.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: cgpsc_chhattisgarh
+    name: "CGPSC (Chhattisgarh PSC)"
+    url: "https://psc.cg.gov.in/htm/Advertisement.htm"
+    mode: http
+    verify_ssl: false
+    container_selector: "body"
+
+  - id: appsc_andhra
+    name: "APPSC (Andhra Pradesh PSC)"
+    url: "https://psc.ap.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: tspsc_telangana
+    name: "TGPSC / TSPSC (Telangana PSC)"
+    url: "https://www.tspsc.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: keralapsc_kerala
+    name: "Kerala PSC"
+    url: "https://www.keralapsc.gov.in/notifications"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  - id: apsc_assam
+    name: "APSC (Assam PSC)"
+    url: "https://apsc.nic.in/advt_new.asp"
+    mode: http
+    verify_ssl: false
+    container_selector: "body"
+
+  - id: dsssb_delhi
+    name: "DSSSB (Delhi Subordinate Services)"
+    url: "https://dsssb.delhi.gov.in/latest-updates"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
