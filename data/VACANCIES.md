@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-11-30 20:34:24 UTC | Showing latest 150 entries._
+_Last updated: 2026-11-30 23:46:55 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/abvims-project-associate-pa-level-1-recruitment-2026-3086108) | - | New | 2026-11-30 23:46:53 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-lucknow-recruitment-2027-professor-associate-professor-3086106) | - | New | 2026-11-30 20:34:23 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zilla-parishad-dharashiv-contractual-ad-hoc-medical-recruitment-2026-3086102) | - | New | 2026-11-30 20:34:23 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/union-bank-of-india-chief-risk-officer-cro-recruitment-2026-3086104) | - | New | 2026-11-30 20:34:23 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-11-30 20:34:24 UTC | Showing latest 150 entries._
 | `sarkariresult_latest` | [India Post DOP Officer Scale II & III Online Form 2016](https://www.sarkariresult.com/page/indiapostbank/) | - | New | 2026-11-30 17:31:32 UTC |
 | `sarkariresult_latest` | [Bihar SSC BSSC Stenographer Online Form 2016](https://www.sarkariresult.com/page/bsscstenographer/) | - | New | 2026-11-30 17:31:32 UTC |
 | `sarkariresult_latest` | [State Bank SBI Specialist Officer SO Online Form 2016](https://www.sarkariresult.com/page/sbiso2016/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [UPSSSC Tubewell Mistry Online Form 2016](https://www.sarkariresult.com/upsssc/tubewell/) | - | New | 2026-11-30 17:31:32 UTC |
