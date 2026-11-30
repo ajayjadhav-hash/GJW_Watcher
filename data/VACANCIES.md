@@ -1,156 +1,156 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-11-30 15:33:21 UTC | Showing latest 150 entries._
+_Last updated: 2026-11-30 16:21:13 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 06/08/2025](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-06082025) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 30/08/2025](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30082025) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 15/09/2025](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-15092025) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 15/10/2025](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-15102025) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 30/10/2025](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30102025) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 28/11/2025](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-28112025) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 15/12/2025](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-15122025) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 30/12/2025](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30122025) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 31/12/2025](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-31122025) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 28/02/2026](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-28022026) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 31/03/2026](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-31032026) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 30/04/2026](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30042026) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 30/05/2026](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30052026) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 30/06/2026](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30062026) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 30/07/2026](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30072026) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 31/08/2026](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-31082026) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 30/09/2026](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30092026) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 30/10/2026](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30102026) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 16/11/2026](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16112026) | - | New | 2026-11-30 15:33:21 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 30/11/2026](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Usage Terms & Conditions](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=wmpmoV8VNcfB9LTvZnxjTQ==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Admin Login](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=KzBCsCQK20H291Qnco6XQQ==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Compendium of Rules](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=pTtU/G7hEmVXGcUkAiuZ7w==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Guidelines](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=0N53d1i7tfJf7KwRwKDmrQ==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Query Management](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=i9KklT7VC9I9ILDYRGFMIw==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Attestation & Bio Data Form](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=M4ZLp2jMx/L7RLr5Gfi2Eg==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Previous Question Papers](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=p/5qRxj7CZtpXYhZHF7BXQ==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Examination Syllabus](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=5b9HSNplj2JDUafP+k7rrg==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Recruitment Calendar](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Important Orders](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=YKexCPR49yZO+vEFwWPfqw==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Transparency & Objectivity](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=jWDzPJrrf4pbXjUrVhA7Hg==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Results](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=8ucZZ0qxTEidPUFJsbJ1Eg==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Download Admission Certificate](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=VO/uz97buK3DBoFIVkTEOw==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Rejection Notice](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=8zxSBRLoU4YlFzqaEDuEzw==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Notifications](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=iQvy8ONZ1XeCyxFZaY2SfA==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Advertisements](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=MeNGKau42B9VX4Nn6oZfXA==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Promotion & Disciplinary Concurrence](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=ceZ+Ypzg+98CELADuFd1+A==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Gallery](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=cQWKEqBEZS/tGyyfGEmUmQ==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Disclosure under RTI](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=nkxtdUj0BOe7IxfrqxC4zg==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [RTI Orders](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=C9b2YKMBT/uqqeRzU3B22A==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Tender & Quotations](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=76rzs1T2iPxQRYQOERbtOw==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Reforms](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=RiFLvYbyp07MVRoKL3JIZQ==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Annual Reports](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=DsC2EFZDHOOapk1zszxW4g==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [OPSC Manuals](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=QGSYOhVycdG8MB9e3LwfNw==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Commission & Incumbency Chart](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=ZJj9IBSdU7Y1yw0WvPyFPw==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [History](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=I0jx/qnIfpDzp3A4zF0pIA==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Organization](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=iX15FIimS2kdSaubf20GkA==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Role and Functions](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=zqgWslpNeByhDG0TU53nHw==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Vision & Mission](https://www.opsc.gov.in/Public/Pages/View_Content.aspx?id=2UwI/bnoe0Bk6sAjqEVqwQ==) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Apply Online](https://opscechayan.in/) | - | New | 2026-11-30 15:33:21 UTC |
-| `opsc_odisha` | [Screen Reader](https://www.opsc.gov.in/Public/Pages/screen-reader-access.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `uppsc_up` | [{{'RTIOnline_HM' / translate }}](https://rtionline.gov.in/) | - | New | 2026-11-30 15:33:21 UTC |
-| `uppsc_up` | [{{'ContactUs_HG' / translate }}](https://uppsc.up.nic.in/FooterPages/AnyProblemReport.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [TReDS पंजीकरण विवरण 185 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/TReDSRegistrationMECON.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [जीएसटी पंजीकरण विवरण 57 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/GST_reg_details.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [ईपीएफ योजना 1952 के तहत फॉर्म 5ए का सार 64 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/ExtractofForm5A_16Oct25.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [खरीद का प्रक्षेपण 2020-2025 170 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/MECON_Projection_OF_Procurement.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [राष्ट्रीय सूचना विज्ञान केन्द्र](http://www.nic.in/) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [भारत सरकार वेब निर्देशिका](http://goidirectory.nic.in/index.php) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [इस्पात मंत्रालय](http://steel.gov.in/) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [भारत में स्पेशलिटी स्टील के लिए पीएलआई योजना - वेब पोर्टल](http://plimos.meconlimited.co.in) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [Empanelment Status 352 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/Empanelment_Status_of_Bidders_for_Civil_StructuralWorks.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [Banned/Suspended Vendor(s) 695 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/Format_List_of_Suspended_Agencies.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [Pay Online](https://crm.digikhata.com/meconltd/) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [Vendor Feedback](https://www.meconlimited.co.in/feedbackvendor.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [विधेयक घड़ी](https://vss.meconlimited.co.in:9443/) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [विक्रेता पंजीकरण](https://www.meconlimited.co.in/Vendor_Registration.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [निरीक्षण के लिए कॉल करें](https://meconinfo.co.in/insp/login.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [Help](https://www.meconlimited.co.in/Help.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [साइटमैप](https://www.meconlimited.co.in/site_map.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [संबंधित साइटों के लिंक](https://www.meconlimited.co.in/Link_related.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [Website Policies](https://www.meconlimited.co.in/WebsitePolicies.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [विवरणिका](https://www.meconlimited.co.in/Brochure_Details.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [अस्पतालों](https://www.meconlimited.co.in/Hospital.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [समाचार-पत्रोंवाली पाठशाला](https://www.meconlimited.co.in/News_room.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [वीडियो गैलरी](https://www.meconlimited.co.in/Video_Newgallery.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [चित्र प्रदर्शनी](https://www.meconlimited.co.in/Album.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [Ex-Employee Portal](https://meconinfo.co.in/ExEmp/) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [प्रोजेक्ट फीडबैक (सीएसएम) फॉर्म 162 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/F-02-CommonCSM.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [साइट दर्ज़ा फार्म](https://www.meconlimited.co.in/site_rating.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [प्रतिक्रिया फॉर्म](https://www.meconlimited.co.in/feedback.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [संपर्क स्थान](https://www.meconlimited.co.in/contactus.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [हमसे संपर्क करें](https://www.meconlimited.co.in/contact.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [गतिविधियों किया](https://www.meconlimited.co.in/activities_carried_out.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [वीडियो गैलरी](https://www.meconlimited.co.in/csr_video_gallery.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [चित्र प्रदर्शनी](https://www.meconlimited.co.in/csr_album.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [गतिविधियों की योजना बनाई](https://www.meconlimited.co.in/csr_activities_planned.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सीएसआर नीति 2021 51 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/CSR_Policy_MECON_JULY2021.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सीएसआर नीति 2014 154 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/CSR_Policy.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [नोडल अधिकारी](https://www.meconlimited.co.in/csr_nodal_officers.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [बोर्ड स्तरीय सीएसआर समिति](https://www.meconlimited.co.in/Board_level_comitte_csr.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [राष्ट्रीय सीएसआर पुरस्कार 2018](https://www.meconlimited.co.in/ncsra.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [ऑनलाइन प्रस्ताव करें](http://meconinfo.co.in/csr/login.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सीएसआर](https://www.meconlimited.co.in/csr.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [प्रणालीगत सुधार और अच्छे आचरण का सुझाव 327 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/VigSystemicImprovement.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [वीडियो गैलरी](https://www.meconlimited.co.in/vigilance_video_gallery.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [फोटो गैलरी](https://www.meconlimited.co.in/vigi_album.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सम्पर्क करने का विवरण](https://www.meconlimited.co.in/vigillance_contact_details.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [जनहित पर संकल्प 523 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/PIDPI.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [शिकायत दर्ज कराओ](http://orclsvr.meconinfo.co.in/ords/f?p=188:1) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [आज्ञाकारी हैंडलिंग नीति 1295 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/CompHandPolicy_20may2024.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [पारदर्शिता और सत्यनिष्ठा समझौते](https://www.meconlimited.co.in/vigilance_transperancy.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [आईएसओ प्रमाण पत्र](https://www.meconlimited.co.in/vigillance_ISO.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [संगठन की संरचना](https://www.meconlimited.co.in/vigilance_organisation.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सीवीसी नियमावली 2026 116460 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/MECON_Vigilance_Manual_2026.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सीवीसी नियमावली 2021 7390 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/MECON_Vigilance_Manual_2021.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [मेकॉन सतर्कता नियमावली 2024 44874 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/MECON_Vigilance_Manual_2024.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सीवीसी परिपत्रों की पुस्तिका](https://www.meconlimited.co.in/Handbook1.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सीवीसी परिपत्रों एवं दिशा-निर्देशों की पुस्तिका](https://www.meconlimited.co.in/Disclaimer.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सतर्कता गुणवत्ता नीति](https://www.meconlimited.co.in/vigillance_quality_policy.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [मुख्य सतर्कता अधिकारी के बारे में](https://www.meconlimited.co.in/About_CVO.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सतर्कता के बारे में 91 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/ABTVIG.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सतर्कता](https://www.meconlimited.co.in/vigilance.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [कला, खेल और संस्कृति](https://www.meconlimited.co.in/arts.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सुविधाएं @मेकॉन](https://www.meconlimited.co.in/Township.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [कार्य संस्कृति के बारे में](https://www.meconlimited.co.in/work_culture.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [मानव संसाधन विकास @ मेकॉन](https://www.meconlimited.co.in/hrdmecon.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [कैरियर के विकास के MECON](https://www.meconlimited.co.in/career_growth.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [कैरियर के अवसर](http://careers.meconlimited.co.in) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [भर्ती प्रक्रिया](https://www.meconlimited.co.in/Recruitment_process.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [करियर](https://www.meconlimited.co.in/career.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [Vendor Empanelment 352 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/Empanelment_Status_of_Bidders_for_Civil_ StructuralWorks.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [Active - Tender Wizard](https://www.meconlimited.co.in/active_tenderwizard.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [खरीद स्थिति](https://www.meconlimited.co.in/epc_procurement.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [केन्द्रीय सार्वजनिक खरीद पोर्टल में सक्रिय निविदा](http://eprocure.gov.in/cppp/tendersearch/byJWFNRUNPTiBMaW1pdGVkYnklYm51bGxieSVjc2VsZWN0YnklZG51bGxieSVldGVuZGVy) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [निविदाओं](https://www.meconlimited.co.in/active_tender.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [पेटेंट, प्रकाशन और व्यावसायीकरण](https://www.meconlimited.co.in/patents.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [प्रमुख प्रोजेक्ट](https://www.meconlimited.co.in/major_projects.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [अनुसंधान एवं विकास सुविधाएं](https://www.meconlimited.co.in/facilitiesRnd.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [विशेषज्ञता क्षेत्र](https://www.meconlimited.co.in/field.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [अनुसंधान और विकास के बारे में](https://www.meconlimited.co.in/AboutRnD.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [अनुसंधान एवं विकास](https://www.meconlimited.co.in/research_development.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [सामरिक परियोजनाओं](https://www.meconlimited.co.in/StrategicProjects.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [पूर्ण प्रोजेक्ट](https://www.meconlimited.co.in/completed_project.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [जारी प्रोजेक्ट](https://www.meconlimited.co.in/ongoing_project.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [परियोजना](https://www.meconlimited.co.in/projects.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [ईपीसी](https://www.meconlimited.co.in/epc_project_execution.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [कंसल्टेंसी](https://www.meconlimited.co.in/consultancy.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [रेंज एवं सेवाएं](https://www.meconlimited.co.in/product.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [आरक्षण रोस्टर 28926 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/RESERVATION_ROSTER_2026.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [डब्ल्यू.आई.पी.एस](https://www.meconlimited.co.in/wips.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [SHe-Box](https://shebox.wcd.gov.in/) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [कार्यस्थल पर यौन उत्पीड़न-नियम 2013](https://www.meconlimited.co.in/Writereaddata/Downloads/Sexual-Harassment-at-Workplace-Rules 2013.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [कार्यस्थल पर यौन उत्पीड़न अधिनियम, 2013](https://www.meconlimited.co.in/Writereaddata/Downloads/Sexual-Harassment-at-Workplace-Act.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [कार्यस्थल पर महिलाओं का यौन उत्पीड़न](https://www.meconlimited.co.in/Icc.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [जिसे संपर्क करने के लिए](https://www.meconlimited.co.in/RTI_Contact.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [प्रक्रियाओं / मैनुअल](https://www.meconlimited.co.in/RTI_PROCEDURE.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [रिपोर्ट](https://www.meconlimited.co.in/RTI_REPORT.aspx) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [समझौता ज्ञापन 2021-2022 351 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/MoU_MoS_2021_2022.pdf) | - | New | 2026-11-30 15:33:21 UTC |
-| `mecon_careers` | [MOU 2022-2023 2300 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/2022.11.04_MoU2022-23.pdf) | - | New | 2026-11-30 15:33:21 UTC |
+| `nalco_careers` | [Infozion Technologies](https://www.infozion.in/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [YouTube](https://youtube.com/c/NationalAluminiumCompanyLimitedNALCO) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Instagram](https://www.instagram.com/nalco_india/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [LinkedIn](https://www.linkedin.com/company/nalcoindia) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Twitter](https://twitter.com/NALCO_India) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Facebook](https://www.facebook.com/nalcoindia) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Help](https://nalcoindia.com/help/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [FAQs](https://nalcoindia.com/wp-content/uploads/2019/01/FAQ_NALCO_Website.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [SMART Online Dispute Resolution (ODR)](https://smartodr.in/login) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [UADNL](https://uadnl.com/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [KABIL](https://kabilindia.in/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [e-Gazette of India](https://egazette.gov.in/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [NALCO Mail](https://mail.nalcoindia.co.in/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [View Archive](https://nalcoindia.com/career-archive/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Advertisement](https://nalcoindia.com/wp-content/uploads/2026/08/638702412164203980_12240214.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Advertisement](https://nalcoindia.com/wp-content/uploads/2026/08/638872446871534429_Advertisement-No_10250414.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Advertisement](https://nalcoindia.com/wp-content/uploads/2026/08/639026943963760065_Advertisement-No-10250803.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Advertisement](https://nalcoindia.com/wp-content/uploads/2026/08/639033850997371924_Advertisement-No-10260105.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Advertisement](https://nalcoindia.com/wp-content/uploads/2026/08/639047035429264721_Advertisement-for-Gynaecologist-on-Contract-basis-for-Nalco-Hospital-MR-Complex-Damanjodi.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Advertisement](https://nalcoindia.com/wp-content/uploads/2026/08/639115246651373286_Walk-in-interview-for-engagement-of-Retainer-Land-on-contractual-basis-at-MR-Complex-Damanjodi.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Advertisement](https://nalcoindia.com/wp-content/uploads/2026/08/639120128402856650_NALCO-ROJGAR-PROTSAHAN-YOJANA-NOTICE-APPLICATION-FORM.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Advertisement](https://nalcoindia.com/wp-content/uploads/2026/08/639144655968105605_Final-Adv-10260213-14-May2026.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Advertisement](https://nalcoindia.com/wp-content/uploads/2026/08/639180879531729726_Advt_NF17-1.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Advertisement](https://nalcoindia.com/wp-content/uploads/2026/08/639202303340126639_V1-Detailed-Advertisement-1.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [View Details](https://mudira.nalcoindia.co.in/rec_portal/default.aspx) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Notices](https://nalcoindia.com/wp-content/uploads/2026/09/Notice-extension-for-last-date-of-ED-posts.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Advertisement](https://nalcoindia.com/wp-content/uploads/2026/09/639261850988345994_Detailed-advertisement_10260401.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [KABIL](https://nalcoindia.com/Career/?utm_source=chatgpt.com&type=kabil) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [NALCO](https://nalcoindia.com/Career/?utm_source=chatgpt.com) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Career](https://nalcoindia.com/career/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Terms & Conditions](https://nalcoindia.com/home/terms-and-conditions/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Feedback](https://nalcoindia.com/feedback-and-suggestions/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Odia](https://nalcoindia.com/career/?lang=or) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Screen Reader Access](https://nalcoindia.com/home/screen-reader-access/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [MSME Discount for Sale of Chemical Products to MSME Units in the Domestic Market 13/03/2026 /](https://nalcoindia.com/wp-content/uploads/2026/03/MSME-Discount-for-Sale-of-Chemical-Products-to-MSME-units-in-Domestic-Market-NALCO-Website-F.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Kind Attention Shareholders: 100 days Campaign “Saksham Niveshak” 15/04/2026 /](https://nalcoindia.com/wp-content/uploads/2026/04/Letter.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [EOI for Empanelment of Scheduled Commercial Banks for Investment of surplus fund in term deposits 04/05/2026 /](https://nalcoindia.com/wp-content/uploads/2026/05/EOI-for-Empanelment-of-Scheduled-Commercial-Banks-for-Investment-04-05-26.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [EOI for Smelter Improvement Projects 19/05/2026 /](https://nalcoindia.com/wp-content/uploads/2026/05/EoI-for-smelter-improvement-projects.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Tender for Sale of Alumina in bulk in Domestic/SEZ has been floated 08/07/2026 /](https://nalcoindia.com/tenders/active-tenders/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Engagement of Consultant for Preparation of Roadmap and Implementation of Digital Transformation (Industry 4.0) 17/07/2026 /](https://nalcoindia.com/wp-content/uploads/2026/07/NALCO-LIVE-TENDER-1.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [45th Annual Report 2025-26 07/08/2026 /](https://nalcoindia.com/wp-content/uploads/2026/08/45th-Annual-Report-2025-26.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [EoI for Setting up of Manufacturing Facilities / Securing Supply Chains for Aluminum Fluoride (Alf3) 18/09/2026 /](https://nalcoindia.com/wp-content/uploads/2026/09/NALCO_EoI-AlF3-1.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [EoI for Setting up of Manufacturing Facilities / Securing Supply Chains for Calcined Petroleum Coke (CP Coke) 18/09/2026 /](https://nalcoindia.com/wp-content/uploads/2026/09/NALCO_EoI-CPC-1.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [EoI for Setting up of Manufacturing Facilities / Securing Supply Chains for Coal Tar Pitch (CT Pitch) 18/09/2026 /](https://nalcoindia.com/wp-content/uploads/2026/09/NALCO_EoI-CTP-1.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [DOMESTIC SALE OF 30 MT +/- 5% ROLLED PRODUCTS ON EX-WORKS (ANGUL, ODISHA) BASIS THROUGH NALCO E-TENDERING SYSTEM. 07/10/2026 /](https://nalcoindia.com/wp-content/uploads/2026/10/NIT-Final-Tender-001.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Extension of Due Date: EoI for Setting up of Manufacturing Facilities / Securing Supply Chains for Coal Tar Pitch (CT Pitch) 12/10/2026 /](https://nalcoindia.com/wp-content/uploads/2026/11/NALCO_EoI-CTP_Extended.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Extension of Due Date: EoI for Setting up of Manufacturing Facilities / Securing Supply Chains for Calcined Petroleum Coke (CP Coke) 12/10/2026 /](https://nalcoindia.com/wp-content/uploads/2026/11/NALCO_EoI-CPC_Extended.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Extension of Due Date: EoI for Setting up of Manufacturing Facilities / Securing Supply Chains for Aluminum Fluoride (AlF3) 12/10/2026 /](https://nalcoindia.com/wp-content/uploads/2026/11/NALCO_EoI-AlF3_Extended.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [EoI for Empanelment of Consultants for preparation of PFR,TEFR, DFR,DPR and Financial Appraisal. 19/11/2026 /](https://nalcoindia.com/wp-content/uploads/2026/11/EoI_Empanelment_of_Consultants.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Updates](https://nalcoindia.com/home/recent-updates/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Vigilance Awareness Initiatives](https://nalcoindia.com/vigilance/vigilance-awareness-initiatives/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Check Online Complaint Status](https://mudira.nalcoindia.co.in:2443/user/statuscomplaint#!) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Lodge Online Complaint](https://mudira.nalcoindia.co.in:2443/user/message#!) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Complaints Handling Process](https://nalcoindia.com/vigilance/vigilance-complaints/complaints-process/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Vigilance Complaints](https://nalcoindia.com/vigilance/vigilance-complaints/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Intensive Examinations](https://nalcoindia.com/vigilance/intensive-examinations/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Best Initiatives & Practices](https://nalcoindia.com/vigilance/best-initiatives-practices/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Manuals & Policies](https://nalcoindia.com/vigilance/manuals-policies/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [NALCO Vigilance Administration](https://nalcoindia.com/vigilance/vigilance-setup/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Vigilance at NALCO](https://nalcoindia.com/vigilance/vigilance-nalco/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Vigilance](https://nalcoindia.com/vigilance/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Grievance Procedure for Non-executives](https://nalcoindia.com/wp-content/uploads/2026/03/Grievance-Procedure-for-Non-executives.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Grievance Procedure for Executives](https://nalcoindia.com/wp-content/uploads/2026/03/Grievance-Procedure-for-Executives.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Economically Weaker Sections(EWSs)](https://nalcoindia.com/wp-content/uploads/2025/04/EWS-details-22-04-2025.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Ex-Nalconian (Login Required)](https://mudira.nalcoindia.co.in:8080/forevernalconian/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Public Grievances (Submit online)](https://pgportal.gov.in/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Vigilance Complaints](https://nalcoindia.com/wp-content/uploads/2020/06/Vigilance_complaint_lodging_process.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Website Security Audit Certificate](https://nalcoindia.com/wp-content/uploads/2023/08/NALCOInida-website-Audit.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Implementation of Section 26](https://nalcoindia.com/wp-content/uploads/2024/06/Implementation-of-Section-26-of-the-Right-to-Information-Act-2005_EN.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Transparency Audit Report 2024-25](https://nalcoindia.com/wp-content/uploads/2026/07/Summary-Report-National-Aluminium-Company-Ltd.-2024-25.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Details of Departmental/ Vigilance Cases Against Employees](https://nalcoindia.com/wp-content/uploads/2026/07/Discplinary-and-vigilance-Cases_EN_0001.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [PIO/APIO Details](https://nalcoindia.com/wp-content/uploads/2024/12/List-of-PIO_APIOEN-july2026_0001.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Query/Appeal Online](https://nalcoindia.com/citizen-corner/rti/query-appeal-online/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Quarterly Return](https://nalcoindia.com/citizen-corner/rti/quarterly-return/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Annual Return](https://nalcoindia.com/citizen-corner/rti/annual-return/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Info Under Sec4 (1) (b)](https://nalcoindia.com/citizen-corner/rti/info-under-sec4-1-b/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Info Under Sec19 (8) (a)](https://nalcoindia.com/wp-content/uploads/2020/02/Info-under-Sec-19.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [FAQs](https://nalcoindia.com/wp-content/uploads/2020/02/FAQs.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Gazette Notification](https://nalcoindia.com/wp-content/uploads/2018/12/rti-act-2005.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [RTI Overview](https://nalcoindia.com/citizen-corner/rti/rti-overview/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Citizen’s Charter](https://nalcoindia.com/wp-content/uploads/2025/05/Citizens-Charter-NALCO.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Citizen Corner](https://nalcoindia.com/citizen-corner/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Precautionary Measures](https://nalcoindia.com/wp-content/uploads/2020/06/Covid-19-introduction.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [COVID-19 Response](https://nalcoindia.com/services-initiatives/covid-19-response/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Mobile Apps](https://nalcoindia.com/services-initiatives/mobile-apps/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Aarogya (Hospital) Portal](https://mudira.nalcoindia.co.in/Account/LoginArogya.aspx) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Ex-Nalconian Portal](https://mudira.nalcoindia.co.in:444/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Contract Labour Management System](https://nalcoindia.com/services-initiatives/contract-labour-management-system/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Services & Initiatives](https://nalcoindia.com/services-initiatives/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Web Information Manager](https://nalcoindia.com/contact-us/web-information-manager/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Stockyards](https://nalcoindia.com/contact-us/stockyards/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Business Offices](https://nalcoindia.com/contact-us/business-offices/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Manufacturing Plants](https://nalcoindia.com/contact-us/manufacturing-plants/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Registered Office](https://nalcoindia.com/contact-us/registered-office/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Akshar Magazine](https://nalcoindia.com/news-media/akshar-magazine/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Sanginee](https://nalcoindia.com/news-media/sanginee/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Corporate Brochure](https://nalcoindia.com/wp-content/uploads/2019/11/NALCO-Corporate-Brochure-19-11-2019.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Press Clippings](https://nalcoindia.com/news-media/press-clippings/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Press Releases](https://nalcoindia.com/news-media/press-releases/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [News & Media](https://nalcoindia.com/news-media/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Career KABIL](https://nalcoindia.com/career/careers/?type=kabil) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Career](https://nalcoindia.com/career/careers/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Star rating Return Panchpatmali South Block Bauxite Mine 2025-26](https://nalcoindia.com/wp-content/uploads/2026/06/Star-Rating_SB_2025-26.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Star rating Return Panchpatmali Central and North Block Bauxite Mine 2025-26](https://nalcoindia.com/wp-content/uploads/2026/06/STAR-RATING-2025-26_CNB.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Sustainable Development Reports](https://nalcoindia.com/sustainability/sustainable-development-reports/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Environment Status](https://nalcoindia.com/sustainability/environment-status/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Achievements](https://nalcoindia.com/sustainability/achievements/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Waste Utilization](https://nalcoindia.com/sustainability/waste-utilization/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Special Measures](https://nalcoindia.com/sustainability/special-measures/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Common Measures](https://nalcoindia.com/sustainability/common-measures/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Pollution Control](https://nalcoindia.com/sustainability/pollution-control/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Environment Management](https://nalcoindia.com/sustainability/environment-management/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Environment & Safety Overview](https://nalcoindia.com/sustainability/environment-overview/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Sustainability](https://nalcoindia.com/sustainability/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [FAQs](https://nalcoindia.com/wp-content/uploads/2018/12/sustainbility-FAQ.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Contacts](https://nalcoindia.com/corporate-social-responsibility/contacts/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Feedback](https://mudira.nalcoindia.co.in:3443/CSR/CSRFeedback) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [CSR Photo Gallery](https://nalcoindia.com/corporate-social-responsibility/csr-photo-gallery/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Success Stories](https://nalcoindia.com/corporate-social-responsibility/success-stories/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Media](https://nalcoindia.com/corporate-social-responsibility/media/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Social Audit](https://nalcoindia.com/wp-content/uploads/2018/12/SOCIAL-AUDIT.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Risk assessment](https://nalcoindia.com/wp-content/uploads/2018/12/CSR-RISK-ASSESSMENT.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Social impact assessment](https://nalcoindia.com/wp-content/uploads/2018/12/Social-Impact-Assessment.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Need assessment](https://nalcoindia.com/wp-content/uploads/2018/12/CSR-Need-Assessment.pdf) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [CSR Expenditure Report](https://mudira.nalcoindia.co.in:3443/CSR/CSRExpenditureReport) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Development of Community Centre](https://nalcoindia.com/corporate-social-responsibility/other-csr-project/development-of-community-centre/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Rural Development](https://nalcoindia.com/corporate-social-responsibility/other-csr-project/rural-development/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Rural Sports](https://nalcoindia.com/corporate-social-responsibility/other-csr-project/rural-sports/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Protection of National Heritage and Culture and Handicraft](https://nalcoindia.com/corporate-social-responsibility/other-csr-project/protection-of-national-heritage-and-culture-and-handicraft/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Environmental Sustainability & Ecological Balance](https://nalcoindia.com/corporate-social-responsibility/other-csr-project/environmental-sustainability-ecological-balance/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Livelihood Enhancement Projects](https://nalcoindia.com/corporate-social-responsibility/other-csr-project/livelihood-enhancement-projects/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Education](https://nalcoindia.com/corporate-social-responsibility/other-csr-project/education/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Drinking Water](https://nalcoindia.com/corporate-social-responsibility/other-csr-project/drinking-water/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Sanitation](https://nalcoindia.com/corporate-social-responsibility/other-csr-project/sanitation/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Health Care](https://nalcoindia.com/corporate-social-responsibility/other-csr-project/health-care/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Other CSR Project](https://nalcoindia.com/corporate-social-responsibility/other-csr-project/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Mobile Health Services for Peripheral Villages](https://nalcoindia.com/corporate-social-responsibility/flagship-csr-projects/mobile-health-service-for-peripheral-villages/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Residential School Education](https://nalcoindia.com/corporate-social-responsibility/flagship-csr-projects/residential-school-education/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Eye Hospital](https://nalcoindia.com/corporate-social-responsibility/flagship-csr-projects/eye-hospital/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Skill Development Programme](https://nalcoindia.com/corporate-social-responsibility/flagship-csr-projects/skill-development-programme/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Integrated Health Management System](https://nalcoindia.com/corporate-social-responsibility/flagship-csr-projects/integrated-health-management-system/) | - | New | 2026-11-30 16:21:12 UTC |
+| `nalco_careers` | [Green Energy Initiatives](https://nalcoindia.com/corporate-social-responsibility/flagship-csr-projects/green-energy-initiatives/) | - | New | 2026-11-30 16:21:11 UTC |
+| `nalco_careers` | [Swachha Bharat Mission](https://nalcoindia.com/corporate-social-responsibility/flagship-csr-projects/swachha-bharat-mission/) | - | New | 2026-11-30 16:21:11 UTC |
+| `nalco_careers` | [ODF Village](https://nalcoindia.com/corporate-social-responsibility/flagship-csr-projects/odf-village/) | - | New | 2026-11-30 16:21:11 UTC |
+| `nalco_careers` | [Iconic City Puri](https://nalcoindia.com/corporate-social-responsibility/flagship-csr-projects/iconic-city-puri/) | - | New | 2026-11-30 16:21:11 UTC |
+| `nalco_careers` | [Flagship CSR Projects](https://nalcoindia.com/corporate-social-responsibility/flagship-csr-projects/) | - | New | 2026-11-30 16:21:11 UTC |
+| `nalco_careers` | [CSR Budget And Expenditure](https://mudira.nalcoindia.co.in:3443/CSR/CSRBudgetandExpenditure) | - | New | 2026-11-30 16:21:11 UTC |
+| `nalco_careers` | [Accolades](https://nalcoindia.com/corporate-social-responsibility/about-csr/accolades/) | - | New | 2026-11-30 16:21:11 UTC |
+| `nalco_careers` | [CSR Team](https://nalcoindia.com/corporate-social-responsibility/about-csr/csr-team/) | - | New | 2026-11-30 16:21:11 UTC |
+| `nalco_careers` | [Schedule VII](https://nalcoindia.com/wp-content/uploads/2018/12/Sch-VII.pdf) | - | New | 2026-11-30 16:21:11 UTC |
