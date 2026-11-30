@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Secrets & logs (NEVER commit .env)
+.env
+*.log
+
+# SQLite temporary files (keep data/gjw_watcher.db tracked for GitHub Actions persistence)
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm

@@ -1,0 +1,130 @@
+# ==============================================================================
+# GJW_Watcher — Government & PSU Recruitment Portals Configuration
+# ==============================================================================
+# How to add a new site:
+#   - id: unique_slug (no spaces)
+#   - name: "Display Name"
+#   - url: "https://..."
+#   - mode: http (fast, default) | playwright (for JS-rendered SPAs) | rss
+#   - verify_ssl: true (set false only if a .gov.in site has broken SSL chain)
+#   - container_selector: optional CSS selector to narrow down the job section
+#   - item_selector: optional CSS selector for each job row/card
+#   - keywords_include: []  (empty = notify on ALL postings)
+# ==============================================================================
+
+sites:
+  # --- Central Government Commissions & Boards ---
+  - id: upsc_active
+    name: "UPSC Active Examinations"
+    url: "https://upsc.gov.in/examinations/active-examinations"
+    mode: http
+    container_selector: ".view-content, main"
+    item_selector: "tr, .views-row, li"
+
+  - id: ssc_notices
+    name: "SSC Latest Notices"
+    url: "https://ssc.gov.in/home/notice-board"
+    mode: playwright
+    container_selector: "main, .notice-board, table"
+
+  - id: rrb_cdg
+    name: "RRB Chandigarh (Centralised Notifications)"
+    url: "https://www.rrbcdg.gov.in/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, .content, table"
+
+  - id: ibps_recruitments
+    name: "IBPS Recruitment"
+    url: "https://www.ibps.in/career/"
+    mode: http
+    container_selector: "main, .entry-content, article"
+
+  # --- Defence & Space Research ---
+  - id: isro_careers
+    name: "ISRO Careers"
+    url: "https://www.isro.gov.in/Careers.html"
+    mode: http
+    container_selector: "main, table, .content"
+
+  - id: drdo_recruitments
+    name: "DRDO Recruitment"
+    url: "https://www.drdo.gov.in/drdo/careers"
+    mode: http
+    container_selector: "main, .view-content, table"
+
+  - id: barc_recruitments
+    name: "BARC Recruitment"
+    url: "https://recruit.barc.gov.in/barcrecruit/"
+    mode: http
+    verify_ssl: false
+    container_selector: "main, table, .content"
+
+  # --- Maharatna & Navratna PSUs ---
+  - id: ongc_careers
+    name: "ONGC Recruitment"
+    url: "https://ongcindia.com/web/eng/career/recruitment-notices"
+    mode: http
+    container_selector: "main, .journal-content-article, table"
+
+  - id: ntpc_careers
+    name: "NTPC Careers"
+    url: "https://careers.ntpc.co.in/"
+    mode: http
+    container_selector: "main, table, .recruitment-list"
+
+  - id: bhel_careers
+    name: "BHEL Careers"
+    url: "https://careers.bhel.in/bhel/jsp/index.jsp"
+    mode: http
+    verify_ssl: false
+    container_selector: "body"
+
+  - id: iocl_latest_openings
+    name: "IndianOil (IOCL) Latest Openings"
+    url: "https://iocl.com/latest-job-opening"
+    mode: http
+    container_selector: "main, .content, table"
+
+  - id: gail_careers
+    name: "GAIL India Careers"
+    url: "https://gailonline.com/CRApplyingGail.html"
+    mode: http
+    container_selector: "main, table, .content"
+
+  - id: sail_careers
+    name: "SAIL Careers"
+    url: "https://sailcareers.com/"
+    mode: http
+    container_selector: "main, table, .content"
+
+  - id: powergrid_careers
+    name: "POWERGRID (PGCIL) Careers"
+    url: "https://www.powergrid.in/en/job-opportunities"
+    mode: http
+    container_selector: "main, .view-content, table"
+
+  - id: coalindia_careers
+    name: "Coal India Recruitment"
+    url: "https://www.coalindia.in/career-cil/"
+    mode: http
+    container_selector: "main, table, .entry-content"
+
+  - id: bel_careers
+    name: "Bharat Electronics (BEL) Recruitment"
+    url: "https://bel-india.in/careers/"
+    mode: http
+    container_selector: "main, table, .content"
+
+  - id: hal_careers
+    name: "Hindustan Aeronautics (HAL) Careers"
+    url: "https://hal-india.co.in/career"
+    mode: http
+    container_selector: "main, table, .content"
+
+  - id: npcil_careers
+    name: "NPCIL Careers"
+    url: "https://www.npcilcareers.co.in/MainSite/default.aspx"
+    mode: http
+    verify_ssl: false
+    container_selector: "form, table, .content"

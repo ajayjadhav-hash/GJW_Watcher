@@ -1,0 +1,57 @@
+name: Watch Govt & PSU Jobs
+
+on:
+  schedule:
+    # Runs roughly every 5-15 minutes on GitHub's free runners
+    - cron: "*/5 * * * *"
+  workflow_dispatch: # Allows manual trigger from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install GJW_Watcher + Playwright
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[playwright]"
+          playwright install chromium --with-deps
+
+      - name: Run vacancy check
+        env:
+          TELEGRAM_ENABLED: ${{ vars.TELEGRAM_ENABLED || 'true' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          EMAIL_ENABLED: ${{ vars.EMAIL_ENABLED || 'false' }}
+          SMTP_HOST: smtp.gmail.com
+          SMTP_PORT: "587"
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: |
+          gjw-watcher check-once
+
+      - name: Commit updated database and vacancy log
+        run: |
+          git config user.name "gjw-watcher-bot"
+          git config user.email "actions@github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No new changes to commit."
+          else
+            git commit -m "chore: update vacancy state [skip ci]"
+            git push
+          fi
