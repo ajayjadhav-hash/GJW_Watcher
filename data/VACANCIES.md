@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-11-30 18:33:58 UTC | Showing latest 150 entries._
+_Last updated: 2026-11-30 19:46:38 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UPSSSC Lower PCS 10+2 Online Form 2026 for 1784 Post](https://rojgarresult.com/upsssc-lower-pcs-inter-2026/) | - | New | 2026-11-30 19:46:37 UTC |
+| `rojgarresult_latest` | [SBI SCO Rajbhasha Adhikari Online Form 2026](https://rojgarresult.com/sbi-sco-rajbhasha-adhikar-2026/) | - | New | 2026-11-30 19:46:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-lucknow-recruitment-2027-junior-assistant-junior-engineer-3086098) | - | New | 2026-11-30 19:46:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nam-ayurveda-pharmacist-recruitment-2026-3086096) | - | New | 2026-11-30 19:46:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-goa-faculty-civil-engineering-recruitment-2026-3086100) | - | New | 2026-11-30 19:46:37 UTC |
 | `nalco_careers` | [KABIL](https://nalcoindia.com/Career/?type=kabil) | - | New | 2026-11-30 18:33:58 UTC |
 | `nalco_careers` | [NALCO](https://nalcoindia.com/Career/) | - | New | 2026-11-30 18:33:58 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-puducherry-recruitment-2026-quality-head-project-manager-civil-3086092) | - | New | 2026-11-30 18:33:56 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-11-30 18:33:58 UTC | Showing latest 150 entries._
 | `sarkariresult_latest` | [Samajwadi Free Smart Phone Online Form 2016](https://www.sarkariresult.com/page/samajwadisp/) | - | New | 2026-11-30 17:31:32 UTC |
 | `sarkariresult_latest` | [UPPCL Assistant Engineer, Junior Engineer, TG II Online Form 2016](https://www.sarkariresult.com/page/uppclaejetgii/) | - | New | 2026-11-30 17:31:32 UTC |
 | `sarkariresult_latest` | [UKPSC Uttrakhand PCS Pre Online Form 2016](https://www.sarkariresult.com/page/ukpcspre2016/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [MP High Court MPHC Group D, Driving Online Form 2016](https://www.sarkariresult.com/page/mphcgroupd/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [New India Assurance NIA Administrative Officer AO Online Form 2016](https://www.sarkariresult.com/page/niaaooct/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [UPAVP / UPHDB Assistant Engineer Online Form 2016](https://www.sarkariresult.com/page/uphbdonline/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [UPSSSC Various Post 2016 Online Form](https://www.sarkariresult.com/upsssc/upssscvariousoct/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [Jharkhand PCS JPSC Pre Exam Online Form 2016](https://www.sarkariresult.com/page/jpscpre2016/) | - | New | 2026-11-30 17:31:32 UTC |
