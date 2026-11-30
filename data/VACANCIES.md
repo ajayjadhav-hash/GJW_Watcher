@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-11-30 17:31:33 UTC | Showing latest 150 entries._
+_Last updated: 2026-11-30 18:33:58 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `nalco_careers` | [KABIL](https://nalcoindia.com/Career/?type=kabil) | - | New | 2026-11-30 18:33:58 UTC |
+| `nalco_careers` | [NALCO](https://nalcoindia.com/Career/) | - | New | 2026-11-30 18:33:58 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-puducherry-recruitment-2026-quality-head-project-manager-civil-3086092) | - | New | 2026-11-30 18:33:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nitrd-technical-assistant-it-recruitment-2026-3086088) | - | New | 2026-11-30 18:33:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iocl-recruitment-2026-trade-apprentice-3086090) | - | New | 2026-11-30 18:33:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/psb-recruitment-2026-manager-senior-manager-3086094) | - | New | 2026-11-30 18:33:56 UTC |
 | `bpcl_careers` | [CLICK HERE TO DOWNLOAD CALL LETTER](https://ibpsreg.ibps.in/bpclapr26/oecla_jun26/login.php?appid=600359f5e8b859b390f03375384dbc6e) | - | New | 2026-11-30 17:31:33 UTC |
 | `bpcl_careers` | [CLICK HERE TO DOWNLOAD INFORMATION HANDOUT](https://www.bharatpetroleum.in/images/files/BPCL-Jr-and-Ass-Exective-and-Secretary-IH-Eng-2026.pdf) | - | New | 2026-11-30 17:31:33 UTC |
 | `bpcl_careers` | [Corrigendum to BPCL Advertisement for Entry Level Profiles](https://www.bharatpetroleum.in/images/files/corrigendum-entry-level-profiles-may26.pdf) | - | New | 2026-11-30 17:31:33 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-11-30 17:31:33 UTC | Showing latest 150 entries._
 | `sarkariresult_latest` | [UPAVP / UPHDB Assistant Engineer Online Form 2016](https://www.sarkariresult.com/page/uphbdonline/) | - | New | 2026-11-30 17:31:32 UTC |
 | `sarkariresult_latest` | [UPSSSC Various Post 2016 Online Form](https://www.sarkariresult.com/upsssc/upssscvariousoct/) | - | New | 2026-11-30 17:31:32 UTC |
 | `sarkariresult_latest` | [Jharkhand PCS JPSC Pre Exam Online Form 2016](https://www.sarkariresult.com/page/jpscpre2016/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [UPSSSC Driver (Vahan Chalak) Online Form 2016](https://www.sarkariresult.com/upsssc/driveroct/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [Railway RRC Sports Quota Online Form 2016](https://www.sarkariresult.com/page/rrconlineoct/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [MP High Court Civil Judge PCS J Online Form 2016](https://www.sarkariresult.com/page/mphcciviljudge/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [Railway Jabalpur Apprentice Recruitment Online Form 2016](https://www.sarkariresult.com/page/railwayjabalpur/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [KVS TGT / PGT Online Form 2016 (Last Date Extended)](https://www.sarkariresult.com/page/kvsonline/) | - | New | 2026-11-30 17:31:32 UTC |
-| `sarkariresult_latest` | [NVS TGT / PGT Online Correction Form 2016](https://www.sarkariresult.com/page/nvshqonline/) | - | New | 2026-11-30 17:31:32 UTC |
