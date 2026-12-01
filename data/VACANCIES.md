@@ -1,9 +1,28 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-01 03:09:28 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-01 05:14:59 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UP ANM Training Result / Merit List 2026 for 1800 Seats](https://rojgarresult.com/up-anm-2026/) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hal-recruitment-2026-degree-apprentices-diploma-apprentices-3086117) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mlsu-visiting-faculty-recruitment-2026-walkin-3086140) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/utkal-university-academic-coordinator-recruitment-2026-3086115) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-nihr-junior-consultant-recruitment-2026-walkin-3086134) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kerala-psc-recruitment-2026-apply-online-for-62-electrician-peon-watchman-and-more-posts-3086113) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kau-skilled-assistant-recruitment-2026-3086125) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kea-female-supervisor-recruitment-2026-apply-online-for-30-posts-3078924) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kea-female-supervisor-recruitment-2026-3078709) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iima-manager-sap-recruitment-2026-3086121) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iima-assistant-general-manager-recruitment-2026-3086123) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-recruitment-2026-walkin-for-2-teaching-associate-teaching-assistant-posts-3086129) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-senior-research-fellow-recruitment-2026-walkin-3086136) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-young-professional-recruitment-2026-walkin-for-8-posts-3086138) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/slprb-ap-police-recruitment-2026-apply-online-for-2050-constbale-si-driver-and-more-posts-3067847) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sainik-school-chittorgarh-tgt-recruitment-2026-apply-offline-3086131) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sai-deputy-director-recruitment-2026-apply-offline-for-11-posts-3075010) | - | New | 2026-12-01 05:14:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rbi-grade-a-recruitment-notification-2026-3086126) | - | New | 2026-12-01 05:14:57 UTC |
+| `rojgarresult_latest` | [NTA RIMCEE Admission 2027 Admit Card Details](https://rojgarresult.com/nta-rimcee-2027/) | - | Updated (1x) | 2026-12-01 05:14:57 UTC |
 | `csir_jobs` | [Created by](https://www.ux4g.gov.in) | - | New | 2026-12-01 03:09:27 UTC |
 | `csir_jobs` | [एसएनपी डेटालिंक](https://datalink.csir.res.in/) | - | New | 2026-12-01 03:09:27 UTC |
 | `csir_jobs` | [सरल डाटा पोर्टल](http://saraldata.csir.res.in/) | - | New | 2026-12-01 03:09:27 UTC |
@@ -135,22 +154,3 @@ _Last updated: 2026-12-01 03:09:28 UTC | Showing latest 150 entries._
 | `bpcl_careers` | [CLICK HERE TO DOWNLOAD CALL LETTER](https://ibpsreg.ibps.in/bpclapr26/oecla_jun26/login.php?appid=600359f5e8b859b390f03375384dbc6e) | - | New | 2026-11-30 17:31:33 UTC |
 | `bpcl_careers` | [CLICK HERE TO DOWNLOAD INFORMATION HANDOUT](https://www.bharatpetroleum.in/images/files/BPCL-Jr-and-Ass-Exective-and-Secretary-IH-Eng-2026.pdf) | - | New | 2026-11-30 17:31:33 UTC |
 | `bpcl_careers` | [Corrigendum to BPCL Advertisement for Entry Level Profiles](https://www.bharatpetroleum.in/images/files/corrigendum-entry-level-profiles-may26.pdf) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Click here to Apply Online](https://ibpsreg.ibps.in/bpclapr26/) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Click here to view Detailed Advertisement](https://www.bharatpetroleum.in/images/files/bpcl-entry-level-advertisement.pdf) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [CLICK HERE TO VIEW RESULTS](https://ebiz.bpc.co.in/RecruitmentDetails/Candidate/Login) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [CLICK HERE TO DOWNLOAD TRAVEL REIMBURSEMENT FORM](https://www.bharatpetroleum.in/images/files/travel-reimbursement-forms-1-sept-26.pdf) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [CLICK HERE TO DOWNLOAD CALL LETTER & INFORMATION HANDOUT](https://ibpsreg.ibps.in/bpcllmsmay26/oecla_aug26/login.php?appid=e579f74e4cdba0678fa17a07d23a5bd6) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Corrigendum to BPCL Advertisement for Mid-Senior Level Profiles](https://www.bharatpetroleum.in/images/files/corrigendum-mid-senior-level-may26.pdf) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Click here to Apply Online](https://ibpsreg.ibps.in/bpcllmsmay26/) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Click here to view Detailed Advertisement](https://www.bharatpetroleum.in/images/files/BPCL-Mid-Senior-Level-Advertisement-May26.pdf) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [CLICK HERE TO DOWNLOAD INFORMATION HANDOUT](https://www.bharatpetroleum.in/images/files/BPCL-Refineries-Various-Post-IH-Eng-2026.pdf) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [CLICK HERE TO DOWNLOAD CALL LETTER](https://ibpsreg.ibps.in/bpclmar26/oecla_sep26/login.php?appid=49ce7ee1f1d0a52fec2b75550e12124e) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Click here to view the list of candidates shortlisted for the skill / proficiency test.](https://www.bharatpetroleum.in/images/files/SHORTLIST-SKILL-TEST-KOCHI-and-MUMBAI-REFINERY.pdf) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Click here to download call letter for the skill / proficiency test.](https://ibpsreg.ibps.in/bpclmar26/spta_oct26/login.php?appid=c91d924925935c14c1e1cd10cf5c57cf) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [CLICK HERE TO FILL TRAVEL REIMBURSEMENT FORM FOR SKILL / PROFICIENCY TEST.](https://ibpsreg.ibps.in/bpclmar26/) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Corrigendum to BPCL Advertisement for Recruitment to Non-Management Posts in Kochi Refinery & Mumbai Refinery.](https://www.bharatpetroleum.in/images/files/corrigendum-bpcl-advertisement-for-recruitment-to-non-management-posts.pdf) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Click here to view Detailed Advertisement](https://www.bharatpetroleum.in/images/files/BPCL-KR-and-MR-NON-MGMT-RECT-NOTIFICATION-july-26.pdf) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Click here to Apply Online](https://ibpsreg.ibps.in/bpcljul26/) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Click here to view Appendix II](https://www.bharatpetroleum.in/images/files/Appendix-II-Undertaking-for-scribe.pdf) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Click here to view Appendix I](https://www.bharatpetroleum.in/images/files/Appendix-I-Physical-Limitation.pdf) | - | New | 2026-11-30 17:31:33 UTC |
-| `bpcl_careers` | [Click here to view Detailed Advertisement](https://www.bharatpetroleum.in/images/files/BPCL-SRD-Entry-Level-Advertisement.pdf) | - | New | 2026-11-30 17:31:33 UTC |
