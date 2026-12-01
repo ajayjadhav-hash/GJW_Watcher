@@ -1,14 +1,51 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-01 07:38:40 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-01 10:22:15 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `csir_jobs` | [advt_security_assistant_csir_cmeri_hnd.pdf](https://www.csir.res.in/sites/default/files/2026-12/advt_security_assistant_csir_cmeri_hnd.pdf) | - | New | 2026-12-01 10:22:15 UTC |
+| `csir_jobs` | [विस्तृत सूचना](https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada) | - | New | 2026-12-01 10:22:15 UTC |
+| `upsc_active` | [Recruitment cases kept on hold on account of Pending Litigations](https://www.upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/) | - | New | 2026-12-01 10:22:14 UTC |
+| `rojgarresult_latest` | [IIIT Lucknow Teaching Non Teaching Online Form 2026](https://rojgarresult.com/iiit-lucknow-teaching-non-teaching-2026/) | - | New | 2026-12-01 10:22:14 UTC |
+| `rojgarresult_latest` | [RPSC School Lecturer Special Education Exam City 2026 for 121 Post](https://rojgarresult.com/rpsc-school-lecturer-special-education-2026/) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-project-associate-i-project-assistant-recruitment-2026-3086288) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esi-pgimsr-recruitment-2026-junior-resident-tutor-demonstrator-3086291) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-gorakhpur-project-scientist-recruitment-2026-3086303) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/terc-junior-consultants-recruitment-2026-3086295) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/terc-recruitment-2026-junior-consultant-3086297) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nims-recruitment-2026-project-technical-support-3086255) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nims-recruitment-2026-project-research-scientist-3086259) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nims-fellowship-in-genetic-diagnostics-recruitment-2026-3086274) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kvk-abusar-jhunjhunu-recruitment-2026-young-professional-3086301) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cup-project-fellow-recruitment-2026-3086251) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dp-ar-ldc-recruitment-2026-3086272) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cdm-pho-recruitment-2026-paediatrician-3086268) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ah-v-recruitment-2026-deo-veterinary-officer-3086270) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igntu-junior-research-fellow-jrf-recruitment-2026-3086278) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cusat-assistant-professor-contract-basis-recruitment-2026-3086231) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgcb-project-associate-i-recruitment-2026-3086265) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/fact-recruitment-2026-technician-on-temporary-contract-basis-3086280) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgcb-project-technical-support-iii-recruitment-2026-3086253) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgcb-project-research-scientist-ii-non-medical-recruitment-2026-3086263) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bbmku-retired-personnel-group-ii-and-group-iii-recruitment-2026-3086246) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-deoghar-project-technical-support-ii-pathology-recruitment-2026-3086261) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cluj-recruitment-2026-professor-associate-professor-3086241) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cuh-field-investigator-recruitment-2026-3086248) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-recruitment-2026-project-research-scientist-3086276) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/maids-project-research-scientist-ii-medical-recruitment-2026-3086282) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dic-state-coordinator-recruitment-2026-3086284) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dibd-recruitment-2026-intern-3086290) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dic-senior-developer-team-lead-recruitment-2026-3086238) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-ysrhu-contractual-teacher-recruitment-2026-3086286) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/directorate-of-prisons-correctional-services-mizoram-recruitment-2027-3086257) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dic-ux-designer-recruitment-2026-3086234) | - | New | 2026-12-01 10:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dic-head-recruitment-2026-3086236) | - | New | 2026-12-01 10:22:14 UTC |
+| `upsc_active` | [Recruitment cases kept on hold on account of Pending Litigations](https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/) | - | Updated (1x) | 2026-12-01 10:22:14 UTC |
 | `rbi_opportunities` | [Engagement of Part-time Bank’s Medical Consultant on Contract Basis with Fixed Hourly Remuneration at Reserve Bank of India, Aizawl](https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5234) | - | New | 2026-12-01 07:38:38 UTC |
 | `sbi_careers` | [GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682) | - | New | 2026-12-01 07:38:38 UTC |
 | `sbi_careers` | [Hindi / (521 KB)](https://sbi.co.in/documents/77530/57941334/01122026_SBI+-+CRPD-SCO-2026-27_32+-+Hindi.pdf/e230c462-5474-b42d-c889-24925a105b9c?t=1796104744849) | - | New | 2026-12-01 07:38:38 UTC |
 | `kvs_announcements` | [के. वि. सं.(मुख्यालय), ROs एवं ZIETS में सहायक आयुक्त (शैक्षिक), प्रशासनिक अधिकारियों, अनुभाग अधिकारियों तथा वित्त अधिकारियों के स्वीकृत पदों की संख्या का युक्तिकरण एवं पुनः आवंटन के संबंध में। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120186.pdf) | - | New | 2026-12-01 07:38:38 UTC |
-| `upsc_active` | [Recruitment Cases kept on hold on account of Pending Litigations](https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/) | - | New | 2026-12-01 07:38:38 UTC |
 | `rojgarresult_latest` | [UPPSC Staff Nurse Result 2026](https://rojgarresult.com/uppsc-staff-nurse/) | - | New | 2026-12-01 07:38:38 UTC |
 | `sbi_careers` | [Apply Now](https://recruitment.sbi.bank.in/crpd-sco-2026-27-30/apply) | - | Updated (1x) | 2026-12-01 07:38:38 UTC |
 | `rojgarresult_latest` | [BPSC AEDO Online Form 2026 for 935 Post](https://rojgarresult.com/bpsc-aedo-2026/) | - | Updated (1x) | 2026-12-01 07:38:38 UTC |
@@ -117,40 +154,3 @@ _Last updated: 2026-12-01 07:38:40 UTC | Showing latest 150 entries._
 | `csir_jobs` | [घोषणा पत्र](https://www.csir.res.in/hi/declaration-form) | - | New | 2026-12-01 03:09:27 UTC |
 | `csir_jobs` | [एसईसी-सीएसआईआर के बारे में](https://www.csir.res.in/hi/about-sec-csir) | - | New | 2026-12-01 03:09:27 UTC |
 | `csir_jobs` | [सीएसआईआर विज्ञान कला](https://www.csir.res.in/hi/blog-csir/SciArt) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर विज्ञान की कहानियां](https://www.csir.res.in/hi/blog-csir/science-stories) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर की सफलता की कहानियां](https://www.csir.res.in/hi/blog-csir/success-stories) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [एसएसआर](https://www.csir.res.in/hi/scientific-social-responsibility) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआर](https://www.csir.res.in/hi/corporate-social-responsibility-csr) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [CSIR TechConnect](https://www.csir.res.in/hi/csirtechconnect) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर घटनाएँ](https://www.csir.res.in/hi/csir-events) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [न्यू इंडिया समाचार](https://newindiasamachar.pib.gov.in/) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [फोटो गैलरी](https://www.csir.res.in/hi/photo-gallery) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर इंडिया यूट्यूब](https://www.youtube.com/channel/UC-ZY_sMrNWx-gNxtEA6L9Uw) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर समाचार](https://niscpr.res.in/periodicals/csirsamachar) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर न्यूज](https://niscpr.res.in/periodicals/csirnews) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [प्रेस विज्ञप्ति](https://www.csir.res.in/hi/press-release) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [समाचार पत्रिका](https://www.csir.res.in/hi/news-bulletin) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [निमितली के बारे](https://www.csir.res.in/hi/NMITLI/about-nmitli) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [समझौतों पर हस्ताक्षर किए](https://www.csir.res.in/hi/collaborations/mous-signed) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर नवोन्मेष](https://www.csir.res.in/hi/csir-milestones) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर की सफलता की कहानियां](https://techindiacsir.anusandhan.net/online/Control.do?_sucstr=) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर@85: 85 चुनिंदा तकनीकें](https://www.csir.res.in/hi/flipbook/59) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [नवीनतम उपलब्धियाँ](https://www.csir.res.in/hi/latest-achievements) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [प्रशंसा पत्र](https://www.csir.res.in/hi/achievements/appreciation-letters) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर योजनाओं के परिणाम की समीक्षा](https://www.csir.res.in/flipbook/44) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [प्रौद्योगिकियों का संग्रह](https://www.csir.res.in/hi/r-d-activities/compendium-technologies) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [तकनीकी हस्तांतरण](https://www.csir.res.in/hi/technology-transfer) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर की अनुसंधान एवं विकास परियोजनाएं](https://www.csir.res.in/hi/rd-projects-csir) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [अनुसंधान प्रकाशन](https://www.csir.res.in/hi/research-publication) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर थीम डायेरेक्टोरेट्स](https://www.csir.res.in/hi/csir-theme-directorates) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर - एमबीएसए बुकिंग](https://guesthouse.csir.res.in) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [नियम और विनियम तथा उपविधियाँ](https://www.csir.res.in/hi/flipbook/2) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [शोक सन्देश](https://www.csir.res.in/hi/obituary) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सामान्य प्रश्न](https://www.csir.res.in/hi/about-us/faqs) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [पूर्व निदेशक जेनरल](https://www.csir.res.in/hi/about-us/former-director-generals) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर वार्षिक अनुदान/बजट](https://www.csir.res.in/hi/csir-annual-grantsbudget) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [वार्षिक विवरण](https://www.csir.res.in/hi/annual-report) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर वार्षिक लेखा](https://www.csir.res.in/hi/about-us/csir-annual-accounts) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [सीएसआईआर-इनोवेशन कॉम्प्लेक्स मुंबई (सी-आईसीएम)](https://www.csir.res.in/hi/csir-innovation-complex-mumbai-c-icm) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [महानिदेशक के कार्यकारी निदेशालय](https://www.csir.res.in/hi/DG%E2%80%99s-executive-directorate) | - | New | 2026-12-01 03:09:27 UTC |
-| `csir_jobs` | [अधिकारियों और कर्मचारियों का विवरण](https://www.csir.res.in/hi/science-communication-and-dissemination-directorate-scdd/list-of-staff) | - | New | 2026-12-01 03:09:27 UTC |
