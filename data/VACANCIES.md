@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-01 20:57:56 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-01 22:42:34 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/saraswati-law-college-recruitment-2026-principal-3086560) | - | New | 2026-12-01 22:42:32 UTC |
 | `rojgarresult_latest` | [UCO Bank Apprentice Result 2026 for 530 Post](https://rojgarresult.com/uco-bank-apprentice-2026/) | - | New | 2026-12-01 20:57:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/balmer-lawrie-recruitment-2026-chief-operating-officer-3086544) | - | New | 2026-12-01 20:57:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nsc-recruitment-2026-deputy-director-general-assistant-director-tech-3086554) | - | New | 2026-12-01 20:57:55 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-01 20:57:56 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [UPSSSC Computer Cadre Pay Mains Exam Fee 2026](https://rojgarresult.com/upsssc-computer-cadre-2026/) | - | Updated (1x) | 2026-12-01 12:40:17 UTC |
 | `rojgarresult_latest` | [UPSSSC Livestock Extension Officer Pay Mains Exam Fee 2026 for 1251 Post](https://rojgarresult.com/upsssc-livestock-extension-2026/) | - | Updated (1x) | 2026-12-01 12:40:17 UTC |
 | `rojgarresult_latest` | [UPSSSC Veterinary Pharmacist Pay Mains Exam Fee 2026 for 1308 Post](https://rojgarresult.com/upsssc-veterinary-pharmacist-2026/) | - | Updated (1x) | 2026-12-01 12:40:17 UTC |
-| `csir_jobs` | [advt_security_assistant_csir_cmeri_hnd.pdf](https://www.csir.res.in/sites/default/files/2026-12/advt_security_assistant_csir_cmeri_hnd.pdf) | - | New | 2026-12-01 10:22:15 UTC |
