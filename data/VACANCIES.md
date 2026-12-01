@@ -1,9 +1,18 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-01 18:51:17 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-01 20:57:56 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UCO Bank Apprentice Result 2026 for 530 Post](https://rojgarresult.com/uco-bank-apprentice-2026/) | - | New | 2026-12-01 20:57:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/balmer-lawrie-recruitment-2026-chief-operating-officer-3086544) | - | New | 2026-12-01 20:57:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nsc-recruitment-2026-deputy-director-general-assistant-director-tech-3086554) | - | New | 2026-12-01 20:57:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/edcil-senior-consultant-it-recruitment-2026-3086548) | - | New | 2026-12-01 20:57:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/edcil-consultant-quality-innovation-recruitment-2026-3086550) | - | New | 2026-12-01 20:57:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-and-child-development-department-sakti-child-recruitment-2026-3086552) | - | New | 2026-12-01 20:57:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-and-child-development-department-sakti-recruitment-2026-3086556) | - | New | 2026-12-01 20:57:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-and-child-development-department-sakti-data-recruitment-2026-3086558) | - | New | 2026-12-01 20:57:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/balmer-lawrie-recruitment-2026-deputy-manager-3086546) | - | New | 2026-12-01 20:57:55 UTC |
 | `indgovtjobs_latest` | [IIM Udaipur](https://www.indgovtjobs.in/2026/12/iim-udaipur-faculty-recruitment.html) | - | New | 2026-12-01 18:51:15 UTC |
 | `indgovtjobs_latest` | [AGICL](https://www.indgovtjobs.in/2026/12/agicl-recruitment.html) | - | New | 2026-12-01 18:51:15 UTC |
 | `indgovtjobs_latest` | [ICAR CICFR](https://www.indgovtjobs.in/2026/12/icar-cicfr-bhimtal-recruitment.html) | - | New | 2026-12-01 18:51:15 UTC |
@@ -145,12 +154,3 @@ _Last updated: 2026-12-01 18:51:17 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [UPSSSC Livestock Extension Officer Pay Mains Exam Fee 2026 for 1251 Post](https://rojgarresult.com/upsssc-livestock-extension-2026/) | - | Updated (1x) | 2026-12-01 12:40:17 UTC |
 | `rojgarresult_latest` | [UPSSSC Veterinary Pharmacist Pay Mains Exam Fee 2026 for 1308 Post](https://rojgarresult.com/upsssc-veterinary-pharmacist-2026/) | - | Updated (1x) | 2026-12-01 12:40:17 UTC |
 | `csir_jobs` | [advt_security_assistant_csir_cmeri_hnd.pdf](https://www.csir.res.in/sites/default/files/2026-12/advt_security_assistant_csir_cmeri_hnd.pdf) | - | New | 2026-12-01 10:22:15 UTC |
-| `csir_jobs` | [विस्तृत सूचना](https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada) | - | New | 2026-12-01 10:22:15 UTC |
-| `upsc_active` | [Recruitment cases kept on hold on account of Pending Litigations](https://www.upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/) | - | New | 2026-12-01 10:22:14 UTC |
-| `rojgarresult_latest` | [RPSC School Lecturer Special Education Exam City 2026 for 121 Post](https://rojgarresult.com/rpsc-school-lecturer-special-education-2026/) | - | New | 2026-12-01 10:22:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-project-associate-i-project-assistant-recruitment-2026-3086288) | - | New | 2026-12-01 10:22:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esi-pgimsr-recruitment-2026-junior-resident-tutor-demonstrator-3086291) | - | New | 2026-12-01 10:22:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-gorakhpur-project-scientist-recruitment-2026-3086303) | - | New | 2026-12-01 10:22:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/terc-junior-consultants-recruitment-2026-3086295) | - | New | 2026-12-01 10:22:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/terc-recruitment-2026-junior-consultant-3086297) | - | New | 2026-12-01 10:22:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nims-recruitment-2026-project-technical-support-3086255) | - | New | 2026-12-01 10:22:14 UTC |
