@@ -1,9 +1,21 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-01 14:54:17 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-01 16:47:08 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UPSSSC Health Worker Female ANM 2024 Final Result 2026 / Advt No 11-Exam/2024](https://rojgarresult.com/upsssc-health-worker-female-2024/) | - | New | 2026-12-01 16:47:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-basic-education-officer-bahraich-recruitment-2026-academic-3086500) | - | New | 2026-12-01 16:47:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/suryapet-collector-office-recruitment-2026-junior-assistant-3086512) | - | New | 2026-12-01 16:47:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-thiruvarur-support-person-recruitment-2026-3086504) | - | New | 2026-12-01 16:47:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/outr-vice-chancellor-recruitment-2026-3086498) | - | New | 2026-12-01 16:47:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ocac-recruitment-2026-software-engineer-and-assistant-manager-3086510) | - | New | 2026-12-01 16:47:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kv-gunupur-tgt-sanskrit-recruitment-2026-3086514) | - | New | 2026-12-01 16:47:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-para-legal-volunteers-recruitment-2026-3086506) | - | New | 2026-12-01 16:47:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ngt-consultant-recruitment-2026-3086492) | - | New | 2026-12-01 16:47:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-nr-temporary-faculty-recruitment-2026-3086508) | - | New | 2026-12-01 16:47:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-court-lakhisarai-recruitment-2026-clerk-stenographer-peon-3086496) | - | New | 2026-12-01 16:47:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/banka-civil-court-recruitment-2026-clerk-stenographer-peon-3086502) | - | New | 2026-12-01 16:47:06 UTC |
 | `rojgarresult_latest` | [IPA Indian Ports Association JE Junior Engineer Online Form 2026](https://rojgarresult.com/ipa-je-2026/) | - | New | 2026-12-01 14:54:15 UTC |
 | `rojgarresult_latest` | [HPPSC HPAS Admit Card 2026](https://rojgarresult.com/hppsc-hpas-2026/) | - | New | 2026-12-01 14:54:15 UTC |
 | `rojgarresult_latest` | [UPSSSC Exam Calendar 2026 : 01/01/2027 to 31/03/2027](https://rojgarresult.com/upsssc-admit-card/) | - | New | 2026-12-01 14:54:15 UTC |
@@ -142,15 +154,3 @@ _Last updated: 2026-12-01 14:54:17 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-recruitment-2026-project-research-scientist-3086276) | - | New | 2026-12-01 10:22:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/maids-project-research-scientist-ii-medical-recruitment-2026-3086282) | - | New | 2026-12-01 10:22:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dic-state-coordinator-recruitment-2026-3086284) | - | New | 2026-12-01 10:22:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dibd-recruitment-2026-intern-3086290) | - | New | 2026-12-01 10:22:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dic-senior-developer-team-lead-recruitment-2026-3086238) | - | New | 2026-12-01 10:22:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-ysrhu-contractual-teacher-recruitment-2026-3086286) | - | New | 2026-12-01 10:22:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/directorate-of-prisons-correctional-services-mizoram-recruitment-2027-3086257) | - | New | 2026-12-01 10:22:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dic-ux-designer-recruitment-2026-3086234) | - | New | 2026-12-01 10:22:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dic-head-recruitment-2026-3086236) | - | New | 2026-12-01 10:22:14 UTC |
-| `rbi_opportunities` | [Engagement of Part-time Bank’s Medical Consultant on Contract Basis with Fixed Hourly Remuneration at Reserve Bank of India, Aizawl](https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5234) | - | New | 2026-12-01 07:38:38 UTC |
-| `sbi_careers` | [GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682) | - | New | 2026-12-01 07:38:38 UTC |
-| `sbi_careers` | [Hindi / (521 KB)](https://sbi.co.in/documents/77530/57941334/01122026_SBI+-+CRPD-SCO-2026-27_32+-+Hindi.pdf/e230c462-5474-b42d-c889-24925a105b9c?t=1796104744849) | - | New | 2026-12-01 07:38:38 UTC |
-| `kvs_announcements` | [के. वि. सं.(मुख्यालय), ROs एवं ZIETS में सहायक आयुक्त (शैक्षिक), प्रशासनिक अधिकारियों, अनुभाग अधिकारियों तथा वित्त अधिकारियों के स्वीकृत पदों की संख्या का युक्तिकरण एवं पुनः आवंटन के संबंध में। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120186.pdf) | - | New | 2026-12-01 07:38:38 UTC |
-| `rojgarresult_latest` | [UPPSC Staff Nurse Result 2026](https://rojgarresult.com/uppsc-staff-nurse/) | - | New | 2026-12-01 07:38:38 UTC |
-| `sbi_careers` | [Apply Now](https://recruitment.sbi.bank.in/crpd-sco-2026-27-30/apply) | - | Updated (1x) | 2026-12-01 07:38:38 UTC |
