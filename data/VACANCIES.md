@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-02 18:34:51 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-02 22:32:36 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UPSC NDA Online Form 2027 for 394 Post](https://rojgarresult.com/upsc-nda-2027/) | - | New | 2026-12-02 22:32:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/eoi-phnom-penh-yoga-instructor-performer-recruitment-2026-3087041) | - | New | 2026-12-02 22:32:35 UTC |
+| `rojgarresult_latest` | [UPSC CDS I Online Form 2027 for 451 Post](https://rojgarresult.com/upsc-cds-2027/) | - | Updated (1x) | 2026-12-02 22:32:35 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bckv-young-professional-i-yp-i-recruitment-2026-3087023) | - | New | 2026-12-02 18:34:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/national-library-principal-library-and-information-recruitment-2027-3087027) | - | New | 2026-12-02 18:34:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-agartala-guest-faculty-bio-engineering-recruitment-2026-3087019) | - | New | 2026-12-02 18:34:50 UTC |
@@ -17,7 +20,6 @@ _Last updated: 2026-12-02 18:34:51 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/goa-university-junior-research-fellow-recruitment-2026-3087021) | - | New | 2026-12-02 18:34:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mamc-recruitment-2026-deo-mts-research-assistant-3087017) | - | New | 2026-12-02 18:34:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/milit-recruitment-2026-adjunct-faculty-3087031) | - | New | 2026-12-02 18:34:50 UTC |
-| `rojgarresult_latest` | [UPSC CDS I Online Form 2027](https://rojgarresult.com/upsc-cds-2027/) | - | New | 2026-12-02 16:34:31 UTC |
 | `indgovtjobs_latest` | [Northern Railway](https://www.indgovtjobs.in/2026/12/northern-railway-sports-quota.html) | - | New | 2026-12-02 16:34:31 UTC |
 | `indgovtjobs_latest` | [Punjab and Sind Bank](https://www.indgovtjobs.in/2026/12/punjab-and-sind-bank-so-recruitment.html) | - | New | 2026-12-02 16:34:31 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ubkv-research-assistant-recruitment-2026-3086977) | - | New | 2026-12-02 16:34:30 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-02 18:34:51 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/panchayat-samiti-naktideul-jogana-sahayak-recruitment-2026-3086763) | - | New | 2026-12-02 09:43:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-meghalaya-guest-faculty-electrical-engineering-recruitment-2026-3086740) | - | New | 2026-12-02 09:43:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-pune-project-assistant-chemistry-recruitment-2026-3086694) | - | New | 2026-12-02 09:43:33 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/klsgaci-dentist-recruitment-2026-3086759) | - | New | 2026-12-02 09:43:33 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/klsgaci-house-physician-recruitment-2026-3086761) | - | New | 2026-12-02 09:43:33 UTC |
