@@ -1,9 +1,23 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-01 22:42:34 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-02 04:54:34 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Haryana HSSC Group D CET Exam Notice 2026](https://rojgarresult.com/hssc-group-d-cet-2026/) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-madurai-village-panchayat-secretary-recruitment-2026-apply-online-3086587) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-sivaganga-village-panchayat-secretary-recruitment-2026-apply-online-3086593) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-nagapattinam-village-panchayat-secretary-recruitment-2026-apply-online-for-29-posts-3086597) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-ceeri-recruitment-2026-apply-online-for-17-project-assistant-jrf-and-more-posts-3086595) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tata-memorial-hospital-scientific-officer-recruitment-2026-apply-online-3086583) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/college-of-engineering-chengannur-data-entry-operator-trainee-recruitment-2026-walkin-3086566) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/department-of-biotechnology-director-recruitment-2026-apply-online-3086577) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vmmc-safdarjung-hospital-recruitment-2026-assistant-professor-3086579) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vmmc-sjh-recruitment-2026-project-nurse-3086581) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pmmmh-senior-resident-recruitment-2026-walkin-3086585) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dgfscdhg-laboratory-technician-recruitment-2027-apply-offline-3086590) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/oil-recruitment-2026-contractual-paramedical-hospital-technician-3086562) | - | New | 2026-12-02 04:54:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/petronet-lng-executive-and-non-executive-recruitment-2026-3086568) | - | New | 2026-12-02 04:54:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/saraswati-law-college-recruitment-2026-principal-3086560) | - | New | 2026-12-01 22:42:32 UTC |
 | `rojgarresult_latest` | [UCO Bank Apprentice Result 2026 for 530 Post](https://rojgarresult.com/uco-bank-apprentice-2026/) | - | New | 2026-12-01 20:57:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/balmer-lawrie-recruitment-2026-chief-operating-officer-3086544) | - | New | 2026-12-01 20:57:55 UTC |
@@ -140,17 +154,3 @@ _Last updated: 2026-12-01 22:42:34 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nihfw-recruitment-2026-professor-reader-3086317) | - | New | 2026-12-01 12:40:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ucms-assistant-professor-recruitment-2026-3081234) | - | New | 2026-12-01 12:40:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/burari-hospital-recruitment-2026-senior-resident-3086335) | - | New | 2026-12-01 12:40:17 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/delhi-university-recruitment-2026-laboratory-assistant-technical-assistant-3086347) | - | New | 2026-12-01 12:40:17 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hans-raj-college-university-of-delhi-recruitment-2026-walkin-for-4-research-assistant-field-investigator-posts-3086363) | - | New | 2026-12-01 12:40:17 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/department-of-commerce-csez-development-commissioner-recruitment-2026-apply-offline-3086365) | - | New | 2026-12-01 12:40:17 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niti-aayog-assistant-welfare-officer-recruitment-2026-apply-offline-3075705) | - | New | 2026-12-01 12:40:17 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhilai-recruitment-2026-project-associate-project-assistant-3086359) | - | New | 2026-12-01 12:40:17 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-raipur-recruitment-2026-apply-online-for-6-research-assistant-project-research-scientist-and-more-posts-3086392) | - | New | 2026-12-01 12:40:17 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pmb-store-keeper-recruitment-2027-3086315) | - | New | 2026-12-01 12:40:17 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nabcons-recruitment-2026-project-assistant-3086407) | - | New | 2026-12-01 12:40:17 UTC |
-| `upsc_active` | [Recruitment Cases kept on hold on account of Pending Litigations](https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/) | - | Updated (2x) | 2026-12-01 12:40:17 UTC |
-| `rojgarresult_latest` | [Railway RRB NTPC Graduate Level Exam Date 2026 for 3548 Post](https://rojgarresult.com/railway-rrb-ntpc-graduate-level-06-2026/) | - | Updated (1x) | 2026-12-01 12:40:17 UTC |
-| `rojgarresult_latest` | [UPSSSC Vidhan Bhavan Rakshak Guard Pay Mains Exam Fee 2026 for 170 Post](https://rojgarresult.com/upsssc-vidhan-bhavan-rakshak-2026/) | - | Updated (1x) | 2026-12-01 12:40:17 UTC |
-| `rojgarresult_latest` | [UPSSSC Computer Cadre Pay Mains Exam Fee 2026](https://rojgarresult.com/upsssc-computer-cadre-2026/) | - | Updated (1x) | 2026-12-01 12:40:17 UTC |
-| `rojgarresult_latest` | [UPSSSC Livestock Extension Officer Pay Mains Exam Fee 2026 for 1251 Post](https://rojgarresult.com/upsssc-livestock-extension-2026/) | - | Updated (1x) | 2026-12-01 12:40:17 UTC |
-| `rojgarresult_latest` | [UPSSSC Veterinary Pharmacist Pay Mains Exam Fee 2026 for 1308 Post](https://rojgarresult.com/upsssc-veterinary-pharmacist-2026/) | - | Updated (1x) | 2026-12-01 12:40:17 UTC |
