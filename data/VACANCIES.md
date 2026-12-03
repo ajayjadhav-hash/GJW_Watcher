@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-02 22:32:36 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-03 00:34:38 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iifm-assistant-professor-recruitment-2027-3087045) | - | New | 2026-12-03 00:34:36 UTC |
 | `rojgarresult_latest` | [UPSC NDA Online Form 2027 for 394 Post](https://rojgarresult.com/upsc-nda-2027/) | - | New | 2026-12-02 22:32:35 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/eoi-phnom-penh-yoga-instructor-performer-recruitment-2026-3087041) | - | New | 2026-12-02 22:32:35 UTC |
 | `rojgarresult_latest` | [UPSC CDS I Online Form 2027 for 451 Post](https://rojgarresult.com/upsc-cds-2027/) | - | Updated (1x) | 2026-12-02 22:32:35 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-02 22:32:36 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhubaneswar-project-research-scientist-i-recruitment-2026-3086724) | - | New | 2026-12-02 09:43:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/panchayat-samiti-naktideul-jogana-sahayak-recruitment-2026-3086763) | - | New | 2026-12-02 09:43:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-meghalaya-guest-faculty-electrical-engineering-recruitment-2026-3086740) | - | New | 2026-12-02 09:43:33 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-pune-project-assistant-chemistry-recruitment-2026-3086694) | - | New | 2026-12-02 09:43:33 UTC |
