@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-03 00:34:38 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-03 03:15:11 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [CPCL Executive Online Form 2026 for 41 Post](https://rojgarresult.com/cpcl-executive-2026/) | - | New | 2026-12-03 03:15:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppgcl-recruitment-2026-electrician-fitter-crane-operator-3087049) | - | New | 2026-12-03 03:15:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/assam-university-recruitment-2026-conservation-expert-technical-expert-3087047) | - | New | 2026-12-03 03:15:09 UTC |
+| `rojgarresult_latest` | [MPESB MP Police Constable Admit Card 2026 for 7500 Post](https://rojgarresult.com/mpesb-constable-2026/) | - | Updated (1x) | 2026-12-03 03:15:09 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iifm-assistant-professor-recruitment-2027-3087045) | - | New | 2026-12-03 00:34:36 UTC |
 | `rojgarresult_latest` | [UPSC NDA Online Form 2027 for 394 Post](https://rojgarresult.com/upsc-nda-2027/) | - | New | 2026-12-02 22:32:35 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/eoi-phnom-penh-yoga-instructor-performer-recruitment-2026-3087041) | - | New | 2026-12-02 22:32:35 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-03 00:34:38 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mlsu-research-associate-i-recruitment-2026-apply-online-3086713) | - | New | 2026-12-02 09:43:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-project-research-scientist-i-medical-recruitment-2026-3086755) | - | New | 2026-12-02 09:43:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-project-technical-support-iii-microbiology-recruitment-2026-3086771) | - | New | 2026-12-02 09:43:33 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/malkangiri-municipal-council-jalasathi-recruitment-2026-3086722) | - | New | 2026-12-02 09:43:33 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhubaneswar-project-research-scientist-i-recruitment-2026-3086724) | - | New | 2026-12-02 09:43:33 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/panchayat-samiti-naktideul-jogana-sahayak-recruitment-2026-3086763) | - | New | 2026-12-02 09:43:33 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-meghalaya-guest-faculty-electrical-engineering-recruitment-2026-3086740) | - | New | 2026-12-02 09:43:33 UTC |
