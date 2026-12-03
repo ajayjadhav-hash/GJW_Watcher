@@ -1,9 +1,19 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-03 17:43:59 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-03 19:33:19 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/di-schools-uttar-dinajpur-recruitment-2026-guest-teacher-group-c-3087434) | - | New | 2026-12-03 19:33:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dis-uttar-dinajpur-recruitment-2026-guest-teacher-group-c-3087438) | - | New | 2026-12-03 19:33:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/i-pr-state-information-commissioner-recruitment-2027-3087448) | - | New | 2026-12-03 19:33:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/i-pr-department-state-chief-information-commissioner-recruitment-2027-3087452) | - | New | 2026-12-03 19:33:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vit-faculty-recruitment-2026-3087440) | - | New | 2026-12-03 19:33:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/seraikela-kharsawan-civil-court-assistant-recruitment-2026-3087436) | - | New | 2026-12-03 19:33:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiesl-recruitment-2026-junior-aviation-technician-3087450) | - | New | 2026-12-03 19:33:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sbc-exports-recruitment-2026-junior-research-fellow-technician-3087442) | - | New | 2026-12-03 19:33:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-project-research-scientist-i-non-medical-recruitment-2026-3087444) | - | New | 2026-12-03 19:33:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sbc-exports-scientific-officer-recruitment-2026-3087446) | - | New | 2026-12-03 19:33:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ajnifm-ayurvedic-doctor-recruitment-2027-3087426) | - | New | 2026-12-03 17:43:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kerala-police-swimming-water-polo-coach-recruitment-2026-3087430) | - | New | 2026-12-03 17:43:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aps-pithoragarh-pgt-commerce-recruitment-2026-3087432) | - | New | 2026-12-03 17:43:57 UTC |
@@ -144,13 +154,3 @@ _Last updated: 2026-12-03 17:43:59 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ncert-dtp-operator-recruitment-2026-walkin-3087116) | - | New | 2026-12-03 07:56:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/becil-recruitment-2026-executive-it-3087200) | - | New | 2026-12-03 07:56:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-recruitment-2026-specialist-senior-resident-3087168) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgcub-recruitment-2026-walkin-for-5-assistant-professor-part-time-faculty-posts-3087121) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-guwahati-research-fellow-recruitment-2026-3087181) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nsktu-tirupati-recruitment-2027-apply-online-for-11-udc-group-c-mts-and-more-posts-3087205) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rites-expert-recruitment-2027-3087110) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-recruitment-2027-clerk-driver-3087179) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iior-young-professional-i-recruitment-2026-3087151) | - | New | 2026-12-03 07:56:48 UTC |
-| `rojgarresult_latest` | [DSHM Various Post Online Form 2026 for 800 Post](https://rojgarresult.com/dshm-various-post-2026/) | - | Updated (1x) | 2026-12-03 07:56:48 UTC |
-| `vizagsteel_careers` | [Carbon Border Adjustment Mechanism (CBAM)](https://www.vizagsteel.com/myindex.asp?tm=7&url=mktg_network_admin/pages/cbam.asp) | - | New | 2026-12-03 05:39:36 UTC |
-| `rojgarresult_latest` | [RBI Officers Grade A Online Form 2026 for 40 Post](https://rojgarresult.com/rbi-officers-grade-a-2026/) | - | New | 2026-12-03 05:39:35 UTC |
-| `rojgarresult_latest` | [UPESSC UP PGT Teacher Exam City 2026 for 2607 Post](https://rojgarresult.com/upessc-up-pgt-teacher-2026/) | - | New | 2026-12-03 05:39:35 UTC |
