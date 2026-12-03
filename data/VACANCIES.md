@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-03 15:37:07 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-03 17:43:59 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ajnifm-ayurvedic-doctor-recruitment-2027-3087426) | - | New | 2026-12-03 17:43:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kerala-police-swimming-water-polo-coach-recruitment-2026-3087430) | - | New | 2026-12-03 17:43:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aps-pithoragarh-pgt-commerce-recruitment-2026-3087432) | - | New | 2026-12-03 17:43:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/satara-dccb-data-protection-officer-dpo-recruitment-2026-3087428) | - | New | 2026-12-03 17:43:57 UTC |
 | `nalco_careers` | [Shares to be Transfered to IEPF](https://nalcoindia.com/wp-content/uploads/2026/12/List.pdf) | - | New | 2026-12-03 15:37:07 UTC |
 | `mecon_careers` | [Vendor Empanelment 1089 KB](https://www.meconlimited.co.in/Writereaddata/Downloads/Empanelment_Status_of_Bidders_for_Civil_ StructuralWorks.pdf) | - | Updated (2x) | 2026-12-03 15:37:07 UTC |
 | `rojgarresult_latest` | [CCL Apprentice Various Post Online Form 2026 For 1181 Post](https://rojgarresult.com/ccl-apprentice-2026/) | - | New | 2026-12-03 15:37:05 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-03 15:37:07 UTC | Showing latest 150 entries._
 | `vizagsteel_careers` | [Carbon Border Adjustment Mechanism (CBAM)](https://www.vizagsteel.com/myindex.asp?tm=7&url=mktg_network_admin/pages/cbam.asp) | - | New | 2026-12-03 05:39:36 UTC |
 | `rojgarresult_latest` | [RBI Officers Grade A Online Form 2026 for 40 Post](https://rojgarresult.com/rbi-officers-grade-a-2026/) | - | New | 2026-12-03 05:39:35 UTC |
 | `rojgarresult_latest` | [UPESSC UP PGT Teacher Exam City 2026 for 2607 Post](https://rojgarresult.com/upessc-up-pgt-teacher-2026/) | - | New | 2026-12-03 05:39:35 UTC |
-| `rojgarresult_latest` | [Rajasthan RPSC RAS Pre Admit Card 2026 for 607 Post](https://rojgarresult.com/rajasthan-rpsc-ras-2026/) | - | Updated (1x) | 2026-12-03 05:39:35 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhfws-south-24-parganas-recruitment-2026-apply-online-for-153-staff-nurse-community-health-assistant-and-more-posts-3087076) | - | New | 2026-12-03 05:39:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-west-bengal-recruitment-2026-apply-offline-for-13-deo-clk-driver-and-more-posts-3087090) | - | New | 2026-12-03 05:39:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ubkv-project-fellow-recruitment-2026-walkin-3087099) | - | New | 2026-12-03 05:39:34 UTC |
