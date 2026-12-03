@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-03 21:36:09 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-03 23:24:38 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sarkariresult_latest` | [Delhi DSHM Medical Officer and Other Post Online Form 2026 / Last Date : 16/12/2026](https://www.sarkariresult.com/2027/dshm-various-post-dec-2026/) | - | New | 2026-12-03 23:24:37 UTC |
+| `sarkariresult_latest` | [RRC NCR Group C And D Online Form 2026 / Last Date 31/12/2026](https://www.sarkariresult.com/2026/rrc-ncr-scouts-dec-2026/) | - | New | 2026-12-03 23:24:37 UTC |
+| `sarkariresult_latest` | [CCL Apprentices Ranchi Online Form 2026 / Last Date : 23/12/2026](https://www.sarkariresult.com/2026/ccl-apprentices-ranchi-dec26/) | - | New | 2026-12-03 23:24:37 UTC |
+| `sarkariresult_latest` | [Kerala High Court KHC Assistant Online Form 2026 / Last Date : 26/12/2026](https://www.sarkariresult.com/2026/kerala-hc-assistant-dec-2026/) | - | New | 2026-12-03 23:24:37 UTC |
+| `sarkariresult_latest` | [Reserve Bank of India RBI Officers Grade A Online Form 2026 / Last Date : 24/12/2026](https://www.sarkariresult.com/2026/rbi-officers-grade-a-dec26/) | - | New | 2026-12-03 23:24:37 UTC |
+| `sarkariresult_latest` | [MP NHM Staff Nurse Online Form 2026 / Last Date : 05/12/2026](https://www.sarkariresult.com/2026/mp-nhm-staff-nurse-nov26/) | - | Updated (1x) | 2026-12-03 23:24:37 UTC |
 | `rojgarresult_latest` | [Railway RRB Ministerial and Isolated Online Form 2026 for 191 Post](https://rojgarresult.com/rrb-ministerial-and-isolated-2026/) | - | New | 2026-12-03 21:36:07 UTC |
 | `rojgarresult_latest` | [UPPSC Various Post Online Form 2026](https://rojgarresult.com/uppsc-various-post-2026/) | - | New | 2026-12-03 21:36:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pesb-director-refineries-recruitment-2026-3087454) | - | New | 2026-12-03 21:36:07 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-03 21:36:09 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tiss-senior-executive-guest-house-and-event-mgmt-recruitment-2026-3087175) | - | New | 2026-12-03 07:56:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-pulgaon-recruitment-2026-3087202) | - | New | 2026-12-03 07:56:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-calicut-project-associate-i-recruitment-2026-apply-online-3087106) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sctimst-scientist-c-recruitment-2026-3087198) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csb-junior-research-fellow-jrf-recruitment-2026-3087118) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-jammu-junior-research-fellow-jrf-electrical-recruitment-2026-3087162) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jau-recruitment-2026-field-assistant-young-professional-3087183) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-delhi-ecruitment-2026-apply-online-for-3-project-research-scientist-and-project-technical-support-posts-3087108) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aft-consultant-section-officer-tribunal-officer-recruitment-2026-3087112) | - | New | 2026-12-03 07:56:48 UTC |
