@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-03 19:33:19 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-03 21:36:09 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Railway RRB Ministerial and Isolated Online Form 2026 for 191 Post](https://rojgarresult.com/rrb-ministerial-and-isolated-2026/) | - | New | 2026-12-03 21:36:07 UTC |
+| `rojgarresult_latest` | [UPPSC Various Post Online Form 2026](https://rojgarresult.com/uppsc-various-post-2026/) | - | New | 2026-12-03 21:36:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pesb-director-refineries-recruitment-2026-3087454) | - | New | 2026-12-03 21:36:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/di-schools-uttar-dinajpur-recruitment-2026-guest-teacher-group-c-3087434) | - | New | 2026-12-03 19:33:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dis-uttar-dinajpur-recruitment-2026-guest-teacher-group-c-3087438) | - | New | 2026-12-03 19:33:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/i-pr-state-information-commissioner-recruitment-2027-3087448) | - | New | 2026-12-03 19:33:16 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-03 19:33:19 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jau-recruitment-2026-field-assistant-young-professional-3087183) | - | New | 2026-12-03 07:56:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-delhi-ecruitment-2026-apply-online-for-3-project-research-scientist-and-project-technical-support-posts-3087108) | - | New | 2026-12-03 07:56:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aft-consultant-section-officer-tribunal-officer-recruitment-2026-3087112) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ncert-dtp-operator-recruitment-2026-walkin-3087116) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/becil-recruitment-2026-executive-it-3087200) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-recruitment-2026-specialist-senior-resident-3087168) | - | New | 2026-12-03 07:56:48 UTC |
