@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-04 04:51:37 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-04 05:53:21 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rbi_opportunities` | [Recruitment for the Post of Officers in Grade ‘A’ (Direct Recruit-DR) (On Probation-OP) (General) in Combined Seniority Group (CSG) Cadre - Panel Year (PY) - 2026 in Reserve Bank of India (RBI)](https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241) | - | New | 2026-12-04 05:53:20 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rri-science-communicator-social-media-recruitment-2027-3087504) | - | New | 2026-12-04 05:53:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-mandi-junior-research-fellowship-jrf-recruitment-2026-3087501) | - | New | 2026-12-04 05:53:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jmi-junior-research-fellow-jrf-project-associate-i-recruitment-2026-3087506) | - | New | 2026-12-04 05:53:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhfws-purulia-recruitment-2026-3087466) | - | New | 2026-12-04 04:51:35 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bhel-rajbhasha-hindi-translator-recruitment-2026-apply-online-3087486) | - | New | 2026-12-04 04:51:35 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-tirunelveli-panchayat-secretary-recruitment-2026-3087468) | - | New | 2026-12-04 04:51:35 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-04 04:51:37 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-research-recruitment-2026-3087187) | - | New | 2026-12-03 07:56:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aps-binnaguri-recruitment-2026-apply-offline-for-tgt-prts-and-more-posts-3087125) | - | New | 2026-12-03 07:56:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhu-junior-research-fellow-recruitment-2026-apply-offline-3087127) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-programme-officer-lalitpur-anganwadi-worker-recruitment-2026-3087153) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiita-junior-research-assistant-jra-recruitment-2026-3087155) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgug-endoscopy-technician-recruitment-2026-3087192) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-rmlims-project-technical-support-recruitment-2026-3087140) | - | New | 2026-12-03 07:56:48 UTC |
