@@ -1,9 +1,19 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-04 16:38:30 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-04 17:40:50 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `indgovtjobs_latest` | [PRSU Prayagraj](https://www.indgovtjobs.in/2026/12/prsu-faculty-recruitment.html) | - | New | 2026-12-04 17:40:48 UTC |
+| `indgovtjobs_latest` | [DMRC](https://www.indgovtjobs.in/2026/12/dmrc-executive-it-recruitment.html) | - | New | 2026-12-04 17:40:48 UTC |
+| `indgovtjobs_latest` | [Central Coalfields Limited](https://www.indgovtjobs.in/2026/12/central-coalfields-limited-apprentice.html) | - | New | 2026-12-04 17:40:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-transport-office-suryapet-road-safety-co-recruitment-2026-3087894) | - | New | 2026-12-04 17:40:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/utkal-university-recruitment-2026-field-investigator-3087890) | - | New | 2026-12-04 17:40:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-ism-dhanbad-research-assistant-ra-recruitment-2026-3087896) | - | New | 2026-12-04 17:40:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bjmc-senior-resident-recruitment-2026-3087892) | - | New | 2026-12-04 17:40:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dpa-recruitment-2027-assistant-executive-engineer-3087902) | - | New | 2026-12-04 17:40:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ilbs-junior-supporting-staff-recruitment-2026-3087900) | - | New | 2026-12-04 17:40:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bmrcl-recruitment-2027-legal-advisor-general-manager-3087898) | - | New | 2026-12-04 17:40:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-road-safety-committee-wanaparthy-district-recruitment-2026-3087860) | - | New | 2026-12-04 16:38:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/principal-district-court-sangareddy-recruitment-2026-special-judicial-3087870) | - | New | 2026-12-04 16:38:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-thanjavur-support-persons-recruitment-2026-3087856) | - | New | 2026-12-04 16:38:28 UTC |
@@ -144,13 +154,3 @@ _Last updated: 2026-12-04 16:38:30 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nidm-administrative-assistant-junior-assistant-recruitment-2027-3087591) | - | New | 2026-12-04 09:50:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhsrc-junior-consultant-recruitment-2026-3087608) | - | New | 2026-12-04 09:50:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ilbs-recruitment-2026-assistant-professor-and-consultant-3087622) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/minority-welfare-department-recruitment-2026-secondary-teacher-3087620) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-young-professional-i-recruitment-2026-3087598) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-ysrhu-teachers-recruitment-2026-3087612) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-ysrhu-contractual-teacher-recruitment-2026-3087616) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dfccil-agm-security-recruitment-2027-3087610) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kv-no-1-ishapore-recruitment-2026-vocational-instructor-3087604) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bsf-deputy-commandant-pilot-rotary-wing-helicopter-recruitment-2027-3087614) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cwc-recruitment-2026-young-professional-bangalore-3087594) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/national-seeds-corporation-trainee-recruitment-2026-3087600) | - | New | 2026-12-04 09:50:44 UTC |
-| `aai_careers` | [Registration Link](https://cdn.digialm.com/EForms/configuredHtml/33192/103218/a3Yjs7zkSPJlz2svSS/Index.html) | - | New | 2026-12-04 08:33:07 UTC |
