@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-03 23:24:38 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-04 03:28:06 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mdsu-guest-faculty-english-recruitment-2026-3087458) | - | New | 2026-12-04 03:28:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mdsu-guest-faculty-it-recruitment-2026-3087460) | - | New | 2026-12-04 03:28:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-delhi-junior-research-fellow-jrf-recruitment-2026-3087456) | - | New | 2026-12-04 03:28:05 UTC |
 | `sarkariresult_latest` | [Delhi DSHM Medical Officer and Other Post Online Form 2026 / Last Date : 16/12/2026](https://www.sarkariresult.com/2027/dshm-various-post-dec-2026/) | - | New | 2026-12-03 23:24:37 UTC |
 | `sarkariresult_latest` | [RRC NCR Group C And D Online Form 2026 / Last Date 31/12/2026](https://www.sarkariresult.com/2026/rrc-ncr-scouts-dec-2026/) | - | New | 2026-12-03 23:24:37 UTC |
 | `sarkariresult_latest` | [CCL Apprentices Ranchi Online Form 2026 / Last Date : 23/12/2026](https://www.sarkariresult.com/2026/ccl-apprentices-ranchi-dec26/) | - | New | 2026-12-03 23:24:37 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-03 23:24:38 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-collector-supplies-banswara-recruitment-2026-fair-price-shop-3087122) | - | New | 2026-12-03 07:56:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/inst-junior-research-fellow-recruitment-2026-apply-online-3078010) | - | New | 2026-12-03 07:56:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/orissa-high-court-ad-hoc-additional-district-judge-recruitment-2026-3087142) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tiss-senior-executive-guest-house-and-event-mgmt-recruitment-2026-3087175) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-pulgaon-recruitment-2026-3087202) | - | New | 2026-12-03 07:56:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-calicut-project-associate-i-recruitment-2026-apply-online-3087106) | - | New | 2026-12-03 07:56:48 UTC |
