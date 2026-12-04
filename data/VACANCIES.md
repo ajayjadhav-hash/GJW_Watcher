@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-04 18:42:48 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-04 23:43:38 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-trial-coordinator-recruitment-2026-3087916) | - | New | 2026-12-04 23:43:36 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-project-research-scientist-i-medical-recruitment-2026-3087904) | - | New | 2026-12-04 18:42:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-recruitment-2026-fellow-3087908) | - | New | 2026-12-04 18:42:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-project-nurse-iii-recruitment-2026-3087910) | - | New | 2026-12-04 18:42:46 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-04 18:42:48 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jk-bank-apprentice-recruitment-2026-pdf-3087646) | - | New | 2026-12-04 10:48:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-project-research-associate-research-recruitment-2026-3087618) | - | New | 2026-12-04 09:50:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/isi-research-associate-i-recruitment-2026-3087624) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-climate-change-mission-technical-assistant-recruitment-2026-3087589) | - | New | 2026-12-04 09:50:44 UTC |
