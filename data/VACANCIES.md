@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-04 17:40:50 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-04 18:42:48 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-project-research-scientist-i-medical-recruitment-2026-3087904) | - | New | 2026-12-04 18:42:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-recruitment-2026-fellow-3087908) | - | New | 2026-12-04 18:42:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-project-nurse-iii-recruitment-2026-3087910) | - | New | 2026-12-04 18:42:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/utkal-university-principal-recruitment-2026-3087914) | - | New | 2026-12-04 18:42:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-project-research-scientist-i-medical-recruitment-2026-3087906) | - | New | 2026-12-04 18:42:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sainik-school-kapurthala-recruitment-2027-ldc-tgt-3087912) | - | New | 2026-12-04 18:42:46 UTC |
 | `indgovtjobs_latest` | [PRSU Prayagraj](https://www.indgovtjobs.in/2026/12/prsu-faculty-recruitment.html) | - | New | 2026-12-04 17:40:48 UTC |
 | `indgovtjobs_latest` | [DMRC](https://www.indgovtjobs.in/2026/12/dmrc-executive-it-recruitment.html) | - | New | 2026-12-04 17:40:48 UTC |
 | `indgovtjobs_latest` | [Central Coalfields Limited](https://www.indgovtjobs.in/2026/12/central-coalfields-limited-apprentice.html) | - | New | 2026-12-04 17:40:48 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-04 17:40:50 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-project-research-associate-research-recruitment-2026-3087618) | - | New | 2026-12-04 09:50:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/isi-research-associate-i-recruitment-2026-3087624) | - | New | 2026-12-04 09:50:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-climate-change-mission-technical-assistant-recruitment-2026-3087589) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnpsc-recruitment-2027-assistant-engineer-and-chemist-3087596) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgiri-deputy-director-rural-craft-and-engineering-recruitment-2027-3087606) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iima-research-assistant-research-associate-recruitment-2026-3087602) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nidm-administrative-assistant-junior-assistant-recruitment-2027-3087591) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhsrc-junior-consultant-recruitment-2026-3087608) | - | New | 2026-12-04 09:50:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ilbs-recruitment-2026-assistant-professor-and-consultant-3087622) | - | New | 2026-12-04 09:50:44 UTC |
