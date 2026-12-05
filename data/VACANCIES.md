@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 05:41:58 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-05 06:42:13 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [NLC Nurse and Paramedics Online Form 2026 For 56 Post](https://rojgarresult.com/nlc-nurse-and-paramedics-2026/) | - | New | 2026-12-05 06:42:11 UTC |
+| `rojgarresult_latest` | [CBSE KVS NVS Teaching and Non Teaching Final Result 2026](https://rojgarresult.com/cbse-kvs-nvs-various-post-2025/) | - | New | 2026-12-05 06:42:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-project-engineer-recruitment-2026-apply-online-3087945) | - | New | 2026-12-05 06:42:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chennai-port-authority-chief-engineer-recruitment-2027-apply-online-3087944) | - | New | 2026-12-05 06:42:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-project-associate-recruitment-2026-apply-online-3087938) | - | New | 2026-12-05 06:42:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/du-research-assistant-political-science-recruitment-2026-3087937) | - | New | 2026-12-05 06:42:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gu-field-investigator-recruitment-2026-apply-online-3087940) | - | New | 2026-12-05 06:42:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-clinical-trial-coordinator-recruitment-2026-3087948) | - | New | 2026-12-05 06:42:11 UTC |
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (जैव प्रौद्योगिकी) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120517.pdf) | - | New | 2026-12-05 05:41:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ttcc-biobank-research-assistant-recruitment-2026-apply-offline-3087928) | - | New | 2026-12-05 05:41:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-junior-research-fellow-jrf-recruitment-2026-3079372) | - | New | 2026-12-05 05:41:56 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-05 05:41:58 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ccrh-senior-research-fellow-recruitment-2026-walkin-3087728) | - | New | 2026-12-04 11:51:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gsphc-graduate-apprentice-recruitment-2026-3087690) | - | New | 2026-12-04 11:51:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niftem-junior-research-fellow-jrf-recruitment-2026-3087697) | - | New | 2026-12-04 11:51:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nabfid-chief-executive-officer-ceo-fme-recruitment-2026-3087678) | - | New | 2026-12-04 11:51:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upstdc-manager-vyavasthapak-recruitment-2026-3087634) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbu-research-assistant-recruitment-2026-3087657) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-perambalur-village-panchayat-secretary-recruitment-2026-apply-online-for-20-posts-3087659) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-ariyalur-village-panchayat-secretary-recruitment-2026-apply-online-for-44-posts-3087661) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-junior-field-lab-helper-soil-and-water-recruitment-2026-3087654) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhubaneswar-project-technical-support-ii-recruitment-2026-3087667) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dsc-lady-supervisor-female-recruitment-2027-3087642) | - | New | 2026-12-04 10:48:27 UTC |
