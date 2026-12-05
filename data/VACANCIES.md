@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 18:16:06 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-05 19:19:35 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igrua-assistant-recruitment-2026-3088150) | - | New | 2026-12-05 19:19:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igrua-instructor-airframe-and-power-plant-recruitment-2026-3088152) | - | New | 2026-12-05 19:19:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hrh-recruitment-2026-senior-resident-3088148) | - | New | 2026-12-05 19:19:33 UTC |
 | `sarkariresult_latest` | [UP Police Sub Inspector SI Online Form 2026 / Last Date : 04/01/2027](https://www.sarkariresult.com/2027/up-police-sub-inspector-dec26/) | - | New | 2026-12-05 18:16:04 UTC |
 | `sarkariresult_latest` | [National Seeds Corporation NSC Various Post Online Form 2026 / Last Date : 08/01/2027](https://www.sarkariresult.com/2026/nsc-various-post-dec26/) | - | New | 2026-12-05 18:16:04 UTC |
 | `sarkariresult_latest` | [NLC India Paramedical Various Post Online Form 2026 / Last Date : 04/01/2027](https://www.sarkariresult.com/2026/nlc-india-paramedical-dec26/) | - | New | 2026-12-05 18:16:04 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-05 18:16:06 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-jr-engineer-recruitment-2026-walk-in-3087962) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mprdc-management-assistant-recruitment-2026-apply-online-3087964) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/central-university-of-kerala-recruitment-2026-apply-online-for-3-office-assistant-lab-assistant-posts-3087988) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/himtu-vice-chancellor-recruitment-2026-3087953) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hpwwma-recruitment-2026-apply-online-for-14-senior-consultant-consultant-and-more-posts-3087979) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-delhi-project-research-scientist-ii-recruitment-2026-apply-online-3087960) | - | New | 2026-12-05 08:02:29 UTC |
