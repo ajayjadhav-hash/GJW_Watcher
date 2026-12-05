@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 11:43:50 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-05 12:44:10 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [IOCL Panipat Refinery Apprentice Online Form 2026 For 324 Post](https://rojgarresult.com/iocl-panipat-refinery-apprentice-2026/) | - | New | 2026-12-05 12:44:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-project-associate-1b-task-80-recruitment-2026-3088102) | - | New | 2026-12-05 12:44:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drsc-kamareddy-district-road-safety-coordinator-recruitment-2026-3088110) | - | New | 2026-12-05 12:44:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-rourkela-junior-research-fellow-jrf-recruitment-2026-3088118) | - | New | 2026-12-05 12:44:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/calicut-university-programme-co-ordinator-nss-recruitment-2026-3088108) | - | New | 2026-12-05 12:44:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cskhpkv-young-professional-ii-recruitment-2026-3088106) | - | New | 2026-12-05 12:44:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cskhpkv-junior-research-fellow-entomology-recruitment-2026-3088112) | - | New | 2026-12-05 12:44:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aus-multi-tasking-staff-recruitment-2026-3088104) | - | New | 2026-12-05 12:44:08 UTC |
 | `employmentnews_gov` | [AICTE Placement Portal](https://placement.aicte-india.org/) | - | New | 2026-12-05 11:43:48 UTC |
 | `employmentnews_gov` | [Jobs through NCS](https://www.ncs.gov.in/Pages/default.aspx) | - | New | 2026-12-05 11:43:48 UTC |
 | `employmentnews_gov` | [Events & Highlights](https://www.publicationsdivision.nic.in/index.php?route=eventsandhighlights/eventsandhighlights) | - | New | 2026-12-05 11:43:48 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-05 11:43:50 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlc-nurse-and-paramedics-recruitment-2027-3087920) | - | New | 2026-12-05 04:40:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hpsebl-apprentice-recruitment-2026-3087924) | - | New | 2026-12-05 04:40:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlu-delhi-legal-research-expert-senior-consultant-recruitment-2026-3087918) | - | New | 2026-12-05 04:40:18 UTC |
-| `indgovtjobs_latest` | [NSTL DRDO](https://www.indgovtjobs.in/2026/11/nstl-drdo-apprentice-recruitment.html) | - | New | 2026-12-05 03:34:53 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-trial-coordinator-recruitment-2026-3087916) | - | New | 2026-12-04 23:43:36 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-project-research-scientist-i-medical-recruitment-2026-3087904) | - | New | 2026-12-04 18:42:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-recruitment-2026-fellow-3087908) | - | New | 2026-12-04 18:42:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-project-nurse-iii-recruitment-2026-3087910) | - | New | 2026-12-04 18:42:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/utkal-university-principal-recruitment-2026-3087914) | - | New | 2026-12-04 18:42:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-project-research-scientist-i-medical-recruitment-2026-3087906) | - | New | 2026-12-04 18:42:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sainik-school-kapurthala-recruitment-2027-ldc-tgt-3087912) | - | New | 2026-12-04 18:42:46 UTC |
