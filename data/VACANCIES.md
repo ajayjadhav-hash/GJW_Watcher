@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 03:34:55 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-05 04:40:19 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Union Bank SO Specialist Officer Result 2026](https://rojgarresult.com/union-bank-so-2026/) | - | New | 2026-12-05 04:40:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlc-nurse-and-paramedics-recruitment-2027-3087920) | - | New | 2026-12-05 04:40:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hpsebl-apprentice-recruitment-2026-3087924) | - | New | 2026-12-05 04:40:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlu-delhi-legal-research-expert-senior-consultant-recruitment-2026-3087918) | - | New | 2026-12-05 04:40:18 UTC |
 | `indgovtjobs_latest` | [NSTL DRDO](https://www.indgovtjobs.in/2026/11/nstl-drdo-apprentice-recruitment.html) | - | New | 2026-12-05 03:34:53 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-trial-coordinator-recruitment-2026-3087916) | - | New | 2026-12-04 23:43:36 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-project-research-scientist-i-medical-recruitment-2026-3087904) | - | New | 2026-12-04 18:42:46 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-05 03:34:55 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spu-field-investigator-recruitment-2026-3087665) | - | New | 2026-12-04 10:48:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iocl-panipat-refinery-apprentice-recruitment-2026-3087632) | - | New | 2026-12-04 10:48:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-and-child-development-corporation-araria-recruitment-2026-multi-3087663) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aniims-recruitment-2026-project-research-scientist-3087652) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/crpf-asi-steno-head-constable-recruitment-2026-3087638) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jk-bank-apprentice-recruitment-2026-pdf-3087646) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-project-research-associate-research-recruitment-2026-3087618) | - | New | 2026-12-04 09:50:44 UTC |
