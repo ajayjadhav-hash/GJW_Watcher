@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 15:33:55 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-05 18:16:06 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sarkariresult_latest` | [UP Police Sub Inspector SI Online Form 2026 / Last Date : 04/01/2027](https://www.sarkariresult.com/2027/up-police-sub-inspector-dec26/) | - | New | 2026-12-05 18:16:04 UTC |
+| `sarkariresult_latest` | [National Seeds Corporation NSC Various Post Online Form 2026 / Last Date : 08/01/2027](https://www.sarkariresult.com/2026/nsc-various-post-dec26/) | - | New | 2026-12-05 18:16:04 UTC |
+| `sarkariresult_latest` | [NLC India Paramedical Various Post Online Form 2026 / Last Date : 04/01/2027](https://www.sarkariresult.com/2026/nlc-india-paramedical-dec26/) | - | New | 2026-12-05 18:16:04 UTC |
+| `sarkariresult_latest` | [IOCL Panipat Refinery Apprentice Online Form 2026 / Last Date : 20/12/2026](https://www.sarkariresult.com/2026/iocl-apprentice-dec-2026/) | - | New | 2026-12-05 18:16:04 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-senior-resident-recruitment-2026-3088146) | - | New | 2026-12-05 18:16:04 UTC |
 | `rojgarresult_latest` | [Bihar STET Answer Key 2026 / Teacher Eligibility Test](https://rojgarresult.com/bihar-stet-2026/) | - | New | 2026-12-05 15:33:53 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/regional-ayurvedic-and-unani-officer-ballia-recruitment-2026-yoga-3088144) | - | New | 2026-12-05 15:33:53 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cift-research-assistant-recruitment-2026-3088140) | - | New | 2026-12-05 15:33:53 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-05 15:33:55 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/himtu-vice-chancellor-recruitment-2026-3087953) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hpwwma-recruitment-2026-apply-online-for-14-senior-consultant-consultant-and-more-posts-3087979) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-delhi-project-research-scientist-ii-recruitment-2026-apply-online-3087960) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmo-dnh-recruitment-2026-apply-offline-for-14-specialist-doctor-physician-and-more-posts-3080965) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/smha-assam-member-recruitment-2026-apply-online-for-12-posts-3087982) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ippb-cyber-security-expert-recruitment-2026-3087984) | - | New | 2026-12-05 08:02:29 UTC |
-| `rojgarresult_latest` | [NLC Nurse and Paramedics Online Form 2026 For 56 Post](https://rojgarresult.com/nlc-nurse-and-paramedics-2026/) | - | New | 2026-12-05 06:42:11 UTC |
-| `rojgarresult_latest` | [CBSE KVS NVS Teaching and Non Teaching Final Result 2026](https://rojgarresult.com/cbse-kvs-nvs-various-post-2025/) | - | New | 2026-12-05 06:42:11 UTC |
