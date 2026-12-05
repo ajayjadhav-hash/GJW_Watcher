@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 13:57:44 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-05 14:48:19 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-hospital-peddapalli-civil-assistant-surgeon-recruitment-2026-3088132) | - | New | 2026-12-05 14:48:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-sessions-judge-sbs-nagar-stenographer-gr-iii-recruitment-2027-3088134) | - | New | 2026-12-05 14:48:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vssut-guest-faculty-recruitment-2026-3088126) | - | New | 2026-12-05 14:48:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/oav-lakadipala-recruitment-2026-assistant-cook-warden-3088128) | - | New | 2026-12-05 14:48:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-latur-peon-recruitment-2026-3088130) | - | New | 2026-12-05 14:48:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aaiclas-senior-consultant-airport-systems-recruitment-2026-3088136) | - | New | 2026-12-05 14:48:16 UTC |
 | `sbi_careers` | [INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/05122026_SCO_22_INT_SCH.pdf/2d6d2413-22a8-24bb-b1fa-b21b6fb8b541?t=1796474266914) | - | New | 2026-12-05 13:57:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/arts-commerce-and-science-college-palus-recruitment-2026-botany-3088120) | - | New | 2026-12-05 13:57:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bangalore-university-guest-faculty-recruitment-2026-3088122) | - | New | 2026-12-05 13:57:42 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-05 13:57:44 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-project-associate-recruitment-2026-apply-online-3087938) | - | New | 2026-12-05 06:42:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/du-research-assistant-political-science-recruitment-2026-3087937) | - | New | 2026-12-05 06:42:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gu-field-investigator-recruitment-2026-apply-online-3087940) | - | New | 2026-12-05 06:42:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-clinical-trial-coordinator-recruitment-2026-3087948) | - | New | 2026-12-05 06:42:11 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (जैव प्रौद्योगिकी) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120517.pdf) | - | New | 2026-12-05 05:41:56 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ttcc-biobank-research-assistant-recruitment-2026-apply-offline-3087928) | - | New | 2026-12-05 05:41:56 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-junior-research-fellow-jrf-recruitment-2026-3079372) | - | New | 2026-12-05 05:41:56 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-cuddalore-panchayat-secretary-recruitment-2026-apply-online-for-72-posts-3087932) | - | New | 2026-12-05 05:41:56 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/du-project-associate-i-recruitment-2026-3087935) | - | New | 2026-12-05 05:41:56 UTC |
