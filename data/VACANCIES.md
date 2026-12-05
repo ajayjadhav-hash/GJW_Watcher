@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 04:40:19 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-05 05:41:58 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (जैव प्रौद्योगिकी) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120517.pdf) | - | New | 2026-12-05 05:41:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ttcc-biobank-research-assistant-recruitment-2026-apply-offline-3087928) | - | New | 2026-12-05 05:41:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-junior-research-fellow-jrf-recruitment-2026-3079372) | - | New | 2026-12-05 05:41:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-cuddalore-panchayat-secretary-recruitment-2026-apply-online-for-72-posts-3087932) | - | New | 2026-12-05 05:41:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/du-project-associate-i-recruitment-2026-3087935) | - | New | 2026-12-05 05:41:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spa-vijayawada-recruitment-2027-assistant-professor-3087926) | - | New | 2026-12-05 05:41:56 UTC |
 | `rojgarresult_latest` | [Union Bank SO Specialist Officer Result 2026](https://rojgarresult.com/union-bank-so-2026/) | - | New | 2026-12-05 04:40:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlc-nurse-and-paramedics-recruitment-2027-3087920) | - | New | 2026-12-05 04:40:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hpsebl-apprentice-recruitment-2026-3087924) | - | New | 2026-12-05 04:40:18 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-05 04:40:19 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-junior-field-lab-helper-soil-and-water-recruitment-2026-3087654) | - | New | 2026-12-04 10:48:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhubaneswar-project-technical-support-ii-recruitment-2026-3087667) | - | New | 2026-12-04 10:48:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dsc-lady-supervisor-female-recruitment-2027-3087642) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nttl-mumbai-recruitment-2026-instrument-attendant-technical-officer-3087644) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/calicut-university-assistant-professor-on-contract-recruitment-2026-3087626) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/office-of-the-deputy-commissioner-gumla-house-father-recruitment-2026-3087656) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spu-field-investigator-recruitment-2026-3087665) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iocl-panipat-refinery-apprentice-recruitment-2026-3087632) | - | New | 2026-12-04 10:48:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-and-child-development-corporation-araria-recruitment-2026-multi-3087663) | - | New | 2026-12-04 10:48:27 UTC |
