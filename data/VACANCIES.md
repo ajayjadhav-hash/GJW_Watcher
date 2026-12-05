@@ -1,9 +1,19 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 09:50:50 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-05 10:46:47 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jjm-recruitment-2026-project-manager-3088051) | - | New | 2026-12-05 10:46:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iet-lucknow-junior-research-assistant-jra-recruitment-2026-3088048) | - | New | 2026-12-05 10:46:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drsc-kamareddy-district-road-safety-coordinator-recruitment-2026-3088069) | - | New | 2026-12-05 10:46:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhs-mayiladuthurai-block-account-assistant-recruitment-2026-apply-offline-3088058) | - | New | 2026-12-05 10:46:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spsc-assistant-engineer-agriculture-recruitment-2027-3088063) | - | New | 2026-12-05 10:46:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sknau-outsource-faculty-recruitment-2026-3088065) | - | New | 2026-12-05 10:46:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrida-experts-consultants-recruitment-2026-3088056) | - | New | 2026-12-05 10:46:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrida-recruitment-2027-apply-online-for-8-product-manager-young-civil-engineer-posts-3088060) | - | New | 2026-12-05 10:46:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-it-cell-recruitment-2026-young-professional-research-associate-3088071) | - | New | 2026-12-05 10:46:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-research-associate-ra-recruitment-2026-3088073) | - | New | 2026-12-05 10:46:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hnbgu-guest-faculty-zoology-recruitment-2026-3088035) | - | New | 2026-12-05 09:50:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/university-of-allahabad-junior-research-assistant-jra-recruitment-2027-3088043) | - | New | 2026-12-05 09:50:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cupb-senior-project-associate-recruitment-2026-3088039) | - | New | 2026-12-05 09:50:48 UTC |
@@ -144,13 +154,3 @@ _Last updated: 2026-12-05 09:50:50 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhopal-recruitment-2026-consultant-psychiatrist-psychiatrist-3087796) | - | New | 2026-12-04 14:22:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhopal-recruitment-2026-deo-multipurpose-worker-3087812) | - | New | 2026-12-04 14:22:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hsacs-lab-technician-recruitment-2026-3087794) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ku-assistant-professor-contractual-recruitment-2026-3087788) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nst-recruitment-2027-assistant-stenographer-3087782) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mea-consultant-in-cccs-recruitment-2026-3087798) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/becil-recruitment-2026-driver-radiotherapy-technician-3087818) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/degs-aadhaar-operator-recruitment-2026-3087786) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collectorate-khagaria-pds-dealer-fair-price-shop-recruitment-2026-3087816) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dm-khagaria-public-distribution-system-dealer-recruitment-2026-3087822) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-andhra-pradesh-recruitment-2026-guest-faculty-3087802) | - | New | 2026-12-04 14:22:22 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से सहायक अभियंता (सिविल) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120491.pdf) | - | New | 2026-12-04 13:00:40 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से वित्त अधिकारी के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120414.pdf) | - | New | 2026-12-04 13:00:40 UTC |
