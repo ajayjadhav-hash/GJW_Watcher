@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 12:44:10 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-05 13:57:44 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sbi_careers` | [INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/05122026_SCO_22_INT_SCH.pdf/2d6d2413-22a8-24bb-b1fa-b21b6fb8b541?t=1796474266914) | - | New | 2026-12-05 13:57:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/arts-commerce-and-science-college-palus-recruitment-2026-botany-3088120) | - | New | 2026-12-05 13:57:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bangalore-university-guest-faculty-recruitment-2026-3088122) | - | New | 2026-12-05 13:57:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gpsc-superintending-engineer-construction-class-1-recruitment-2026-3088124) | - | New | 2026-12-05 13:57:42 UTC |
+| `rojgarresult_latest` | [Rajasthan RSSB CET Senior Secondary Answer Key 2026](https://rojgarresult.com/rssb-cet-2026/) | - | Updated (1x) | 2026-12-05 13:57:42 UTC |
 | `rojgarresult_latest` | [IOCL Panipat Refinery Apprentice Online Form 2026 For 324 Post](https://rojgarresult.com/iocl-panipat-refinery-apprentice-2026/) | - | New | 2026-12-05 12:44:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-project-associate-1b-task-80-recruitment-2026-3088102) | - | New | 2026-12-05 12:44:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drsc-kamareddy-district-road-safety-coordinator-recruitment-2026-3088110) | - | New | 2026-12-05 12:44:08 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-05 12:44:10 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-junior-research-fellow-jrf-recruitment-2026-3079372) | - | New | 2026-12-05 05:41:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-cuddalore-panchayat-secretary-recruitment-2026-apply-online-for-72-posts-3087932) | - | New | 2026-12-05 05:41:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/du-project-associate-i-recruitment-2026-3087935) | - | New | 2026-12-05 05:41:56 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spa-vijayawada-recruitment-2027-assistant-professor-3087926) | - | New | 2026-12-05 05:41:56 UTC |
-| `rojgarresult_latest` | [Union Bank SO Specialist Officer Result 2026](https://rojgarresult.com/union-bank-so-2026/) | - | New | 2026-12-05 04:40:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlc-nurse-and-paramedics-recruitment-2027-3087920) | - | New | 2026-12-05 04:40:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hpsebl-apprentice-recruitment-2026-3087924) | - | New | 2026-12-05 04:40:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlu-delhi-legal-research-expert-senior-consultant-recruitment-2026-3087918) | - | New | 2026-12-05 04:40:18 UTC |
