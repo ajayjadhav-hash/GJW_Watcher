@@ -1,9 +1,28 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 08:02:30 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-05 08:56:59 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gandhigram-rural-institute-recruitment-2026-guest-faculty-3087997) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-kallakurichi-panchayat-secretary-recruitment-2026-apply-online-for-49-posts-3088001) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-mayiladuthurai-village-panchayat-secretary-recruitment-2026-3088004) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-ranipet-village-panchayat-secretary-recruitment-2026-3088006) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-thanjavur-panchayat-secretary-recruitment-2026-3088008) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-salem-village-panchayat-secretary-recruitment-2026-3088009) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-theni-village-panchayat-secretary-recruitment-2026-3088013) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-tiruchirappalli-panchayat-secretary-recruitment-2026-3088015) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-tirupattur-village-panchayat-secretary-recruitment-2026-3088017) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-tiruppur-village-panchayat-secretary-recruitment-2026-3088019) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-tiruvannamalai-village-panchayat-secretary-recruitment-2026-3088021) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-vellore-village-panchayat-secretary-recruitment-2026-3088023) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wcsc-dwd-recruitment-2026-chairperson-child-welfare-committee-3088011) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uok-vice-chancellor-recruitment-2027-3088027) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iisc-recruitment-2026-officer-level-executive-level-3087999) | - | New | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ksou-technical-assistant-recruitment-2026-3088029) | - | New | 2026-12-05 08:56:57 UTC |
+| `rojgarresult_latest` | [RCFL Trainee Various Post Online Form 2026 for 56 Post](https://rojgarresult.com/rcfl-trainee-post-2026/) | - | Updated (1x) | 2026-12-05 08:56:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-recruitment-2026-project-technical-support-3087995) | - | New | 2026-12-05 08:56:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/biada-recruitment-2026-executive-director-3087993) | - | New | 2026-12-05 08:56:56 UTC |
 | `rojgarresult_latest` | [IOCL Apprentice Online Form 2026 For 324 Post](https://rojgarresult.com/iocl-apprentice-2026/) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-kolkata-project-technical-support-ii-recruitment-2026-3087951) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-laboratory-assistant-recruitment-2026-3087966) | - | New | 2026-12-05 08:02:29 UTC |
@@ -135,22 +154,3 @@ _Last updated: 2026-12-05 08:02:30 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-cecri-recruitment-2026-fitter-electrician-plumber-3087747) | - | New | 2026-12-04 13:00:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sknau-guest-faculty-recruitment-2026-3087744) | - | New | 2026-12-04 13:00:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-patiala-support-person-recruitment-2026-3087750) | - | New | 2026-12-04 13:00:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/punjabi-university-section-officer-auditor-recruitment-2026-3087775) | - | New | 2026-12-04 13:00:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iop-system-engineer-open-source-recruitment-2026-3087771) | - | New | 2026-12-04 13:00:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-research-associate-ra-recruitment-2026-3087766) | - | New | 2026-12-04 13:00:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcc-interventional-radiologist-recruitment-2026-3087760) | - | New | 2026-12-04 13:00:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-rmlims-junior-research-assistant-recruitment-2026-3087752) | - | New | 2026-12-04 13:00:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-project-research-scientist-3087756) | - | New | 2026-12-04 13:00:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-research-associate-i-biochemical-recruitment-2026-3087768) | - | New | 2026-12-04 13:00:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-imtech-project-associate-i-pat-i-recruitment-2026-3087754) | - | New | 2026-12-04 13:00:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgu-teaching-assistant-food-technology-recruitment-2026-3087773) | - | New | 2026-12-04 13:00:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cris-executive-rfid-recruitment-2026-3087764) | - | New | 2026-12-04 13:00:40 UTC |
-| `rojgarresult_latest` | [SSC CPO SI 2025 Tier II Answer Key 2026](https://rojgarresult.com/ssc-cpo-si-result/) | - | Updated (1x) | 2026-12-04 13:00:40 UTC |
-| `rojgarresult_latest` | [UP Police SI Sub Inspector Online Form 2026 for 1668 Post](https://rojgarresult.com/up-police-si-2026/) | - | New | 2026-12-04 11:51:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ubkv-technical-assistant-ta-recruitment-2026-3087702) | - | New | 2026-12-04 11:51:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-project-assistant-computer-science-recruitment-2026-3087720) | - | New | 2026-12-04 11:51:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sgpgims-project-technical-support-i-recruitment-2026-3087724) | - | New | 2026-12-04 11:51:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dme-recruitment-2026-junior-resident-senior-resident-3087682) | - | New | 2026-12-04 11:51:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dme-recruitment-2026-professor-associate-professor-3087672) | - | New | 2026-12-04 11:51:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-virudhunagar-gram-panchayat-secretary-recruitment-2026-apply-online-for-57-posts-3087670) | - | New | 2026-12-04 11:51:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-project-technical-support-recruitment-2026-apply-online-3087730) | - | New | 2026-12-04 11:51:12 UTC |
