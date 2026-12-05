@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 14:48:19 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-05 15:33:55 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Bihar STET Answer Key 2026 / Teacher Eligibility Test](https://rojgarresult.com/bihar-stet-2026/) | - | New | 2026-12-05 15:33:53 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/regional-ayurvedic-and-unani-officer-ballia-recruitment-2026-yoga-3088144) | - | New | 2026-12-05 15:33:53 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cift-research-assistant-recruitment-2026-3088140) | - | New | 2026-12-05 15:33:53 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cift-young-professional-i-recruitment-2026-3088142) | - | New | 2026-12-05 15:33:53 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cao-budgam-krishi-udyami-ku-agricultural-entrepreneur-recruitment-2026-3088138) | - | New | 2026-12-05 15:33:53 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-hospital-peddapalli-civil-assistant-surgeon-recruitment-2026-3088132) | - | New | 2026-12-05 14:48:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-sessions-judge-sbs-nagar-stenographer-gr-iii-recruitment-2027-3088134) | - | New | 2026-12-05 14:48:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vssut-guest-faculty-recruitment-2026-3088126) | - | New | 2026-12-05 14:48:16 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-05 14:48:19 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ippb-cyber-security-expert-recruitment-2026-3087984) | - | New | 2026-12-05 08:02:29 UTC |
 | `rojgarresult_latest` | [NLC Nurse and Paramedics Online Form 2026 For 56 Post](https://rojgarresult.com/nlc-nurse-and-paramedics-2026/) | - | New | 2026-12-05 06:42:11 UTC |
 | `rojgarresult_latest` | [CBSE KVS NVS Teaching and Non Teaching Final Result 2026](https://rojgarresult.com/cbse-kvs-nvs-various-post-2025/) | - | New | 2026-12-05 06:42:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-project-engineer-recruitment-2026-apply-online-3087945) | - | New | 2026-12-05 06:42:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chennai-port-authority-chief-engineer-recruitment-2027-apply-online-3087944) | - | New | 2026-12-05 06:42:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-project-associate-recruitment-2026-apply-online-3087938) | - | New | 2026-12-05 06:42:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/du-research-assistant-political-science-recruitment-2026-3087937) | - | New | 2026-12-05 06:42:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gu-field-investigator-recruitment-2026-apply-online-3087940) | - | New | 2026-12-05 06:42:11 UTC |
