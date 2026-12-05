@@ -1,9 +1,75 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 10:46:47 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-05 11:43:50 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `employmentnews_gov` | [AICTE Placement Portal](https://placement.aicte-india.org/) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Jobs through NCS](https://www.ncs.gov.in/Pages/default.aspx) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Events & Highlights](https://www.publicationsdivision.nic.in/index.php?route=eventsandhighlights/eventsandhighlights) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Photo Gallery](https://www.publicationsdivision.nic.in/index.php?route=page/gallery_all) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Films Division](http://filmsdivision.org/) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Central Bureau of Communication](http://www.davp.nic.in/) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [DD News](http://www.ddinews.gov.in/) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [All India Radio News](https://newsonair.gov.in/) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Press Information Bureau](https://pib.gov.in/) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [DPD Journals](http://yojana.gov.in/) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Publications Division Website](https://www.publicationsdivision.nic.in/) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Ministry of I & B](https://mib.gov.in/) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Read More...](https://employmentnews.gov.in/NewEmp/AboutUs.aspx) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [IISF 2024: Showcasing India's Scientific Prowess, Inspiring Global Collaboration](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=WebExclusive&k=20103) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Mission Mausam: Driving Innovations in Weather Forecasting](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=WebExclusive&k=20104) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [From Grassroots to Global: AYUSH's Expanding Reach in Health, Innovation, Employment](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=WebExclusive&k=30099) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [From Kitchen Scraps to Clean Energy: CSIR's AGR Technology Converts Waste to Wealth](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=WebExclusive&k=30100) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Driving Agricultural Transformation with UAV Technology](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=WebExclusive&k=30101) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Career Paths and Opportunities in Behavioral Economics](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=InDepthJobs&k=120368) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [7 Soft Skills that Matter More than Your Degree](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=InDepthJobs&k=120369) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Ocean Engineering: Defence, Energy, Research and Beyond](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=InDepthJobs&k=120371) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Drive Forward: Careers in India’s Electric Vehicle Ecosystem](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=InDepthJobs&k=120372) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Careers in Motion: Why Logistics is the Next Big Opportunity](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=InDepthJobs&k=120373) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Celebrating the Hockey Wizard Major Dhyan Chand National Sports Day Special](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=SpecialContent&k=119) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Year-End Review 2024 Ministry of Social Justice and Empowerment](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=SpecialContent&k=130679) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Khelo India Winter Games 2025: Unleashing India's Winter Sporting Potential](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=SpecialContent&k=130680) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [75 Years of the Indian Constitution](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=SpecialContent&k=130681) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Empowering Consumers and Farmers The Twin Benefits of Farm to Fork](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=SpecialContent&k=130682) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [View More](https://employmentnews.gov.in/NewEmp/AllJobs.aspx?k=All) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Guideline](https://employmentnews.gov.in/writereaddata/guidlines.pdf) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Tweets by Employ_News](https://x.com/Employ_News?ref_src=twsrc%5Etfw) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Notice For Subscribers](http://employmentnews.gov.in/NewEmp/NOTICE.pdf) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Notice For Advertisers](http://employmentnews.gov.in/NewEmp/ATTENTION%20ADVERTISERS%20(1).pdf) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Buy Books from Amazon](https://www.amazon.in/stores/Publications-Division/author/B08FF2Z1NZ?ref=sr_ntt_srch_lnk_3&qid=1743155626&sr=8-3&isDramIntegrated=true&shoppingPortalEnabled=true) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Buy Books from Flipkart](https://www.flipkart.com/books/publications-division~contributor/pr?sid=bks) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Buy Books from Bharatkosh](https://bharatkosh.gov.in/Product/Product/1/3) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Click here to become an e-resource aggregator of Publications Division](https://www.publicationsdivision.nic.in/index.php?route=page/era) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Click here to become an e-resource aggregator of Publications Division // New Advertisement Policy // Buy Books from Bharatkosh // Buy Books from Flipkart // Buy Books from Amazon // //](https://www.publicationsdivision.nic.in/index.php?route=product/ebook) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Subscribe print version @Rs.530 per annum; Subscribe only e-version @Rs.400 per annum.](http://www.eneversion.nic.in) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Subscribe print version @Rs.530 per annum; Subscribe only e-version @Rs.400 per annum. // !! ATTENTION ADVERTISERS !! Advertisers are requested to give full details of job Vacancies/ Minimum size will now be 200 sq.cm for shorter advertisements](http://www.eneversion.nic.in/) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Special Article](https://employmentnews.gov.in/NewEmp/MoreContentS.aspx?n=SpecialContent) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Business Policy 2019](https://employmentnews.gov.in/NewEmp/Revised Business Policy.pdf) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Amendment in Discount Structure 2020](https://employmentnews.gov.in/NewEmp/Business Policy 2020.pdf) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Policy](https://employmentnews.gov.in/NewEmp/Policy.aspx) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Grievance](https://employmentnews.gov.in/NewEmp/Grievance.aspx) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Web Exclusive](https://employmentnews.gov.in/NewEmp/MoreContentS.aspx?n=WebExclusive) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Career Article](https://employmentnews.gov.in/NewEmp/MoreContentS.aspx?n=InDepthJobs) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Lead Article](https://employmentnews.gov.in/NewEmp/MoreContentS.aspx?n=Editorial) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Tender](https://employmentnews.gov.in/NewEmp/footer.aspx?n=tender) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [New Advertisement Policy](http://employmentnews.gov.in/writereaddata/Modified%20Policy%20Guidelines%20for%20Publication%20of%20Advertisement%20in%20Employment%20News%20and%20Rozgar%20Samachar.pdf) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Web Advertisement](https://employmentnews.gov.in/NewEmp/MoreContentS.aspx?n=WebAdvertisement) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Advertise on EN test](https://employmentnews.gov.in/NewEmp/HowtoadvertiseinEmploymentNews.aspx) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Rate Card](http://employmentnews.gov.in/rate%20card01Jan.pdf) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Print Employment News Subscription](https://employmentnews.gov.in/NewEmp/AnnualSubcriptionPrint.aspx) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [e-Employment News Subscription](https://employmentnews.gov.in/NewEmp/AnnualSubcription.aspx) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Buy Books From Publications Division Website /](https://employmentnews.gov.in/NewEmp/www.publicationsdivision.nic.in) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Hindi Website /](http://rojgarsamachar.gov.in/NewRS/Home.aspx) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [e-Subscription](http://www.eneversion.nic.in/membership/login) | - | New | 2026-12-05 11:43:48 UTC |
+| `employmentnews_gov` | [Buy Books From Publications Division Website /](https://publicationsdivision.nic.in) | - | New | 2026-12-05 11:43:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rmlau-recruitment-2026-field-assistant-research-assistant-3088081) | - | New | 2026-12-05 11:43:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-recruitment-2026-project-associate-i-project-associate-ii-3088086) | - | New | 2026-12-05 11:43:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-senior-research-fellow-srf-recruitment-2026-3088088) | - | New | 2026-12-05 11:43:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hll-recruitment-2026-pharmacist-assistant-pharmacist-3088077) | - | New | 2026-12-05 11:43:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-rmlims-junior-research-assistant-jra-recruitment-2026-3088099) | - | New | 2026-12-05 11:43:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hll-recruitment-2026-pharmacist-assistant-pharmacist-3088075) | - | New | 2026-12-05 11:43:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gmrc-recruitment-2026-general-manager-deputy-general-manager-3088091) | - | New | 2026-12-05 11:43:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jjm-recruitment-2026-project-manager-3088051) | - | New | 2026-12-05 10:46:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iet-lucknow-junior-research-assistant-jra-recruitment-2026-3088048) | - | New | 2026-12-05 10:46:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drsc-kamareddy-district-road-safety-coordinator-recruitment-2026-3088069) | - | New | 2026-12-05 10:46:46 UTC |
@@ -88,69 +154,3 @@ _Last updated: 2026-12-05 10:46:47 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/utkal-university-principal-recruitment-2026-3087914) | - | New | 2026-12-04 18:42:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-project-research-scientist-i-medical-recruitment-2026-3087906) | - | New | 2026-12-04 18:42:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sainik-school-kapurthala-recruitment-2027-ldc-tgt-3087912) | - | New | 2026-12-04 18:42:46 UTC |
-| `indgovtjobs_latest` | [PRSU Prayagraj](https://www.indgovtjobs.in/2026/12/prsu-faculty-recruitment.html) | - | New | 2026-12-04 17:40:48 UTC |
-| `indgovtjobs_latest` | [DMRC](https://www.indgovtjobs.in/2026/12/dmrc-executive-it-recruitment.html) | - | New | 2026-12-04 17:40:48 UTC |
-| `indgovtjobs_latest` | [Central Coalfields Limited](https://www.indgovtjobs.in/2026/12/central-coalfields-limited-apprentice.html) | - | New | 2026-12-04 17:40:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-transport-office-suryapet-road-safety-co-recruitment-2026-3087894) | - | New | 2026-12-04 17:40:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/utkal-university-recruitment-2026-field-investigator-3087890) | - | New | 2026-12-04 17:40:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-ism-dhanbad-research-assistant-ra-recruitment-2026-3087896) | - | New | 2026-12-04 17:40:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bjmc-senior-resident-recruitment-2026-3087892) | - | New | 2026-12-04 17:40:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dpa-recruitment-2027-assistant-executive-engineer-3087902) | - | New | 2026-12-04 17:40:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ilbs-junior-supporting-staff-recruitment-2026-3087900) | - | New | 2026-12-04 17:40:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bmrcl-recruitment-2027-legal-advisor-general-manager-3087898) | - | New | 2026-12-04 17:40:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-road-safety-committee-wanaparthy-district-recruitment-2026-3087860) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/principal-district-court-sangareddy-recruitment-2026-special-judicial-3087870) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-thanjavur-support-persons-recruitment-2026-3087856) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhs-dindigul-recruitment-2026-echo-technician-3087868) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-crri-young-professional-i-yp-i-recruitment-2026-3087858) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-crri-technical-assistant-ta-recruitment-2026-3087884) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nems-trainer-of-teachers-tot-recruitment-2026-3087886) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-medical-health-officer-west-garo-hills-recruitment-2026-3087862) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-tendering-engineer-recruitment-2026-3087854) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-technician-radio-diagnosis-recruitment-2026-3087866) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-jr-engineer-electrical-recruitment-2026-3087872) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-actrec-diesel-mechanic-recruitment-2026-3087878) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-jalgaon-yoga-instructor-part-time-male-female-recruitment-2026-3087880) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-electrician-recruitment-2026-3087882) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kera-project-driver-cum-office-attendant-light-motor-recruitment-2026-3087864) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iisc-recruitment-2026-system-engineer-i-system-engineer-ii-3087888) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iipa-assistant-engineer-civil-recruitment-2026-3087874) | - | New | 2026-12-04 16:38:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/trai-consultant-hindi-translator-recruitment-2026-3087876) | - | New | 2026-12-04 16:38:28 UTC |
-| `rojgarresult_latest` | [CISF ASI Paramedical Staff Exam Date 2026](https://rojgarresult.com/cisf-paramedical-staff-2026/) | - | New | 2026-12-04 15:33:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-project-engineer-engine-vibration-recruitment-2026-3087836) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cihts-recruitment-2027-ldc-staff-car-driver-udc-3087852) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-agartala-recruitment-2026-technical-assistant-3087842) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-thanjavur-member-recruitment-2026-3087832) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhubaneswar-photographer-cum-videographer-recruitment-2026-3087830) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mil-digital-content-creator-recruitment-2026-3087844) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mil-recruitment-2026-manager-and-assistant-manager-3087846) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-surgeon-office-solapur-medical-officer-recruitment-2026-3087850) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ircs-kullu-recruitment-2026-sr-prosthetist-orthotist-3087838) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-crri-recruitment-2026-project-associate-senior-project-associate-3087828) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nitttr-chandigarh-professor-in-education-recruitment-2026-3087834) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/purabi-dairy-recruitment-2026-assistant-executive-3087826) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zsi-recruitment-2026-program-assistant-programme-lead-3087840) | - | New | 2026-12-04 15:33:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/railtel-technical-consultant-e3-level-for-it-recruitment-2027-3087848) | - | New | 2026-12-04 15:33:43 UTC |
-| `csir_jobs` | [notice_04122026.pdf](https://www.csir.res.in/sites/default/files/2026-12/notice_04122026.pdf) | - | New | 2026-12-04 14:22:23 UTC |
-| `csir_jobs` | [विस्तृत सूचना](https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa) | - | New | 2026-12-04 14:22:23 UTC |
-| `sbi_careers` | [INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/04122026_SCO_03_INT_SCH.pdf/dfdf6306-52e5-5554-1a26-759020e29466?t=1796392099293) | - | New | 2026-12-04 14:22:22 UTC |
-| `sbi_careers` | [REGIONAL HEAD (RH) – INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_RH.pdf/9b3d472f-1885-0cd4-fd32-7005da82729d?t=1796391966381) | - | New | 2026-12-04 14:22:22 UTC |
-| `sbi_careers` | [INVESTMENT OFFICER (IO) – INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IO.pdf/a5c03069-98f4-1af1-10aa-f616e1cbffb5?t=1796391943934) | - | New | 2026-12-04 14:22:22 UTC |
-| `sbi_careers` | [INVESTMENT SPECIALIST (IS) – INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IS.pdf/bf6e5670-0e8b-0bac-074d-c59346695fd4?t=1796391920091) | - | New | 2026-12-04 14:22:22 UTC |
-| `rojgarresult_latest` | [CRPF Constable Tradesman PET / PST Admit Card 2026 for 9175 Post](https://rojgarresult.com/crpf-constable-tradesman-2026/) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rishikesh-data-entry-operator-physiology-recruitment-2026-3087784) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-ad-hoc-technician-a-icu-ot-recruitment-2026-3087778) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-data-entry-operator-recruitment-2026-3087780) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-clinical-research-coordinator-recruitment-2026-3087790) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-psychologist-recruitment-2026-3087792) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sbc-exports-pump-operator-recruitment-2026-3087800) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-project-technical-supervisor-recruitment-2026-3087804) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-project-manager-samtel-centre-for-display-recruitment-2026-3087806) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/siddharth-university-technical-assistant-recruitment-2026-3087808) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-gorakhpur-project-technical-support-i-pulmonary-recruitment-2026-3087824) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kendujhar-wildlife-division-gis-technician-recruitment-2026-3087820) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-actrec-plumber-cum-pump-operator-recruitment-2026-3087810) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hwb-recruitment-2027-medical-officer-nurse-3087814) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhopal-recruitment-2026-consultant-psychiatrist-psychiatrist-3087796) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhopal-recruitment-2026-deo-multipurpose-worker-3087812) | - | New | 2026-12-04 14:22:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hsacs-lab-technician-recruitment-2026-3087794) | - | New | 2026-12-04 14:22:22 UTC |
