@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-06 15:30:09 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-06 16:26:59 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/imu-recruitment-2026-faculty-workshop-instructor-3088168) | - | New | 2026-12-06 16:26:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/imu-junior-research-fellow-recruitment-2026-3088170) | - | New | 2026-12-06 16:26:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kv-nagrota-trained-graduate-teacher-sanskrit-recruitment-2026-3088166) | - | New | 2026-12-06 16:26:57 UTC |
 | `rojgarresult_latest` | [Rajasthan RPSC RAS Pre Answer Key 2026 for 607 Post](https://rojgarresult.com/rajasthan-rpsc-ras-2026/) | - | Updated (2x) | 2026-12-06 15:30:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coa-lalsot-guest-faculty-mathematics-recruitment-2026-3088164) | - | New | 2026-12-06 15:30:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-lucknow-research-assistant-recruitment-2026-3088162) | - | New | 2026-12-06 11:43:18 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-06 15:30:09 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/biada-recruitment-2026-executive-director-3087993) | - | New | 2026-12-05 08:56:56 UTC |
 | `rojgarresult_latest` | [IOCL Apprentice Online Form 2026 For 324 Post](https://rojgarresult.com/iocl-apprentice-2026/) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-kolkata-project-technical-support-ii-recruitment-2026-3087951) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-laboratory-assistant-recruitment-2026-3087966) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-laboratory-technician-recruitment-2026-3087968) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-non-medical-research-scientist-ii-recruitment-2026-walkin-3087975) | - | New | 2026-12-05 08:02:29 UTC |
