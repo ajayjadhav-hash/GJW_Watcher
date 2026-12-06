@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-06 17:21:00 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-06 20:01:51 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-sr-project-assistant-adm-accts-recruitment-2026-3088174) | - | New | 2026-12-06 20:01:49 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/su-recruitment-2026-field-investigator-research-assistant-3088172) | - | New | 2026-12-06 17:20:58 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/imu-recruitment-2026-faculty-workshop-instructor-3088168) | - | New | 2026-12-06 16:26:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/imu-junior-research-fellow-recruitment-2026-3088170) | - | New | 2026-12-06 16:26:57 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-06 17:21:00 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [RCFL Trainee Various Post Online Form 2026 for 56 Post](https://rojgarresult.com/rcfl-trainee-post-2026/) | - | Updated (1x) | 2026-12-05 08:56:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-recruitment-2026-project-technical-support-3087995) | - | New | 2026-12-05 08:56:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/biada-recruitment-2026-executive-director-3087993) | - | New | 2026-12-05 08:56:56 UTC |
-| `rojgarresult_latest` | [IOCL Apprentice Online Form 2026 For 324 Post](https://rojgarresult.com/iocl-apprentice-2026/) | - | New | 2026-12-05 08:02:29 UTC |
