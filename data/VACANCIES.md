@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-05 20:18:08 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-06 05:52:23 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UKSSSC Constable and Other Post Online Form 2026 for 1694 Post](https://rojgarresult.com/uksssc-constable-2026/) | - | New | 2026-12-06 05:52:21 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iocl-visiting-consultant-doctor-recruitment-2026-3088154) | - | New | 2026-12-05 20:18:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igrua-assistant-recruitment-2026-3088150) | - | New | 2026-12-05 19:19:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igrua-instructor-airframe-and-power-plant-recruitment-2026-3088152) | - | New | 2026-12-05 19:19:33 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-05 20:18:08 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sknau-recruitment-2026-outsource-faculty-3087970) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-project-research-scientist-ii-non-medical-recruitment-2026-3087990) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-jr-engineer-recruitment-2026-walk-in-3087962) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mprdc-management-assistant-recruitment-2026-apply-online-3087964) | - | New | 2026-12-05 08:02:29 UTC |
