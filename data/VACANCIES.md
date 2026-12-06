@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-06 11:43:21 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-06 15:30:09 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Rajasthan RPSC RAS Pre Answer Key 2026 for 607 Post](https://rojgarresult.com/rajasthan-rpsc-ras-2026/) | - | Updated (2x) | 2026-12-06 15:30:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coa-lalsot-guest-faculty-mathematics-recruitment-2026-3088164) | - | New | 2026-12-06 15:30:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-lucknow-research-assistant-recruitment-2026-3088162) | - | New | 2026-12-06 11:43:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-programme-officer-mahoba-anganwadi-worker-recruitment-2026-3088160) | - | New | 2026-12-06 10:53:16 UTC |
 | `sarkariresult_latest` | [UKSSSC Constable and Other Post Online Form 2026 / Last Date : 30/12/2026](https://www.sarkariresult.com/2026/uksssc-various-post-nov26/) | - | Updated (1x) | 2026-12-06 10:53:16 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-06 11:43:21 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-laboratory-assistant-recruitment-2026-3087966) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-laboratory-technician-recruitment-2026-3087968) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-non-medical-research-scientist-ii-recruitment-2026-walkin-3087975) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-clinical-research-coordinator-recruitment-2026-3087949) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnmc-amu-recruitment-2026-senior-resident-3087957) | - | New | 2026-12-05 08:02:29 UTC |
