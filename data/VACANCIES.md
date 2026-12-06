@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-06 09:58:33 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-06 10:53:17 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-programme-officer-mahoba-anganwadi-worker-recruitment-2026-3088160) | - | New | 2026-12-06 10:53:16 UTC |
+| `sarkariresult_latest` | [UKSSSC Constable and Other Post Online Form 2026 / Last Date : 30/12/2026](https://www.sarkariresult.com/2026/uksssc-various-post-nov26/) | - | Updated (1x) | 2026-12-06 10:53:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gmdw-sb-iec-assistant-recruitment-2026-3088158) | - | New | 2026-12-06 09:58:32 UTC |
 | `rojgarresult_latest` | [HWB Various Post Online Form 2026](https://rojgarresult.com/hwb-various-post-2026/) | - | New | 2026-12-06 08:08:02 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-ism-dhanbad-project-assistant-recruitment-2026-3088156) | - | New | 2026-12-06 08:08:02 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-06 09:58:33 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpmmcc-clinical-research-coordinator-recruitment-2026-3087949) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnmc-amu-recruitment-2026-senior-resident-3087957) | - | New | 2026-12-05 08:02:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/yisu-programme-coordinator-recruitment-2026-apply-online-3087973) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bibinagar-recruitment-2026-apply-online-for-63-senior-resident-and-senior-demonstrator-posts-3087977) | - | New | 2026-12-05 08:02:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bibinagar-senior-resident-recruitment-2026-apply-online-for-10-posts-3087986) | - | New | 2026-12-05 08:02:29 UTC |
