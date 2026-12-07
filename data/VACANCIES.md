@@ -1,9 +1,25 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-07 09:50:06 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-07 11:01:03 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/university-of-allahabad-junior-research-assistant-jra-recruitment-2026-3088321) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hr-ce-district-trustee-committee-member-recruitment-2027-3088313) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhew-multi-tasking-staff-recruitment-2026-3088325) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csmcari-recruitment-2026-junior-research-fellow-jrf-3088327) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-project-technical-support-iii-physiology-recruitment-2026-3088329) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-junior-research-fellow-jrf-recruitment-2026-3088332) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-project-research-scientist-i-non-medical-recruitment-2026-3088336) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-project-technical-support-i-recruitment-2026-apply-online-3054285) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/commercial-tax-department-mp-recruitment-2027-assistant-peon-3088344) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kesnik-finishing-school-for-skill-improvement-recruitment-2026-3088315) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kscste-recruitment-2026-program-assistant-programme-lead-3088334) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nsg-recruitment-2026-stenographer-ldc-3088309) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/netherlands-embassy-new-delhi-policy-officer-recruitment-2026-3088311) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jamia-hamdard-recruitment-2026-lab-assistant-conservation-expert-3088323) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hurl-recruitment-2026-assistant-engineer-engineer-3088319) | - | New | 2026-12-07 11:01:01 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/barc-oces-dgfs-recruitment-2027-3088340) | - | New | 2026-12-07 11:01:01 UTC |
 | `rojgarresult_latest` | [FSM PGDM Admission Form 2027](https://rojgarresult.com/fsm-pgdm-2027/) | - | New | 2026-12-07 09:50:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-contractual-clinical-research-coordinator-recruitment-2026-3088299) | - | New | 2026-12-07 09:50:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iift-corporate-relations-placement-coordinator-recruitment-2026-3088305) | - | New | 2026-12-07 09:50:03 UTC |
@@ -138,19 +154,3 @@ _Last updated: 2026-12-07 09:50:06 UTC | Showing latest 150 entries._
 | `employmentnews_gov` | [75 Years of the Indian Constitution](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=SpecialContent&k=130681) | - | New | 2026-12-05 11:43:48 UTC |
 | `employmentnews_gov` | [Empowering Consumers and Farmers The Twin Benefits of Farm to Fork](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=SpecialContent&k=130682) | - | New | 2026-12-05 11:43:48 UTC |
 | `employmentnews_gov` | [View More](https://employmentnews.gov.in/NewEmp/AllJobs.aspx?k=All) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Guideline](https://employmentnews.gov.in/writereaddata/guidlines.pdf) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Tweets by Employ_News](https://x.com/Employ_News?ref_src=twsrc%5Etfw) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Notice For Subscribers](http://employmentnews.gov.in/NewEmp/NOTICE.pdf) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Notice For Advertisers](http://employmentnews.gov.in/NewEmp/ATTENTION%20ADVERTISERS%20(1).pdf) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Buy Books from Amazon](https://www.amazon.in/stores/Publications-Division/author/B08FF2Z1NZ?ref=sr_ntt_srch_lnk_3&qid=1743155626&sr=8-3&isDramIntegrated=true&shoppingPortalEnabled=true) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Buy Books from Flipkart](https://www.flipkart.com/books/publications-division~contributor/pr?sid=bks) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Buy Books from Bharatkosh](https://bharatkosh.gov.in/Product/Product/1/3) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Click here to become an e-resource aggregator of Publications Division](https://www.publicationsdivision.nic.in/index.php?route=page/era) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Click here to become an e-resource aggregator of Publications Division // New Advertisement Policy // Buy Books from Bharatkosh // Buy Books from Flipkart // Buy Books from Amazon // //](https://www.publicationsdivision.nic.in/index.php?route=product/ebook) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Subscribe print version @Rs.530 per annum; Subscribe only e-version @Rs.400 per annum.](http://www.eneversion.nic.in) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Subscribe print version @Rs.530 per annum; Subscribe only e-version @Rs.400 per annum. // !! ATTENTION ADVERTISERS !! Advertisers are requested to give full details of job Vacancies/ Minimum size will now be 200 sq.cm for shorter advertisements](http://www.eneversion.nic.in/) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Special Article](https://employmentnews.gov.in/NewEmp/MoreContentS.aspx?n=SpecialContent) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Business Policy 2019](https://employmentnews.gov.in/NewEmp/Revised Business Policy.pdf) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Amendment in Discount Structure 2020](https://employmentnews.gov.in/NewEmp/Business Policy 2020.pdf) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Policy](https://employmentnews.gov.in/NewEmp/Policy.aspx) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Grievance](https://employmentnews.gov.in/NewEmp/Grievance.aspx) | - | New | 2026-12-05 11:43:48 UTC |
