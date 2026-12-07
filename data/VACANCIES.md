@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-07 17:58:42 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-07 19:06:14 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-lucknow-research-associate-b-recruitment-2026-3088512) | - | New | 2026-12-07 19:06:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/epil-graduate-apprentice-recruitment-2026-3088504) | - | New | 2026-12-07 19:06:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iica-chief-program-executive-recruitment-2026-3088508) | - | New | 2026-12-07 19:06:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iica-sr-web-application-developer-recruitment-2026-3088514) | - | New | 2026-12-07 19:06:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcb-research-associate-i-recruitment-2026-3088516) | - | New | 2026-12-07 19:06:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhsrc-sr-consultant-adolescent-health-recruitment-2026-3088506) | - | New | 2026-12-07 19:06:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-kasturba-hospital-junior-resident-recruitment-2026-3088510) | - | New | 2026-12-07 19:06:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnpa-recruitment-2026-executive-traffic-assistant-executive-traffic-3088500) | - | New | 2026-12-07 17:58:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-kasturba-hospital-recruitment-2026-senior-resident-3088502) | - | New | 2026-12-07 17:58:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collectorate-east-champaran-recruitment-2026-office-assistant-cook-3088498) | - | New | 2026-12-07 17:58:40 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-07 17:58:42 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bel-apprentice-recruitment-2026-3088222) | - | New | 2026-12-07 06:27:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kvasu-teaching-assistant-recruitment-2026-walkin-3088217) | - | New | 2026-12-07 06:27:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bcas-guest-faculty-recruitment-2026-3088209) | - | New | 2026-12-07 06:27:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-young-professional-1-yp-1-recruitment-2026-3088206) | - | New | 2026-12-07 06:27:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-recruitment-2026-ayurveda-pharmacist-ayurveda-doctor-3088220) | - | New | 2026-12-07 06:27:27 UTC |
-| `icmr_jobs` | [Notification: Shortlisted candidates for PhD Interviews under AcSIR ICMR Faculty of Medical Research January 2027 Session](https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1796619742_shortlistingresultjan-2027session-finaltoupload.pdf) | - | New | 2026-12-07 05:08:34 UTC |
-| `rojgarresult_latest` | [BSF Constable Tradesman CBT Exam Answer Key 2026 for 3588 Post](https://rojgarresult.com/bsf-constable-tradesman-july-2025/) | - | New | 2026-12-07 05:08:33 UTC |
-| `indgovtjobs_latest` | [Heavy Water Board](https://www.indgovtjobs.in/2026/12/heavy-water-board-recruitment.html) | - | New | 2026-12-07 05:08:33 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uppcl-company-secretary-recruitment-2025-apply-offline-for-01-posts-3026397) | - | New | 2026-12-07 05:08:33 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/allahabad-university-junior-research-assistant-recruitment-2027-apply-online-3088198) | - | New | 2026-12-07 05:08:33 UTC |
