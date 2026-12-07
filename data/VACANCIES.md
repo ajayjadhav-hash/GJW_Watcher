@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-07 14:45:33 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-07 15:53:37 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiest-shibpur-counselor-recruitment-2026-3088470) | - | New | 2026-12-07 15:53:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bundelkhand-university-junior-research-assistant-recruitment-2027-3088472) | - | New | 2026-12-07 15:53:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-calicut-junior-research-fellow-project-associate-recruitment-2026-3088476) | - | New | 2026-12-07 15:53:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iimb-head-recruitment-2026-3088474) | - | New | 2026-12-07 15:53:34 UTC |
 | `rojgarresult_latest` | [Exam Prep Karo App Walkthrough](https://rojgarresult.com/exam-prep-karo-app/) | - | New | 2026-12-07 14:45:32 UTC |
 | `rojgarresult_latest` | [BPSC Exploration and Excavation Officer Assistant Director Online Form 2026](https://rojgarresult.com/bpsc-excavation-officer-assistant-director-2026/) | - | New | 2026-12-07 14:45:32 UTC |
 | `rojgarresult_latest` | [RPSC School Lecturer Special Education Admit Card 2026 for 121 Post](https://rojgarresult.com/rpsc-school-lecturer-special-education-2026/) | - | Updated (1x) | 2026-12-07 14:45:32 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-07 14:45:33 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/imu-junior-research-fellow-recruitment-2026-3088170) | - | New | 2026-12-06 16:26:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kv-nagrota-trained-graduate-teacher-sanskrit-recruitment-2026-3088166) | - | New | 2026-12-06 16:26:57 UTC |
 | `rojgarresult_latest` | [Rajasthan RPSC RAS Pre Answer Key 2026 for 607 Post](https://rojgarresult.com/rajasthan-rpsc-ras-2026/) | - | Updated (2x) | 2026-12-06 15:30:08 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coa-lalsot-guest-faculty-mathematics-recruitment-2026-3088164) | - | New | 2026-12-06 15:30:07 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-lucknow-research-assistant-recruitment-2026-3088162) | - | New | 2026-12-06 11:43:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-programme-officer-mahoba-anganwadi-worker-recruitment-2026-3088160) | - | New | 2026-12-06 10:53:16 UTC |
-| `sarkariresult_latest` | [UKSSSC Constable and Other Post Online Form 2026 / Last Date : 30/12/2026](https://www.sarkariresult.com/2026/uksssc-various-post-nov26/) | - | Updated (1x) | 2026-12-06 10:53:16 UTC |
