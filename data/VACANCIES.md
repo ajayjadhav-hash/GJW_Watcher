@@ -1,9 +1,24 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-07 11:01:03 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-07 12:02:30 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sci_recruitments` | [Change in Answer Key of the Junior Court Assistant Examination held on 20.11.2026 (Friday)](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120763.pdf) | - | New | 2026-12-07 12:02:28 UTC |
+| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से सहायक आयुक्त के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120743.pdf) | - | New | 2026-12-07 12:02:27 UTC |
+| `rojgarresult_latest` | [HURL Executive and Non Executive Online Form 2026](https://rojgarresult.com/hurl-executive-2026/) | - | New | 2026-12-07 12:02:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zsi-recruitment-2026-project-scientist-i-senior-research-fellow-3088364) | - | New | 2026-12-07 12:02:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sail-dsp-recruitment-2026-consultant-gdmo-gdmo-dental-specialist-3088372) | - | New | 2026-12-07 12:02:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhu-junior-research-fellow-jrf-recruitment-2026-3088362) | - | New | 2026-12-07 12:02:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-warangal-junior-research-fellow-jrf-recruitment-2026-3088360) | - | New | 2026-12-07 12:02:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-anrf-junior-research-fellow-recruitment-2026-3088366) | - | New | 2026-12-07 12:02:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-sr-research-fellow-recruitment-2026-3088374) | - | New | 2026-12-07 12:02:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-actrec-health-worker-recruitment-2026-3088368) | - | New | 2026-12-07 12:02:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rrap-cari-consultant-ayurveda-recruitment-2026-3088379) | - | New | 2026-12-07 12:02:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kau-recruitment-2026-research-assistant-research-associate-3088358) | - | New | 2026-12-07 12:02:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-ahmedabad-research-assistant-economics-recruitment-2027-3088370) | - | New | 2026-12-07 12:02:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jdsg-college-recruitment-2026-junior-assistant-library-assistant-3088350) | - | New | 2026-12-07 12:02:27 UTC |
+| `rojgarresult_latest` | [NCL Assistant Foreman Re-Exam Admit Card 2026](https://rojgarresult.com/ncl-assistant-foreman-2026/) | - | Updated (1x) | 2026-12-07 12:02:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/university-of-allahabad-junior-research-assistant-jra-recruitment-2026-3088321) | - | New | 2026-12-07 11:01:01 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hr-ce-district-trustee-committee-member-recruitment-2027-3088313) | - | New | 2026-12-07 11:01:01 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhew-multi-tasking-staff-recruitment-2026-3088325) | - | New | 2026-12-07 11:01:01 UTC |
@@ -139,18 +154,3 @@ _Last updated: 2026-12-07 11:01:03 UTC | Showing latest 150 entries._
 | `employmentnews_gov` | [Ministry of I & B](https://mib.gov.in/) | - | New | 2026-12-05 11:43:48 UTC |
 | `employmentnews_gov` | [Read More...](https://employmentnews.gov.in/NewEmp/AboutUs.aspx) | - | New | 2026-12-05 11:43:48 UTC |
 | `employmentnews_gov` | [IISF 2024: Showcasing India's Scientific Prowess, Inspiring Global Collaboration](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=WebExclusive&k=20103) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Mission Mausam: Driving Innovations in Weather Forecasting](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=WebExclusive&k=20104) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [From Grassroots to Global: AYUSH's Expanding Reach in Health, Innovation, Employment](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=WebExclusive&k=30099) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [From Kitchen Scraps to Clean Energy: CSIR's AGR Technology Converts Waste to Wealth](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=WebExclusive&k=30100) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Driving Agricultural Transformation with UAV Technology](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=WebExclusive&k=30101) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Career Paths and Opportunities in Behavioral Economics](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=InDepthJobs&k=120368) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [7 Soft Skills that Matter More than Your Degree](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=InDepthJobs&k=120369) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Ocean Engineering: Defence, Energy, Research and Beyond](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=InDepthJobs&k=120371) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Drive Forward: Careers in India’s Electric Vehicle Ecosystem](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=InDepthJobs&k=120372) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Careers in Motion: Why Logistics is the Next Big Opportunity](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=InDepthJobs&k=120373) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Celebrating the Hockey Wizard Major Dhyan Chand National Sports Day Special](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=SpecialContent&k=119) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Year-End Review 2024 Ministry of Social Justice and Empowerment](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=SpecialContent&k=130679) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Khelo India Winter Games 2025: Unleashing India's Winter Sporting Potential](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=SpecialContent&k=130680) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [75 Years of the Indian Constitution](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=SpecialContent&k=130681) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Empowering Consumers and Farmers The Twin Benefits of Farm to Fork](https://employmentnews.gov.in/NewEmp/MoreContentNew.aspx?n=SpecialContent&k=130682) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [View More](https://employmentnews.gov.in/NewEmp/AllJobs.aspx?k=All) | - | New | 2026-12-05 11:43:48 UTC |
