@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-07 05:08:35 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-07 06:27:29 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [श्री शिव राम मीना के केविसं (मुख्या.) में उपायुक्त (प्रशा.) के पद पर कार्यभार ग्रहण करने के संबंध में। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120796.pdf) | - | New | 2026-12-07 06:27:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-project-research-scientist-ii-medical-recruitment-2026-3088211) | - | New | 2026-12-07 06:27:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-hospital-kolhapur-recruitment-2026-walkin-for-22-specialist-senior-resident-and-more-posts-3088215) | - | New | 2026-12-07 06:27:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bel-apprentice-recruitment-2026-3088222) | - | New | 2026-12-07 06:27:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kvasu-teaching-assistant-recruitment-2026-walkin-3088217) | - | New | 2026-12-07 06:27:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bcas-guest-faculty-recruitment-2026-3088209) | - | New | 2026-12-07 06:27:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-young-professional-1-yp-1-recruitment-2026-3088206) | - | New | 2026-12-07 06:27:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-recruitment-2026-ayurveda-pharmacist-ayurveda-doctor-3088220) | - | New | 2026-12-07 06:27:27 UTC |
 | `icmr_jobs` | [Notification: Shortlisted candidates for PhD Interviews under AcSIR ICMR Faculty of Medical Research January 2027 Session](https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1796619742_shortlistingresultjan-2027session-finaltoupload.pdf) | - | New | 2026-12-07 05:08:34 UTC |
 | `rojgarresult_latest` | [BSF Constable Tradesman CBT Exam Answer Key 2026 for 3588 Post](https://rojgarresult.com/bsf-constable-tradesman-july-2025/) | - | New | 2026-12-07 05:08:33 UTC |
 | `indgovtjobs_latest` | [Heavy Water Board](https://www.indgovtjobs.in/2026/12/heavy-water-board-recruitment.html) | - | New | 2026-12-07 05:08:33 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-07 05:08:35 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-agriculture-office-chatra-fasal-rakshak-crop-recruitment-2026-3088031) | - | New | 2026-12-05 09:50:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uhf-young-professional-i-yp-i-recruitment-2026-3088041) | - | New | 2026-12-05 09:50:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgukt-residential-medical-officer-recruitment-2026-3088033) | - | New | 2026-12-05 09:50:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-young-professional-1-yp-1-recruitment-2026-3088045) | - | New | 2026-12-05 09:50:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gandhigram-rural-institute-recruitment-2026-guest-faculty-3087997) | - | New | 2026-12-05 08:56:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-kallakurichi-panchayat-secretary-recruitment-2026-apply-online-for-49-posts-3088001) | - | New | 2026-12-05 08:56:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-mayiladuthurai-village-panchayat-secretary-recruitment-2026-3088004) | - | New | 2026-12-05 08:56:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-ranipet-village-panchayat-secretary-recruitment-2026-3088006) | - | New | 2026-12-05 08:56:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-thanjavur-panchayat-secretary-recruitment-2026-3088008) | - | New | 2026-12-05 08:56:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-salem-village-panchayat-secretary-recruitment-2026-3088009) | - | New | 2026-12-05 08:56:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnrd-theni-village-panchayat-secretary-recruitment-2026-3088013) | - | New | 2026-12-05 08:56:57 UTC |
