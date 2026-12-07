@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-07 20:39:53 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-07 21:42:58 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vmsbutu-recruitment-2026-consultant-nurse-3088538) | - | New | 2026-12-07 21:42:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pdl-recruitment-2026-consultant-3088520) | - | New | 2026-12-07 20:39:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rari-senior-research-fellow-ayurved-recruitment-2026-3088518) | - | New | 2026-12-07 20:39:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igntu-project-assistant-chemistry-recruitment-2026-3088532) | - | New | 2026-12-07 20:39:52 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-07 20:39:53 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-dharwad-project-research-scientist-iii-recruitment-2026-3088275) | - | New | 2026-12-07 08:17:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niftem-young-professional-recruitment-2026-3088236) | - | New | 2026-12-07 08:17:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbu-research-associate-ii-ra-ii-recruitment-2026-3088246) | - | New | 2026-12-07 08:17:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mowr-staff-car-driver-ordinary-grade-recruitment-2027-3088230) | - | New | 2026-12-07 08:17:04 UTC |
