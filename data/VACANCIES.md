@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-07 16:54:28 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-07 17:58:42 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnpa-recruitment-2026-executive-traffic-assistant-executive-traffic-3088500) | - | New | 2026-12-07 17:58:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-kasturba-hospital-recruitment-2026-senior-resident-3088502) | - | New | 2026-12-07 17:58:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collectorate-east-champaran-recruitment-2026-office-assistant-cook-3088498) | - | New | 2026-12-07 17:58:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rlbcau-recruitment-2026-young-professional-junior-research-assistant-3088488) | - | New | 2026-12-07 16:54:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iih-assistant-conservator-recruitment-2026-3088496) | - | New | 2026-12-07 16:54:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dharmapuri-rural-development-village-panchayat-recruitment-2026-3088478) | - | New | 2026-12-07 16:54:27 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-07 16:54:28 UTC | Showing latest 150 entries._
 | `indgovtjobs_latest` | [Heavy Water Board](https://www.indgovtjobs.in/2026/12/heavy-water-board-recruitment.html) | - | New | 2026-12-07 05:08:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uppcl-company-secretary-recruitment-2025-apply-offline-for-01-posts-3026397) | - | New | 2026-12-07 05:08:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/allahabad-university-junior-research-assistant-recruitment-2027-apply-online-3088198) | - | New | 2026-12-07 05:08:33 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-transport-office-kamareddy-district-road-safety-coordinator-recruitment-2026-apply-offline-3088195) | - | New | 2026-12-07 05:08:33 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-rourkela-research-fellow-recruitment-2026-walkin-3088191) | - | New | 2026-12-07 05:08:33 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coep-tech-research-associate-i-recruitment-2026-apply-offline-3088180) | - | New | 2026-12-07 05:08:33 UTC |
