@@ -1,9 +1,23 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-07 08:17:07 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-07 09:50:06 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [FSM PGDM Admission Form 2027](https://rojgarresult.com/fsm-pgdm-2027/) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-contractual-clinical-research-coordinator-recruitment-2026-3088299) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iift-corporate-relations-placement-coordinator-recruitment-2026-3088305) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-project-executive-officer-chemical-recruitment-2026-3088289) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-senior-project-associate-recruitment-2026-3088291) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-project-engineer-chemical-engineering-recruitment-2026-3088295) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/periyar-university-project-assistant-recruitment-2026-3088293) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/imu-project-research-associate-recruitment-2026-3088282) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/j-k-high-court-reader-recruitment-2026-3088284) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/child-development-project-officer-poshan-project-recruitment-2026-3088286) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dibd-recruitment-2026-engagement-manager-3088301) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-young-professional-ii-ypii-recruitment-2027-3088303) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apeda-associate-quality-recruitment-2026-3088307) | - | New | 2026-12-07 09:50:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wcdc-office-assistant-recruitment-2026-3088297) | - | New | 2026-12-07 09:50:03 UTC |
 | `rojgarresult_latest` | [XIM University Post Graduate Programs Admission 2027](https://rojgarresult.com/xim-university-2027/) | - | New | 2026-12-07 08:17:05 UTC |
 | `rojgarresult_latest` | [UP Police Sub Inspector SI Recruitment 2026 for 1668 Post](https://rojgarresult.com/up-police-si-2026/) | - | Updated (1x) | 2026-12-07 08:17:05 UTC |
 | `rojgarresult_latest` | [NCRTC Various Post Answer Key 2026](https://rojgarresult.com/ncrtc-various-post-2026/) | - | Updated (1x) | 2026-12-07 08:17:05 UTC |
@@ -140,17 +154,3 @@ _Last updated: 2026-12-07 08:17:07 UTC | Showing latest 150 entries._
 | `employmentnews_gov` | [Amendment in Discount Structure 2020](https://employmentnews.gov.in/NewEmp/Business Policy 2020.pdf) | - | New | 2026-12-05 11:43:48 UTC |
 | `employmentnews_gov` | [Policy](https://employmentnews.gov.in/NewEmp/Policy.aspx) | - | New | 2026-12-05 11:43:48 UTC |
 | `employmentnews_gov` | [Grievance](https://employmentnews.gov.in/NewEmp/Grievance.aspx) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Web Exclusive](https://employmentnews.gov.in/NewEmp/MoreContentS.aspx?n=WebExclusive) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Career Article](https://employmentnews.gov.in/NewEmp/MoreContentS.aspx?n=InDepthJobs) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Lead Article](https://employmentnews.gov.in/NewEmp/MoreContentS.aspx?n=Editorial) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Tender](https://employmentnews.gov.in/NewEmp/footer.aspx?n=tender) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [New Advertisement Policy](http://employmentnews.gov.in/writereaddata/Modified%20Policy%20Guidelines%20for%20Publication%20of%20Advertisement%20in%20Employment%20News%20and%20Rozgar%20Samachar.pdf) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Web Advertisement](https://employmentnews.gov.in/NewEmp/MoreContentS.aspx?n=WebAdvertisement) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Advertise on EN test](https://employmentnews.gov.in/NewEmp/HowtoadvertiseinEmploymentNews.aspx) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Rate Card](http://employmentnews.gov.in/rate%20card01Jan.pdf) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Print Employment News Subscription](https://employmentnews.gov.in/NewEmp/AnnualSubcriptionPrint.aspx) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [e-Employment News Subscription](https://employmentnews.gov.in/NewEmp/AnnualSubcription.aspx) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Buy Books From Publications Division Website /](https://employmentnews.gov.in/NewEmp/www.publicationsdivision.nic.in) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Hindi Website /](http://rojgarsamachar.gov.in/NewRS/Home.aspx) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [e-Subscription](http://www.eneversion.nic.in/membership/login) | - | New | 2026-12-05 11:43:48 UTC |
-| `employmentnews_gov` | [Buy Books From Publications Division Website /](https://publicationsdivision.nic.in) | - | New | 2026-12-05 11:43:48 UTC |
