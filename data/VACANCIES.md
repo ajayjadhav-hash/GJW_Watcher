@@ -1,9 +1,19 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-07 19:06:14 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-07 20:39:53 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pdl-recruitment-2026-consultant-3088520) | - | New | 2026-12-07 20:39:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rari-senior-research-fellow-ayurved-recruitment-2026-3088518) | - | New | 2026-12-07 20:39:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igntu-project-assistant-chemistry-recruitment-2026-3088532) | - | New | 2026-12-07 20:39:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-jamshedpur-project-intern-electronics-recruitment-2026-3088528) | - | New | 2026-12-07 20:39:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cluj-recruitment-2026-assistant-registrar-and-section-officer-3088522) | - | New | 2026-12-07 20:39:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-recruitment-2026-senior-resident-3088524) | - | New | 2026-12-07 20:39:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-young-professional-i-yp-i-recruitment-2027-3088526) | - | New | 2026-12-07 20:39:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jamia-hamdard-project-research-scientist-ii-recruitment-2026-3088534) | - | New | 2026-12-07 20:39:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-recruitment-2026-ai-engineer-company-secretariat-officer-3088530) | - | New | 2026-12-07 20:39:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-recruitment-2026-deputy-manager-assistant-vice-president-3088536) | - | New | 2026-12-07 20:39:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-lucknow-research-associate-b-recruitment-2026-3088512) | - | New | 2026-12-07 19:06:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/epil-graduate-apprentice-recruitment-2026-3088504) | - | New | 2026-12-07 19:06:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iica-chief-program-executive-recruitment-2026-3088508) | - | New | 2026-12-07 19:06:11 UTC |
@@ -144,13 +154,3 @@ _Last updated: 2026-12-07 19:06:14 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niftem-young-professional-recruitment-2026-3088236) | - | New | 2026-12-07 08:17:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbu-research-associate-ii-ra-ii-recruitment-2026-3088246) | - | New | 2026-12-07 08:17:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mowr-staff-car-driver-ordinary-grade-recruitment-2027-3088230) | - | New | 2026-12-07 08:17:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ncert-junior-project-fellow-recruitment-2026-walkin-3088266) | - | New | 2026-12-07 08:17:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/burari-hospital-delhi-senior-resident-recruitment-2026-walkin-3088269) | - | New | 2026-12-07 08:17:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cao-personal-assistant-pa-steno-d-recruitment-2026-3088241) | - | New | 2026-12-07 08:17:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/indian-coast-guard-assistant-commandant-recruitment-2026-3088228) | - | New | 2026-12-07 08:17:04 UTC |
-| `kvs_announcements` | [श्री शिव राम मीना के केविसं (मुख्या.) में उपायुक्त (प्रशा.) के पद पर कार्यभार ग्रहण करने के संबंध में। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120796.pdf) | - | New | 2026-12-07 06:27:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-project-research-scientist-ii-medical-recruitment-2026-3088211) | - | New | 2026-12-07 06:27:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-hospital-kolhapur-recruitment-2026-walkin-for-22-specialist-senior-resident-and-more-posts-3088215) | - | New | 2026-12-07 06:27:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bel-apprentice-recruitment-2026-3088222) | - | New | 2026-12-07 06:27:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kvasu-teaching-assistant-recruitment-2026-walkin-3088217) | - | New | 2026-12-07 06:27:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bcas-guest-faculty-recruitment-2026-3088209) | - | New | 2026-12-07 06:27:27 UTC |
