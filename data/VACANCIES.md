@@ -1,9 +1,24 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-08 08:06:31 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-08 09:18:20 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Punjab and Haryana High Court Frash Interview Admit Card 2026](https://rojgarresult.com/punjab-and-haryana-high-court-frash-2026/) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-project-associate-ii-recruitment-2026-3088671) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-project-research-scientist-i-recruitment-2026-3088673) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/anna-university-project-associate-i-centre-recruitment-2026-3088654) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/anna-university-project-scientist-recruitment-2026-3088656) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gandhigram-rural-institute-guest-faculty-teaching-recruitment-2026-3088658) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dm-ho-recruitment-2026-staff-nurse-anm-3088675) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dm-ho-microbiologist-recruitment-2026-3088677) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dadasaheb-jotiram-godse-college-vaduj-principal-recruitment-2026-3088669) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcc-assistant-internal-audit-officer-recruitment-2026-3088660) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-health-and-family-welfare-society-mysuru-recruitment-2026-3088663) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/samagra-shikshana-karnataka-mental-health-counsellor-recruitment-2026-3088667) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/conservator-of-forest-plantation-research-evaluation-recruitment-2026-3088679) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmho-surguja-senior-treatment-supervisor-sts-recruitment-2026-3088665) | - | New | 2026-12-08 09:18:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aniims-recruitment-2026-senior-resident-demonstrator-3088651) | - | New | 2026-12-08 09:18:18 UTC |
 | `rojgarresult_latest` | [BOB Various Post Online Form 2026 For 138 Post](https://rojgarresult.com/bob-various-post-2026/) | - | New | 2026-12-08 08:06:29 UTC |
 | `rojgarresult_latest` | [BEL Probationary Engineer Admit Card 2026 for 350 Post](https://rojgarresult.com/bel-probationary-engineer-2026/) | - | New | 2026-12-08 08:06:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-sskm-recruitment-2026-stipendiary-house-staff-3088648) | - | New | 2026-12-08 08:06:29 UTC |
@@ -139,18 +154,3 @@ _Last updated: 2026-12-08 08:06:31 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-amravati-legal-officer-contractual-recruitment-2026-3088432) | - | New | 2026-12-07 13:22:34 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dot-recruitment-2026-ldc-junior-engineer-technical-assistant-3088389) | - | New | 2026-12-07 13:22:34 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-senior-research-fellow-recruitment-2026-apply-online-3088430) | - | New | 2026-12-07 13:22:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgcb-project-associate-ii-recruitment-2026-3088410) | - | New | 2026-12-07 13:22:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgcb-recruitment-2026-project-associate-i-3088412) | - | New | 2026-12-07 13:22:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgcb-project-assistant-recruitment-2026-3088416) | - | New | 2026-12-07 13:22:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kufos-research-fellow-recruitment-2026-3088421) | - | New | 2026-12-07 13:22:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-data-analyst-recruitment-2026-3088396) | - | New | 2026-12-07 13:22:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hrh-junior-resident-dental-recruitment-2026-3088426) | - | New | 2026-12-07 13:22:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-swami-dayanand-hospital-senior-resident-recruitment-2026-3088436) | - | New | 2026-12-07 13:22:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apcrda-recruitment-2026-full-stack-engineer-data-engineer-3088394) | - | New | 2026-12-07 13:22:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apsrtc-recruitment-2026-electrician-fitter-3088434) | - | New | 2026-12-07 13:22:34 UTC |
-| `rojgarresult_latest` | [BPSC AES Assistant Environmental Scientist Documents Notice 2026 Adv No 88/2025](https://rojgarresult.com/bpsc-aes-2025/) | - | Updated (1x) | 2026-12-07 13:22:34 UTC |
-| `rojgarresult_latest` | [UPPSC Pre Answer Key 2026 for 500 Post](https://rojgarresult.com/uppsc-pre-2026/) | - | Updated (4x) | 2026-12-07 13:22:34 UTC |
-| `sci_recruitments` | [Change in Answer Key of the Junior Court Assistant Examination held on 20.11.2026 (Friday)](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120763.pdf) | - | New | 2026-12-07 12:02:28 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से सहायक आयुक्त के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120743.pdf) | - | New | 2026-12-07 12:02:27 UTC |
-| `rojgarresult_latest` | [HURL Executive and Non Executive Online Form 2026](https://rojgarresult.com/hurl-executive-2026/) | - | New | 2026-12-07 12:02:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zsi-recruitment-2026-project-scientist-i-senior-research-fellow-3088364) | - | New | 2026-12-07 12:02:27 UTC |
