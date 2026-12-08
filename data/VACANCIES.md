@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-08 17:32:16 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-08 18:27:23 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbchrc-punjab-assistant-dietician-recruitment-2026-3088852) | - | New | 2026-12-08 18:27:21 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmh-ad-hoc-scientific-officer-d-molecular-laboratory-recruitment-2026-3088854) | - | New | 2026-12-08 18:27:21 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cblu-librarian-recruitment-2026-3088856) | - | New | 2026-12-08 18:27:21 UTC |
 | `sci_recruitments` | [Answer keys for Objective Type Test (Multiple Choice Questions) for the post of Court Master (Shorthand) held on 07.12.2026](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120862.pdf) | - | New | 2026-12-08 17:32:15 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igm-hyderabad-medical-officer-recruitment-2026-3088850) | - | New | 2026-12-08 17:32:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhs-theni-recruitment-2026-consultant-and-nursing-therapist-3088846) | - | New | 2026-12-08 17:32:14 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-08 17:32:16 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/general-administration-department-haryana-recruitment-2026-3088574) | - | New | 2026-12-08 05:35:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shkm-medical-college-junior-resident-recruitment-2026-apply-offline-for-44-posts-3088579) | - | New | 2026-12-08 05:35:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcgmc-senior-resident-recruitment-2026-apply-offline-for-45-posts-3088582) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mea-consultant-recruitment-2026-apply-offline-3088555) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-scientist-recruitment-2027-3088589) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/government-of-haryana-chief-commissioner-recruitment-2026-3088572) | - | New | 2026-12-08 05:35:59 UTC |
