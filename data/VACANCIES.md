@@ -1,9 +1,24 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-08 12:45:40 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-08 14:03:44 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [BOB Manager and Company Secretariat Online Form 2026 for 105 Post](https://rojgarresult.com/bob-manager-company-secretariat-2026/) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bdo-neturia-recruitment-2026-cook-helper-3088791) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cil-sr-advisor-security-recruitment-2026-3088796) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-cimap-recruitment-2026-project-associate-jr-research-assistant-3088804) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-research-associate-i-recruitment-2026-3088806) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nims-clinical-research-coordinator-medical-oncology-recruitment-2026-3088798) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nims-project-technical-support-iii-recruitment-2026-3088802) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-child-protection-unit-madurai-case-worker-recruitment-2026-3088808) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-erode-support-person-social-welfare-and-women-s-recruitment-2026-3088814) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-ropar-scale-foundation-accounts-executive-recruitment-2026-3088800) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cwc-stenographer-grade-i-recruitment-2027-3088810) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-and-child-development-department-sukma-recruitment-2026-3088793) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-sukma-case-worker-recruitment-2026-3088812) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aps-panagarh-vice-principal-recruitment-2026-3088789) | - | New | 2026-12-08 14:03:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/itat-recruitment-2026-judicial-member-accountant-member-3088816) | - | New | 2026-12-08 14:03:42 UTC |
 | `bpcl_careers` | [CLICK HERE TO DOWNLOAD TRAVEL REIMBURSEMENT FORM](https://www.bharatpetroleum.in/images/files/travel-reimbursement-forms-nov-26.pdf) | - | New | 2026-12-08 12:45:39 UTC |
 | `bpcl_careers` | [CLICK HERE TO DOWNLOAD CALL LETTER & INFORMATION HANDOUT](https://ibpsreg.ibps.in/bpcljul26/oecla_dec26/login.php?appid=59fafc8f913740304e4aef4cf6a55fe0) | - | New | 2026-12-08 12:45:39 UTC |
 | `sci_recruitments` | [Answer keys for Objective Type Test (Multiple Choice Questions) for the post of Senior Personal Assistant held on 07.12.2026](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120824.pdf) | - | New | 2026-12-08 12:45:39 UTC |
@@ -139,18 +154,3 @@ _Last updated: 2026-12-08 12:45:40 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cluj-recruitment-2026-assistant-registrar-and-section-officer-3088522) | - | New | 2026-12-07 20:39:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-recruitment-2026-senior-resident-3088524) | - | New | 2026-12-07 20:39:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-young-professional-i-yp-i-recruitment-2027-3088526) | - | New | 2026-12-07 20:39:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jamia-hamdard-project-research-scientist-ii-recruitment-2026-3088534) | - | New | 2026-12-07 20:39:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-recruitment-2026-ai-engineer-company-secretariat-officer-3088530) | - | New | 2026-12-07 20:39:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-recruitment-2026-deputy-manager-assistant-vice-president-3088536) | - | New | 2026-12-07 20:39:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-lucknow-research-associate-b-recruitment-2026-3088512) | - | New | 2026-12-07 19:06:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/epil-graduate-apprentice-recruitment-2026-3088504) | - | New | 2026-12-07 19:06:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iica-chief-program-executive-recruitment-2026-3088508) | - | New | 2026-12-07 19:06:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iica-sr-web-application-developer-recruitment-2026-3088514) | - | New | 2026-12-07 19:06:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcb-research-associate-i-recruitment-2026-3088516) | - | New | 2026-12-07 19:06:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhsrc-sr-consultant-adolescent-health-recruitment-2026-3088506) | - | New | 2026-12-07 19:06:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-kasturba-hospital-junior-resident-recruitment-2026-3088510) | - | New | 2026-12-07 19:06:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnpa-recruitment-2026-executive-traffic-assistant-executive-traffic-3088500) | - | New | 2026-12-07 17:58:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-kasturba-hospital-recruitment-2026-senior-resident-3088502) | - | New | 2026-12-07 17:58:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collectorate-east-champaran-recruitment-2026-office-assistant-cook-3088498) | - | New | 2026-12-07 17:58:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rlbcau-recruitment-2026-young-professional-junior-research-assistant-3088488) | - | New | 2026-12-07 16:54:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iih-assistant-conservator-recruitment-2026-3088496) | - | New | 2026-12-07 16:54:27 UTC |
