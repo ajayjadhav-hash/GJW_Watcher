@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-08 03:14:08 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-08 04:29:15 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [IBPS SO Specialist Officers XVI Mains Result 2026 for 1035 Post](https://rojgarresult.com/ibps-so-2026/) | - | New | 2026-12-08 04:29:13 UTC |
+| `rojgarresult_latest` | [NCL Various Post Final Answer Key and Score Card 2026 for 577 Post](https://rojgarresult.com/ncl-various-post-2026/) | - | New | 2026-12-08 04:29:13 UTC |
+| `rojgarresult_latest` | [BHEL Artisan Admit Card 2026 for 660 Post](https://rojgarresult.com/bhel-artisan-2026/) | - | New | 2026-12-08 04:29:13 UTC |
+| `rojgarresult_latest` | [SKAU Non Teaching Post Result 2026](https://rojgarresult.com/skau-non-teaching-2026/) | - | New | 2026-12-08 04:29:13 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbpssi-financial-advisor-recruitment-2026-3088542) | - | New | 2026-12-08 03:14:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/calcutta-high-court-district-judge-entry-level-recruitment-2027-3088540) | - | New | 2026-12-08 02:11:17 UTC |
 | `sarkariresult_latest` | [Bihar BPSC District Arts and Culture Officer Online Form 2026 / Last Date : 22/01/2027](https://www.sarkariresult.com/2026/bpsc-art-and-culture-dec206/) | - | New | 2026-12-07 22:48:23 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-08 03:14:08 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-nbfgr-research-assistant-recruitment-2026-3088262) | - | New | 2026-12-07 08:17:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rims-junior-residents-non-academic-recruitment-2026-3088258) | - | New | 2026-12-07 08:17:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dgma-seamen-s-provident-fund-commissioner-recruitment-2027-3088254) | - | New | 2026-12-07 08:17:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cec-assistant-professor-computer-recruitment-2026-3088225) | - | New | 2026-12-07 08:17:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sctimst-project-research-scientist-ii-non-medical-recruitment-2026-3088232) | - | New | 2026-12-07 08:17:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uok-technical-assistant-recruitment-2026-3088238) | - | New | 2026-12-07 08:17:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csl-recruitment-2026-apply-online-for-8-intern-warehouse-assistant-marine-fitter-and-more-posts-3088264) | - | New | 2026-12-07 08:17:04 UTC |
