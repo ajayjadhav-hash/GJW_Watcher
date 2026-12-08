@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-08 14:03:44 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-08 15:14:40 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-recruitment-2026-3088824) | - | New | 2026-12-08 15:14:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-lucknow-recruitment-2026-associate-professor-and-assistant-3088822) | - | New | 2026-12-08 15:14:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhs-erode-recruitment-2026-male-therapeutic-assistant-3088830) | - | New | 2026-12-08 15:14:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sha-kerala-recruitment-2026-manager-and-medical-auditor-3088818) | - | New | 2026-12-08 15:14:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcb-project-srf-recruitment-2026-3088820) | - | New | 2026-12-08 15:14:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cg-health-pg-md-ms-bonded-contractual-doctor-recruitment-2026-3088826) | - | New | 2026-12-08 15:14:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kav-recruitment-2026-assistant-professor-lecturer-3088828) | - | New | 2026-12-08 15:14:39 UTC |
 | `rojgarresult_latest` | [BOB Manager and Company Secretariat Online Form 2026 for 105 Post](https://rojgarresult.com/bob-manager-company-secretariat-2026/) | - | New | 2026-12-08 14:03:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bdo-neturia-recruitment-2026-cook-helper-3088791) | - | New | 2026-12-08 14:03:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cil-sr-advisor-security-recruitment-2026-3088796) | - | New | 2026-12-08 14:03:42 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-08 14:03:44 UTC | Showing latest 150 entries._
 | `sarkariresult_latest` | [Bihar BPSC District Arts and Culture Officer Online Form 2026 / Last Date : 22/01/2027](https://www.sarkariresult.com/2026/bpsc-art-and-culture-dec206/) | - | New | 2026-12-07 22:48:23 UTC |
 | `sarkariresult_latest` | [BPSC Exploration and Excavation Officer Assistant Director Online Form 2026 / Last Date : 22/01/2027](https://www.sarkariresult.com/2026/bpsc-assistant-director-27-2026/) | - | New | 2026-12-07 22:48:23 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vmsbutu-recruitment-2026-consultant-nurse-3088538) | - | New | 2026-12-07 21:42:56 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pdl-recruitment-2026-consultant-3088520) | - | New | 2026-12-07 20:39:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rari-senior-research-fellow-ayurved-recruitment-2026-3088518) | - | New | 2026-12-07 20:39:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igntu-project-assistant-chemistry-recruitment-2026-3088532) | - | New | 2026-12-07 20:39:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-jamshedpur-project-intern-electronics-recruitment-2026-3088528) | - | New | 2026-12-07 20:39:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cluj-recruitment-2026-assistant-registrar-and-section-officer-3088522) | - | New | 2026-12-07 20:39:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-recruitment-2026-senior-resident-3088524) | - | New | 2026-12-07 20:39:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-young-professional-i-yp-i-recruitment-2027-3088526) | - | New | 2026-12-07 20:39:52 UTC |
