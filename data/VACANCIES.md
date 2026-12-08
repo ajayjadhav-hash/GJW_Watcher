@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-08 18:27:23 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-08 19:37:34 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-project-associate-i-recruitment-2026-3088860) | - | New | 2026-12-08 19:37:32 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sjmu-recruitment-2026-assistant-professor-associate-professor-3088858) | - | New | 2026-12-08 19:37:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbchrc-punjab-assistant-dietician-recruitment-2026-3088852) | - | New | 2026-12-08 18:27:21 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmh-ad-hoc-scientific-officer-d-molecular-laboratory-recruitment-2026-3088854) | - | New | 2026-12-08 18:27:21 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cblu-librarian-recruitment-2026-3088856) | - | New | 2026-12-08 18:27:21 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-08 18:27:23 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nccs-intern-recruitment-2026-apply-online-3088559) | - | New | 2026-12-08 05:35:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bau-ranchi-senior-research-fellow-recruitment-2026-walkin-3088547) | - | New | 2026-12-08 05:35:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/general-administration-department-haryana-recruitment-2026-3088574) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shkm-medical-college-junior-resident-recruitment-2026-apply-offline-for-44-posts-3088579) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcgmc-senior-resident-recruitment-2026-apply-offline-for-45-posts-3088582) | - | New | 2026-12-08 05:35:59 UTC |
