@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-07 22:48:24 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-08 02:11:19 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/calcutta-high-court-district-judge-entry-level-recruitment-2027-3088540) | - | New | 2026-12-08 02:11:17 UTC |
 | `sarkariresult_latest` | [Bihar BPSC District Arts and Culture Officer Online Form 2026 / Last Date : 22/01/2027](https://www.sarkariresult.com/2026/bpsc-art-and-culture-dec206/) | - | New | 2026-12-07 22:48:23 UTC |
 | `sarkariresult_latest` | [BPSC Exploration and Excavation Officer Assistant Director Online Form 2026 / Last Date : 22/01/2027](https://www.sarkariresult.com/2026/bpsc-assistant-director-27-2026/) | - | New | 2026-12-07 22:48:23 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vmsbutu-recruitment-2026-consultant-nurse-3088538) | - | New | 2026-12-07 21:42:56 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-07 22:48:24 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uok-technical-assistant-recruitment-2026-3088238) | - | New | 2026-12-07 08:17:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csl-recruitment-2026-apply-online-for-8-intern-warehouse-assistant-marine-fitter-and-more-posts-3088264) | - | New | 2026-12-07 08:17:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-dharwad-project-research-scientist-i-non-medical-recruitment-2026-3088273) | - | New | 2026-12-07 08:17:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-dharwad-project-research-scientist-iii-recruitment-2026-3088275) | - | New | 2026-12-07 08:17:04 UTC |
