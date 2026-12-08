@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-08 16:20:57 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-08 17:32:16 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sci_recruitments` | [Answer keys for Objective Type Test (Multiple Choice Questions) for the post of Court Master (Shorthand) held on 07.12.2026](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120862.pdf) | - | New | 2026-12-08 17:32:15 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igm-hyderabad-medical-officer-recruitment-2026-3088850) | - | New | 2026-12-08 17:32:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhs-theni-recruitment-2026-consultant-and-nursing-therapist-3088846) | - | New | 2026-12-08 17:32:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-project-research-scientist-i-non-medical-recruitment-2026-3088848) | - | New | 2026-12-08 17:32:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiswbm-library-trainee-recruitment-2026-3088844) | - | New | 2026-12-08 16:20:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tsacs-community-champions-recruitment-2026-3088832) | - | New | 2026-12-08 16:20:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-magistrate-office-gir-somnath-additional-recruitment-2026-3088842) | - | New | 2026-12-08 16:20:55 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-08 16:20:57 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mea-consultant-recruitment-2026-apply-offline-3088555) | - | New | 2026-12-08 05:35:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-scientist-recruitment-2027-3088589) | - | New | 2026-12-08 05:35:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/government-of-haryana-chief-commissioner-recruitment-2026-3088572) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/andhra-university-incubation-council-recruitment-2026-apply-online-for-4-ceo-innovation-manager-and-more-posts-3088563) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bprd-recruitment-2026-apply-offline-for-98-stenographer-staff-nurse-and-more-posts-3088550) | - | New | 2026-12-08 05:35:59 UTC |
-| `rojgarresult_latest` | [NCL Various Post Score Card 2026 for 577 Post](https://rojgarresult.com/ncl-various-post-2026/) | - | Updated (1x) | 2026-12-08 05:35:59 UTC |
-| `rojgarresult_latest` | [IBPS SO Specialist Officers XVI Mains Result 2026 for 1035 Post](https://rojgarresult.com/ibps-so-2026/) | - | New | 2026-12-08 04:29:13 UTC |
