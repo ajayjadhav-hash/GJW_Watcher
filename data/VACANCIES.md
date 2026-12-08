@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-08 15:14:40 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-08 16:20:57 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiswbm-library-trainee-recruitment-2026-3088844) | - | New | 2026-12-08 16:20:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tsacs-community-champions-recruitment-2026-3088832) | - | New | 2026-12-08 16:20:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-magistrate-office-gir-somnath-additional-recruitment-2026-3088842) | - | New | 2026-12-08 16:20:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/swiss-embassy-driver-and-messenger-recruitment-2026-3088834) | - | New | 2026-12-08 16:20:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/abvims-dr-rml-hospital-consultant-legal-recruitment-2027-3088840) | - | New | 2026-12-08 16:20:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-and-child-development-department-jashpur-recruitment-2026-3088836) | - | New | 2026-12-08 16:20:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-and-child-development-department-jashpur-recruitment-2026-office-3088838) | - | New | 2026-12-08 16:20:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-recruitment-2026-3088824) | - | New | 2026-12-08 15:14:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-lucknow-recruitment-2026-associate-professor-and-assistant-3088822) | - | New | 2026-12-08 15:14:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhs-erode-recruitment-2026-male-therapeutic-assistant-3088830) | - | New | 2026-12-08 15:14:39 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-08 15:14:40 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bprd-recruitment-2026-apply-offline-for-98-stenographer-staff-nurse-and-more-posts-3088550) | - | New | 2026-12-08 05:35:59 UTC |
 | `rojgarresult_latest` | [NCL Various Post Score Card 2026 for 577 Post](https://rojgarresult.com/ncl-various-post-2026/) | - | Updated (1x) | 2026-12-08 05:35:59 UTC |
 | `rojgarresult_latest` | [IBPS SO Specialist Officers XVI Mains Result 2026 for 1035 Post](https://rojgarresult.com/ibps-so-2026/) | - | New | 2026-12-08 04:29:13 UTC |
-| `rojgarresult_latest` | [BHEL Artisan Admit Card 2026 for 660 Post](https://rojgarresult.com/bhel-artisan-2026/) | - | New | 2026-12-08 04:29:13 UTC |
-| `rojgarresult_latest` | [SKAU Non Teaching Post Result 2026](https://rojgarresult.com/skau-non-teaching-2026/) | - | New | 2026-12-08 04:29:13 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbpssi-financial-advisor-recruitment-2026-3088542) | - | New | 2026-12-08 03:14:07 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/calcutta-high-court-district-judge-entry-level-recruitment-2027-3088540) | - | New | 2026-12-08 02:11:17 UTC |
-| `sarkariresult_latest` | [Bihar BPSC District Arts and Culture Officer Online Form 2026 / Last Date : 22/01/2027](https://www.sarkariresult.com/2026/bpsc-art-and-culture-dec206/) | - | New | 2026-12-07 22:48:23 UTC |
-| `sarkariresult_latest` | [BPSC Exploration and Excavation Officer Assistant Director Online Form 2026 / Last Date : 22/01/2027](https://www.sarkariresult.com/2026/bpsc-assistant-director-27-2026/) | - | New | 2026-12-07 22:48:23 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vmsbutu-recruitment-2026-consultant-nurse-3088538) | - | New | 2026-12-07 21:42:56 UTC |
