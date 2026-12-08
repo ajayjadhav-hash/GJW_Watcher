@@ -1,9 +1,25 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-08 10:31:50 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-08 11:35:45 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/u-sac-recruitment-2026-project-associate-research-associate-3088715) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/amu-assistant-professor-temporary-recruitment-2026-3088732) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gmc-patiala-house-surgeon-recruitment-2026-3088728) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vssut-driver-recruitment-2026-3088743) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/directorate-of-agriculture-manipur-senior-scientist-recruitment-2026-3088704) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-nagpur-project-engineer-recruitment-2026-3088737) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-ad-hoc-consultant-pulmonary-medicine-recruitment-2026-3088745) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhopal-research-assistant-recruitment-2026-3088730) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kannur-university-telephone-operator-recruitment-2026-apply-online-3062087) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/stdd-st-promoter-health-promoter-recruitment-2026-3088708) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/calicut-university-assistant-professor-malayalam-recruitment-2026-3088726) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/calicut-university-assistant-professor-on-contract-recruitment-2026-3088734) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcb-project-scientist-ii-recruitment-2026-3088706) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dpa-hindi-translator-recruitment-2027-3088741) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhsrc-senior-consultant-adolescent-health-recruitment-2026-3088739) | - | New | 2026-12-08 11:35:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chittoor-district-court-recruitment-2026-special-judicial-magistrate-3088718) | - | New | 2026-12-08 11:35:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iacs-laboratory-demonstrator-recruitment-2026-3088702) | - | New | 2026-12-08 10:31:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bu-jhansi-recruitment-2026-project-associate-3088694) | - | New | 2026-12-08 10:31:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/unom-recruitment-2026-lab-assistant-deo-lab-technician-3088685) | - | New | 2026-12-08 10:31:48 UTC |
@@ -138,19 +154,3 @@ _Last updated: 2026-12-08 10:31:50 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lbsh-senior-resident-recruitment-2026-3088440) | - | New | 2026-12-07 14:45:31 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lnh-recruitment-2026-senior-resident-3088444) | - | New | 2026-12-07 14:45:31 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ndtl-internship-recruitment-2026-3088462) | - | New | 2026-12-07 14:45:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cserc-recruitment-2026-chairperson-member-law-3088460) | - | New | 2026-12-07 14:45:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bpsc-district-art-and-culture-officer-bihar-art-recruitment-2027-3088452) | - | New | 2026-12-07 14:45:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bpsc-exploration-and-excavation-officer-assistant-recruitment-2027-3088454) | - | New | 2026-12-07 14:45:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/amch-recruitment-2026-driver-staff-nurse-radiology-technician-3088450) | - | New | 2026-12-07 14:45:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/amc-dibrugarh-recruitment-2026-project-technical-support-iii-chw-3088464) | - | New | 2026-12-07 14:45:31 UTC |
-| `nalco_careers` | [Number of hours spent by independent directors](https://nalcoindia.com/wp-content/uploads/2026/12/Familiarization-Programme-1.pdf) | - | New | 2026-12-07 13:22:35 UTC |
-| `nalco_careers` | [Number of programmes attended by independent directors (during the year and on a cumulative basis till date)](https://nalcoindia.com/wp-content/uploads/2026/12/Familiarization-Programme.pdf) | - | New | 2026-12-07 13:22:35 UTC |
-| `nalco_careers` | [Composition of various committees of board of directors](https://nalcoindia.com/wp-content/uploads/2026/12/Board-level-Sub-committee-w.e.f.-25.08.2026.pdf) | - | New | 2026-12-07 13:22:35 UTC |
-| `nalco_careers` | [Certificate of Independence](https://nalcoindia.com/wp-content/uploads/2026/12/20261207155839112.pdf) | - | New | 2026-12-07 13:22:35 UTC |
-| `nalco_careers` | [Shares to be transferred to IEPF](https://nalcoindia.com/wp-content/uploads/2026/12/List.pdf) | - | Updated (1x) | 2026-12-07 13:22:35 UTC |
-| `nalco_careers` | [Details of familiarization programmes imparted to independent directors](https://nalcoindia.com/wp-content/uploads/2025/07/Familiarization-Programme-18-07-2025.pdf) | - | Updated (1x) | 2026-12-07 13:22:35 UTC |
-| `rojgarresult_latest` | [UPSC EPFO APFC Admit Card 2026](https://rojgarresult.com/upsc-epfo-apfc-2026/) | - | New | 2026-12-07 13:22:34 UTC |
-| `rojgarresult_latest` | [CMP Degree College Assistant Professor Online Form 2026](https://rojgarresult.com/cmp-assistant-professor-2026/) | - | New | 2026-12-07 13:22:34 UTC |
-| `rojgarresult_latest` | [JK Bank Apprentice Online Form 2026 For 614 Post](https://rojgarresult.com/jk-bank-apprentice-2026/) | - | New | 2026-12-07 13:22:34 UTC |
-| `rojgarresult_latest` | [BPSC District Art and Culture Officer Online Form 2026](https://rojgarresult.com/bpsc-district-art-culture-officer-2026/) | - | New | 2026-12-07 13:22:34 UTC |
-| `rojgarresult_latest` | [Supreme Court of India Junior Court Assistant Revised Answer Key 2026 for 250 Post](https://rojgarresult.com/supreme-court-of-india-jca-oct26/) | - | New | 2026-12-07 13:22:34 UTC |
