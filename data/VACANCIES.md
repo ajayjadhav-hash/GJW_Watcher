@@ -1,9 +1,28 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-08 06:37:45 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-08 08:06:31 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [BOB Various Post Online Form 2026 For 138 Post](https://rojgarresult.com/bob-various-post-2026/) | - | New | 2026-12-08 08:06:29 UTC |
+| `rojgarresult_latest` | [BEL Probationary Engineer Admit Card 2026 for 350 Post](https://rojgarresult.com/bel-probationary-engineer-2026/) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-sskm-recruitment-2026-stipendiary-house-staff-3088648) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbpuat-project-assistant-entomology-recruitment-2026-3088627) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sgpgims-junior-research-assistant-recruitment-2026-apply-offline-3088616) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/deputy-transport-commissioner-hanumakonda-district-road-safety-coordinator-recruitment-2026-apply-offline-3088635) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-clri-recruitment-2026-project-associate-junior-research-fellow-3088639) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/inst-project-research-scientist-i-non-medical-recruitment-2026-3088618) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mjp-recruitment-2026-junior-clerk-accounts-officer-3088632) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-senior-resident-recruitment-2026-walkin-for-18-posts-3088622) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-rmlims-junior-research-assistant-recruitment-2026-apply-online-3088629) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-medical-superintendent-recruitment-2027-3088637) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-nipgr-recruitment-2026-research-associate-and-project-scientist-3088642) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cea-member-power-system-recruitment-2027-3088646) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-raipur-postdoctoral-fellow-recruitment-2026-3088620) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csd-deputy-general-manager-electronic-data-processing-recruitment-2027-3088644) | - | New | 2026-12-08 08:06:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-insurance-medical-officer-grade-ii-recruitment-2027-3088625) | - | New | 2026-12-08 08:06:29 UTC |
+| `rojgarresult_latest` | [GIMS Staff Nurse Answer Key 2026 for 100 Post](https://rojgarresult.com/gims-staff-nurse-2026/) | - | Updated (1x) | 2026-12-08 08:06:29 UTC |
+| `rojgarresult_latest` | [NTA UGC NET JRF December 2026 Admit Card](https://rojgarresult.com/nta-ugc-net-jrf-december-2026/) | - | Updated (1x) | 2026-12-08 08:06:29 UTC |
 | `rojgarresult_latest` | [BOB Various Department Online Form 2026 For 105 Post](https://rojgarresult.com/bob-various-department-2026/) | - | New | 2026-12-08 06:37:44 UTC |
 | `rojgarresult_latest` | [ICG Assistant Commandant Online Form 2026 for 119 Post](https://rojgarresult.com/icg-assistant-commandant-2026/) | - | New | 2026-12-08 06:37:44 UTC |
 | `rojgarresult_latest` | [RRB Railway Paramedical Answer Key 2026 for 590 Post](https://rojgarresult.com/rrb-railway-paramedical-2026/) | - | New | 2026-12-08 06:37:44 UTC |
@@ -135,22 +154,3 @@ _Last updated: 2026-12-08 06:37:45 UTC | Showing latest 150 entries._
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से सहायक आयुक्त के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120743.pdf) | - | New | 2026-12-07 12:02:27 UTC |
 | `rojgarresult_latest` | [HURL Executive and Non Executive Online Form 2026](https://rojgarresult.com/hurl-executive-2026/) | - | New | 2026-12-07 12:02:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zsi-recruitment-2026-project-scientist-i-senior-research-fellow-3088364) | - | New | 2026-12-07 12:02:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sail-dsp-recruitment-2026-consultant-gdmo-gdmo-dental-specialist-3088372) | - | New | 2026-12-07 12:02:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhu-junior-research-fellow-jrf-recruitment-2026-3088362) | - | New | 2026-12-07 12:02:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-warangal-junior-research-fellow-jrf-recruitment-2026-3088360) | - | New | 2026-12-07 12:02:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-anrf-junior-research-fellow-recruitment-2026-3088366) | - | New | 2026-12-07 12:02:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-sr-research-fellow-recruitment-2026-3088374) | - | New | 2026-12-07 12:02:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-actrec-health-worker-recruitment-2026-3088368) | - | New | 2026-12-07 12:02:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rrap-cari-consultant-ayurveda-recruitment-2026-3088379) | - | New | 2026-12-07 12:02:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kau-recruitment-2026-research-assistant-research-associate-3088358) | - | New | 2026-12-07 12:02:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-ahmedabad-research-assistant-economics-recruitment-2027-3088370) | - | New | 2026-12-07 12:02:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jdsg-college-recruitment-2026-junior-assistant-library-assistant-3088350) | - | New | 2026-12-07 12:02:27 UTC |
-| `rojgarresult_latest` | [NCL Assistant Foreman Re-Exam Admit Card 2026](https://rojgarresult.com/ncl-assistant-foreman-2026/) | - | Updated (1x) | 2026-12-07 12:02:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/university-of-allahabad-junior-research-assistant-jra-recruitment-2026-3088321) | - | New | 2026-12-07 11:01:01 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hr-ce-district-trustee-committee-member-recruitment-2027-3088313) | - | New | 2026-12-07 11:01:01 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhew-multi-tasking-staff-recruitment-2026-3088325) | - | New | 2026-12-07 11:01:01 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csmcari-recruitment-2026-junior-research-fellow-jrf-3088327) | - | New | 2026-12-07 11:01:01 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-project-technical-support-iii-physiology-recruitment-2026-3088329) | - | New | 2026-12-07 11:01:01 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-junior-research-fellow-jrf-recruitment-2026-3088332) | - | New | 2026-12-07 11:01:01 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-project-research-scientist-i-non-medical-recruitment-2026-3088336) | - | New | 2026-12-07 11:01:01 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-project-technical-support-i-recruitment-2026-apply-online-3054285) | - | New | 2026-12-07 11:01:01 UTC |
