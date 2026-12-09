@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-09 18:46:07 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-09 20:00:32 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/isi-project-linked-research-associate-ii-ra-ii-recruitment-2026-3089228) | - | New | 2026-12-09 20:00:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/smpk-chief-medical-officer-recruitment-2026-3089226) | - | New | 2026-12-09 18:46:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coimbatore-district-rural-development-jeep-driver-recruitment-2026-3089212) | - | New | 2026-12-09 17:37:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-supply-office-jaisalmer-fair-price-shop-recruitment-2026-3089220) | - | New | 2026-12-09 17:37:37 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-09 18:46:07 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/keltron-engineer-trainee-electronics-recruitment-2027-3088980) | - | New | 2026-12-09 08:56:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kpesrb-engineer-trainee-mechanical-recruitment-2027-3088989) | - | New | 2026-12-09 08:56:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csb-istr-recruitment-2026-junior-research-fellow-project-assistant-3088947) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iisc-instructor-recruitment-2026-3088948) | - | New | 2026-12-09 08:56:52 UTC |
