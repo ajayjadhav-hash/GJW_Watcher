@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-09 16:04:38 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-09 17:37:39 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coimbatore-district-rural-development-jeep-driver-recruitment-2026-3089212) | - | New | 2026-12-09 17:37:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-supply-office-jaisalmer-fair-price-shop-recruitment-2026-3089220) | - | New | 2026-12-09 17:37:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-awantipora-recruitment-2026-superintending-engineer-3089222) | - | New | 2026-12-09 17:37:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svsu-consultant-senior-sports-recruitment-2026-3089210) | - | New | 2026-12-09 17:37:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nitrd-recruitment-2026-staff-nurse-field-investigator-3089214) | - | New | 2026-12-09 17:37:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nicdc-associate-recruitment-2026-3089216) | - | New | 2026-12-09 17:37:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nicdc-expert-legal-regulatory-recruitment-2026-3089218) | - | New | 2026-12-09 17:37:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-recruitment-2026-engineer-civil-engg-3089224) | - | New | 2026-12-09 17:37:37 UTC |
 | `rojgarresult_latest` | [SBI SCO Specialist Cadre Officer Online Form 2026](https://rojgarresult.com/sbi-sco-2026-2/) | - | New | 2026-12-09 16:04:36 UTC |
 | `rojgarresult_latest` | [MANIT Bhopal Non Teaching Online Form 2026](https://rojgarresult.com/manit-bhopal-non-teaching-2026/) | - | New | 2026-12-09 16:04:36 UTC |
 | `indgovtjobs_latest` | [India Post Payments Bank](https://www.indgovtjobs.in/2026/12/ippb-cyber-security-expert-recruitment.html) | - | New | 2026-12-09 16:04:36 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-09 16:04:38 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csb-istr-recruitment-2026-junior-research-fellow-project-assistant-3088947) | - | New | 2026-12-09 08:56:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iisc-instructor-recruitment-2026-3088948) | - | New | 2026-12-09 08:56:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-dharwad-recruitment-2026-jr-project-assistant-project-engineer-3088949) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-jammu-project-research-scientist-i-non-medical-recruitment-2026-3088932) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-iiim-lab-technician-recruitment-2026-3088950) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/skims-recruitment-2026-paid-clinical-experience-and-nursing-pass-outs-3088955) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/j-c-bose-ust-guest-faculty-constitution-of-india-recruitment-2026-3088968) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-intern-recruitment-2026-3088937) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-csmcri-project-associate-i-recruitment-2026-3088995) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iift-accounts-officer-on-deputation-recruitment-2026-3088935) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-delhi-guest-faculty-recruitment-2026-3088964) | - | New | 2026-12-09 08:56:52 UTC |
