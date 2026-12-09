@@ -1,9 +1,18 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-08 19:37:34 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-09 05:04:44 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UPSC Engineering Service Admit Card 2027](https://rojgarresult.com/upsc-engineering-service-2027/) | - | New | 2026-12-09 05:04:43 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iocl-mathura-refinery-apprentice-recruitment-2026-3088869) | - | New | 2026-12-09 05:04:43 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cci-temporary-driver-recruitment-2026-3088866) | - | New | 2026-12-09 05:04:43 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-iiim-project-associate-ii-recruitment-2026-3088877) | - | New | 2026-12-09 05:04:43 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pfi-specialist-discom-recruitment-2026-3088867) | - | New | 2026-12-09 05:04:43 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/oil-recruitment-2026-contractual-pharmacist-3088863) | - | New | 2026-12-09 05:04:43 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bel-senior-assistant-engineer-recruitment-2026-3088872) | - | New | 2026-12-09 05:04:43 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bel-senior-assistant-engineer-recruitment-2026-apply-online-for-33-posts-3088873) | - | New | 2026-12-09 05:04:43 UTC |
+| `rojgarresult_latest` | [Supreme Court of India Court Master Answer Key 2026](https://rojgarresult.com/supreme-court-of-india-court-master-2026/) | - | Updated (1x) | 2026-12-09 05:04:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-project-associate-i-recruitment-2026-3088860) | - | New | 2026-12-08 19:37:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sjmu-recruitment-2026-assistant-professor-associate-professor-3088858) | - | New | 2026-12-08 19:37:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbchrc-punjab-assistant-dietician-recruitment-2026-3088852) | - | New | 2026-12-08 18:27:21 UTC |
@@ -145,12 +154,3 @@ _Last updated: 2026-12-08 19:37:34 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zsi-recruitment-2026-apply-offline-for-4-programme-assistant-programme-lead-and-more-posts-3088553) | - | New | 2026-12-08 05:35:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/calcutta-high-court-district-judge-recruitment-2027-apply-offline-for-11-posts-3088585) | - | New | 2026-12-08 05:35:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/allahabad-university-junior-research-assistant-recruitment-2026-apply-online-3088557) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-young-professional-ii-recruitment-2026-3088566) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-senior-research-fellow-recruitment-2026-apply-offline-3088570) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-ropar-project-research-scientist-i-non-medical-recruitment-2026-3088587) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-recruitment-2026-specialist-senior-resident-3088568) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-nirwoh-recruitment-2026-project-associate-3088562) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zsi-recruitment-2026-field-assistant-research-associate-3088577) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nccs-intern-recruitment-2026-apply-online-3088559) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bau-ranchi-senior-research-fellow-recruitment-2026-walkin-3088547) | - | New | 2026-12-08 05:35:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/general-administration-department-haryana-recruitment-2026-3088574) | - | New | 2026-12-08 05:35:59 UTC |
