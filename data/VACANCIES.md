@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-10 14:21:20 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-10 16:07:08 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sihfw-recruitment-2026-midwifery-educator-3089543) | - | New | 2026-12-10 16:07:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gec-wayanad-trade-instructor-cse-recruitment-2026-3089537) | - | New | 2026-12-10 16:07:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shsrc-kerala-project-research-scientist-ii-medical-recruitment-2026-3089541) | - | New | 2026-12-10 16:07:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-calicut-junior-research-fellow-jrf-project-recruitment-2026-3089547) | - | New | 2026-12-10 16:07:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collectorate-west-champaran-gender-specialist-recruitment-2026-3089539) | - | New | 2026-12-10 16:07:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nihe-recruitment-2026-ldc-tech-group-iv-technical-assistant-3089545) | - | New | 2026-12-10 16:07:07 UTC |
 | `sbi_careers` | [INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/10122026_SCO_20_INT_SCH_NEW.pdf/c0a14cda-36a1-1fa0-6a07-5e1d91346df1?t=1796908614924) | - | New | 2026-12-10 14:21:19 UTC |
 | `isro_careers` | [Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Mechanical Read More](https://www.isro.gov.in/ICRB_Recruitment13.html) | - | Updated (2x) | 2026-12-10 14:21:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/isi-hindi-officer-recruitment-2026-3089494) | - | New | 2026-12-10 14:21:18 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-10 14:21:20 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apslsa-chairperson-permanent-lok-adalat-for-public-recruitment-2026-3080881) | - | New | 2026-12-10 06:26:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/andhra-university-prof-v-s-raju-chair-professor-recruitment-2026-3089287) | - | New | 2026-12-10 06:26:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/irctc-consultant-rajbhasha-recruitment-2026-3089282) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bel-recruitment-2026-apply-online-for-155-trainee-engineer-trainee-officer-posts-3089301) | - | New | 2026-12-10 06:26:24 UTC |
-| `rojgarresult_latest` | [CLAT Admission 2027 Answer Key](https://rojgarresult.com/clat-2026/) | - | New | 2026-12-10 04:33:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/meghalaya-psc-recruitment-2026-apply-online-for-20-assistant-engineer-assistant-research-officer-and-more-posts-3089239) | - | New | 2026-12-10 04:33:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kv-afs-kolshet-recruitment-2026-tgt-social-science-tgt-maths-3089236) | - | New | 2026-12-10 04:33:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kea-recruitment-2026-apply-online-for-57-sericulture-demonstrator-sericulture-promoter-posts-3089243) | - | New | 2026-12-10 04:33:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dpcc-recruitment-2026-apply-offline-for-60-legal-assistant-scientific-assistant-and-more-posts-3089241) | - | New | 2026-12-10 04:33:39 UTC |
