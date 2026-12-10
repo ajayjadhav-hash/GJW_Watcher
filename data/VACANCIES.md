@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-10 16:07:08 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-10 17:45:44 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `ncs_gov_jobs` | [CGIT](https://www.ncs.gov.in/cgit) | - | New | 2026-12-10 17:45:43 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tiss-senior-executive-guest-house-and-event-mgmt-recruitment-2026-3089549) | - | New | 2026-12-10 17:45:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sihfw-recruitment-2026-midwifery-educator-3089543) | - | New | 2026-12-10 16:07:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gec-wayanad-trade-instructor-cse-recruitment-2026-3089537) | - | New | 2026-12-10 16:07:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shsrc-kerala-project-research-scientist-ii-medical-recruitment-2026-3089541) | - | New | 2026-12-10 16:07:07 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-10 16:07:08 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-manager-rti-grievance-cell-recruitment-2026-3089298) | - | New | 2026-12-10 06:26:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pu-gym-trainer-recruitment-2026-3089247) | - | New | 2026-12-10 06:26:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apslsa-chairperson-permanent-lok-adalat-for-public-recruitment-2026-3080881) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/andhra-university-prof-v-s-raju-chair-professor-recruitment-2026-3089287) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/irctc-consultant-rajbhasha-recruitment-2026-3089282) | - | New | 2026-12-10 06:26:24 UTC |
