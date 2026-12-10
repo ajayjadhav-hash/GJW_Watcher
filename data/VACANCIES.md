@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-10 02:45:26 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-10 04:33:41 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [CLAT Admission 2027 Answer Key](https://rojgarresult.com/clat-2026/) | - | New | 2026-12-10 04:33:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/meghalaya-psc-recruitment-2026-apply-online-for-20-assistant-engineer-assistant-research-officer-and-more-posts-3089239) | - | New | 2026-12-10 04:33:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kv-afs-kolshet-recruitment-2026-tgt-social-science-tgt-maths-3089236) | - | New | 2026-12-10 04:33:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kea-recruitment-2026-apply-online-for-57-sericulture-demonstrator-sericulture-promoter-posts-3089243) | - | New | 2026-12-10 04:33:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dpcc-recruitment-2026-apply-offline-for-60-legal-assistant-scientific-assistant-and-more-posts-3089241) | - | New | 2026-12-10 04:33:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apcrda-assistant-manager-legal-recruitment-2026-3089234) | - | New | 2026-12-10 04:33:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmoh-purulia-medical-officer-ayush-rbsk-male-female-recruitment-2026-3089230) | - | New | 2026-12-10 02:45:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-madurai-recruitment-2026-personal-assistant-3089232) | - | New | 2026-12-10 02:45:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/isi-project-linked-research-associate-ii-ra-ii-recruitment-2026-3089228) | - | New | 2026-12-09 20:00:29 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-10 02:45:26 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wcd-sc-recruitment-2026-junior-assistant-junior-accountant-3088952) | - | New | 2026-12-09 08:56:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iimu-junior-associate-associate-admissions-back-recruitment-2026-3088985) | - | New | 2026-12-09 08:56:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-ropar-recruitment-2026-senior-drone-instructor-drone-instructor-3088966) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgcb-research-associate-i-recruitment-2026-3088945) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kudumbashree-public-relations-intern-recruitment-2026-3088961) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kozhikode-district-court-computer-assistant-typist-recruitment-2026-3088971) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kpesrb-officer-finance-recruitment-2027-3088976) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kpesrb-engineer-officer-gis-specialist-recruitment-2027-3088978) | - | New | 2026-12-09 08:56:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/keltron-engineer-trainee-electronics-recruitment-2027-3088980) | - | New | 2026-12-09 08:56:52 UTC |
