@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-10 17:45:44 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-10 20:34:52 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bbmku-director-recruitment-2026-3089553) | - | New | 2026-12-10 20:34:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jbu-office-assistant-recruitment-2026-3089551) | - | New | 2026-12-10 20:34:50 UTC |
 | `ncs_gov_jobs` | [CGIT](https://www.ncs.gov.in/cgit) | - | New | 2026-12-10 17:45:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tiss-senior-executive-guest-house-and-event-mgmt-recruitment-2026-3089549) | - | New | 2026-12-10 17:45:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sihfw-recruitment-2026-midwifery-educator-3089543) | - | New | 2026-12-10 16:07:07 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-10 17:45:44 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-chief-manager-buyer-management-central-ministries-recruitment-2026-3089294) | - | New | 2026-12-10 06:26:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-assistant-manager-techno-functional-services-recruitment-2026-3089296) | - | New | 2026-12-10 06:26:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-manager-rti-grievance-cell-recruitment-2026-3089298) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pu-gym-trainer-recruitment-2026-3089247) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apslsa-chairperson-permanent-lok-adalat-for-public-recruitment-2026-3080881) | - | New | 2026-12-10 06:26:24 UTC |
