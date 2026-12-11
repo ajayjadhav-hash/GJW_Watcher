@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-10 20:34:52 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-11 00:32:37 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sarkariresult_latest` | [Indian Coast Guard Assistant Commandant Online Form 2026 / Last Date : 27/12/2026](https://www.sarkariresult.com/2026/coast-guard-cgcat-2028/) | - | New | 2026-12-11 00:32:35 UTC |
+| `sarkariresult_latest` | [Bank of Baroda Manager AI Engineer Company Secretariat Online Form 2026 / Last Date : 28/12/2026](https://www.sarkariresult.com/2026/bob-hrm-rec-advt-2026-22/) | - | New | 2026-12-11 00:32:35 UTC |
+| `sarkariresult_latest` | [Bank of Baroda Various Post Online Form 2026 / Last Date : 28/12/2026](https://www.sarkariresult.com/2026/bob-hrm-rec-advt-2026-21/) | - | New | 2026-12-11 00:32:35 UTC |
+| `sarkariresult_latest` | [Jammu and Kashmir Bank Apprentices Online Form 2026 / Last Date : 26/12/2026](https://www.sarkariresult.com/2026/jk-bank-apprentices-2026/) | - | New | 2026-12-11 00:32:35 UTC |
+| `sarkariresult_latest` | [ESIC Insurance Medical Officer Grade-II Application Form 2026 / Last Date : 01/02/2026](https://www.sarkariresult.com/2026/esic-imo-grade-2-dec26/) | - | New | 2026-12-11 00:32:35 UTC |
+| `sarkariresult_latest` | [MDNL Various Post Offline Form 2026 / Last Date : 08/01/2027](https://www.sarkariresult.com/2026/mdnl-various-post-dec2026/) | - | New | 2026-12-11 00:32:35 UTC |
+| `sarkariresult_latest` | [UP Police Constable Online Form 2026 / Last Date : 10/01/2027](https://www.sarkariresult.com/2027/up-police-constable-dec26/) | - | New | 2026-12-11 00:32:35 UTC |
+| `sarkariresult_latest` | [CPCL Executive Online Form 2026 / Last Date : 10/12/2026](https://www.sarkariresult.com/2026/cpcl-executive-advt-2-2026/) | - | New | 2026-12-11 00:32:35 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bbmku-director-recruitment-2026-3089553) | - | New | 2026-12-10 20:34:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jbu-office-assistant-recruitment-2026-3089551) | - | New | 2026-12-10 20:34:50 UTC |
 | `ncs_gov_jobs` | [CGIT](https://www.ncs.gov.in/cgit) | - | New | 2026-12-10 17:45:43 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-10 20:34:52 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgu-care-work-for-differently-abled-students-recruitment-2026-3089280) | - | New | 2026-12-10 06:26:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kfri-consultant-marketing-recruitment-2026-3089292) | - | New | 2026-12-10 06:26:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-ism-dhanbad-technical-executive-mining-recruitment-2026-3089251) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/irma-consultant-accreditation-and-alumni-office-recruitment-2026-3089249) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ahmedabad-collector-office-additional-public-prosecutor-recruitment-2026-apply-offline-for-15-posts-3089256) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hngu-recruitment-2026-laboratory-assistant-accountant-3089245) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nams-lower-division-clerk-recruitment-2026-apply-online-3089253) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mopsw-managing-director-recruitment-2026-3089275) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-chief-manager-buyer-management-central-ministries-recruitment-2026-3089294) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-assistant-manager-techno-functional-services-recruitment-2026-3089296) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-manager-rti-grievance-cell-recruitment-2026-3089298) | - | New | 2026-12-10 06:26:24 UTC |
