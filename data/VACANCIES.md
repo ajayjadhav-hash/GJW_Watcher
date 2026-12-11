@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-11 18:56:58 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-11 20:24:28 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UPESSC UP TGT Exam City 2026 for 17735 Post](https://rojgarresult.com/upessc-up-tgt-2026/) | - | Updated (2x) | 2026-12-11 20:24:26 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apsu-recruitment-2026-lecturer-assistant-professor-3089984) | - | New | 2026-12-11 18:56:56 UTC |
 | `ncs_gov_jobs` | [Employment Generation Schemes and Programmes](https://www.ncs.gov.in/employeeGenerationSchemes) | - | New | 2026-12-11 17:41:20 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-kota-recruitment-2026-professor-associate-professor-3089978) | - | New | 2026-12-11 17:41:20 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-11 18:56:58 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/irs-anna-university-project-associate-i-recruitment-2026-3089718) | - | New | 2026-12-11 11:08:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-ciba-recruitment-2026-young-professional-ii-young-professional-i-3089748) | - | New | 2026-12-11 11:08:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-vellore-assistant-cum-data-entry-operator-recruitment-2026-3089759) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhubaneswar-senior-resident-recruitment-2026-apply-online-for-87-posts-3089722) | - | New | 2026-12-11 11:08:55 UTC |
