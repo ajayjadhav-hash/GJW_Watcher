@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-11 00:32:37 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-11 05:47:42 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sihfw-nurse-practitioner-midwifery-npm-recruitment-2026-3089556) | - | New | 2026-12-11 05:47:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sihfw-midwifery-educator-me-recruitment-2026-3089558) | - | New | 2026-12-11 05:47:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pdtc-mpmkvvcl-recruitment-2026-3089574) | - | New | 2026-12-11 05:47:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lhmc-junior-senior-resident-recruitment-2026-3089566) | - | New | 2026-12-11 05:47:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-andhra-pradesh-faculty-recruitment-2026-3089560) | - | New | 2026-12-11 05:47:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/oil-consultant-land-coordination-recruitment-2026-3089571) | - | New | 2026-12-11 05:47:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pdunippd-recruitment-2026-apply-online-for-100-deo-nurse-and-more-posts-3089568) | - | New | 2026-12-11 05:47:40 UTC |
 | `sarkariresult_latest` | [Indian Coast Guard Assistant Commandant Online Form 2026 / Last Date : 27/12/2026](https://www.sarkariresult.com/2026/coast-guard-cgcat-2028/) | - | New | 2026-12-11 00:32:35 UTC |
 | `sarkariresult_latest` | [Bank of Baroda Manager AI Engineer Company Secretariat Online Form 2026 / Last Date : 28/12/2026](https://www.sarkariresult.com/2026/bob-hrm-rec-advt-2026-22/) | - | New | 2026-12-11 00:32:35 UTC |
 | `sarkariresult_latest` | [Bank of Baroda Various Post Online Form 2026 / Last Date : 28/12/2026](https://www.sarkariresult.com/2026/bob-hrm-rec-advt-2026-21/) | - | New | 2026-12-11 00:32:35 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-11 00:32:37 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-project-research-scientist-recruitment-2026-apply-online-3089263) | - | New | 2026-12-10 06:26:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-project-research-scientist-recruitment-2026-apply-online-3089267) | - | New | 2026-12-10 06:26:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nec-superintending-engineer-civil-recruitment-2026-3089284) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-iiit-bhopal-junior-research-fellow-jrf-recruitment-2026-3089278) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kvasu-research-assistant-recruitment-2026-3089258) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pathanamthitta-district-court-confidential-assistant-recruitment-2026-apply-offline-3089261) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pathanamthitta-district-court-recruitment-2026-apply-offline-for-6-office-attendant-senior-clerk-and-more-posts-3089265) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgu-care-work-for-differently-abled-students-recruitment-2026-3089280) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kfri-consultant-marketing-recruitment-2026-3089292) | - | New | 2026-12-10 06:26:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-ism-dhanbad-technical-executive-mining-recruitment-2026-3089251) | - | New | 2026-12-10 06:26:24 UTC |
