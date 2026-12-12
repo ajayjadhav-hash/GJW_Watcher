@@ -1,9 +1,18 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-12 07:44:40 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-12 09:11:06 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UP CM Kamal Yojana Online Form 2026](https://rojgarresult.com/up-cm-kamal-yojana-2026/) | - | New | 2026-12-12 09:11:05 UTC |
+| `rojgarresult_latest` | [Invest UP General Manager Online Form 2026](https://rojgarresult.com/invest-up-general-manager-nov-2026/) | - | New | 2026-12-12 09:11:05 UTC |
+| `rojgarresult_latest` | [Assam Rifle Rally Online Form 2026 for 354 Post](https://rojgarresult.com/assam-rifle-rally-2026/) | - | New | 2026-12-12 09:11:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-punjab-medical-officer-recruitment-2026-3090036) | - | New | 2026-12-12 09:11:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhopal-project-research-scientist-ii-recruitment-2026-3090032) | - | New | 2026-12-12 09:11:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dgms-young-professional-legal-recruitment-2026-3090029) | - | New | 2026-12-12 09:11:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-project-technical-support-iii-pts-iii-recruitment-2026-3090028) | - | New | 2026-12-12 09:11:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-recruitment-2026-project-research-scientist-3090034) | - | New | 2026-12-12 09:11:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rnsb-office-assistant-trainee-recruitment-2026-3090030) | - | New | 2026-12-12 09:11:05 UTC |
 | `rojgarresult_latest` | [UPESSC UP Principal Admit Card 2027 for 1475 Post](https://rojgarresult.com/upessc-up-principal-2026/) | - | New | 2026-12-12 07:44:39 UTC |
 | `rojgarresult_latest` | [MPESB MP Police Constable Driver Admit Card 2027 for 1000 Post](https://rojgarresult.com/mpesb-mp-police-constable-driver-2026/) | - | New | 2026-12-12 07:44:39 UTC |
 | `rojgarresult_latest` | [UPESSC UP Assistant Professor Result 2027 for 1936 Post](https://rojgarresult.com/upessc-up-assistant-professor-2026/) | - | Updated (1x) | 2026-12-12 07:44:39 UTC |
@@ -145,12 +154,3 @@ _Last updated: 2026-12-12 07:44:40 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiitn-adjunct-assistant-professor-recruitment-2026-3089788) | - | New | 2026-12-11 12:37:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shivaji-university-recruitment-2026-daily-wage-junior-clerk-3089803) | - | New | 2026-12-11 12:37:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cec-pta-office-staff-recruitment-2026-3089784) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sctimst-junior-research-fellow-recruitment-2026-3089829) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gec-kozhikode-computer-systems-technician-recruitment-2026-3089851) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-dental-college-kalaburagi-recruitment-2026-associate-professor-3089807) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-district-account-manager-recruitment-2026-3089857) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gdch-recruitment-2026-project-research-scientist-and-project-technical-3089795) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ilbs-recruitment-2026-assistant-professor-and-consultant-3089776) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tcil-ftth-technician-with-splicing-knowledge-recruitment-2026-3089797) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ssb-recruitment-2026-additional-judge-attorney-general-3089809) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/govt-of-india-press-recruitment-2026-apply-online-for-18-dtp-operator-book-binder-and-more-posts-3089821) | - | New | 2026-12-11 12:37:54 UTC |
