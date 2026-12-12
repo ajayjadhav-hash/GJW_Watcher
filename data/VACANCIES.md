@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-12 12:47:48 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-12 14:14:34 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UP CM Kamal Yojana Online Form 2026](https://rojgarresult.com/up-cm-kamal-yojana/) | - | New | 2026-12-12 14:14:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/maa-manikeshwari-university-recruitment-2026-assistant-professor-3090066) | - | New | 2026-12-12 14:14:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ggdsd-college-palwal-recruitment-2026-teaching-staff-3090068) | - | New | 2026-12-12 14:14:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ilbs-social-worker-recruitment-2026-3090070) | - | New | 2026-12-12 14:14:33 UTC |
+| `rojgarresult_latest` | [IBPS SO Specialist Officers XVI Interview Call Letter 2026 for 1035 Post](https://rojgarresult.com/ibps-so-2026/) | - | Updated (1x) | 2026-12-12 14:14:33 UTC |
+| `rojgarresult_latest` | [Railway RRB NTPC Graduate Level Exam City 2026 for 3548 Post](https://rojgarresult.com/railway-rrb-ntpc-graduate-level-06-2026/) | - | Updated (3x) | 2026-12-12 14:14:33 UTC |
 | `rojgarresult_latest` | [Sainik Bank Junior Officer Online Form 2026](https://rojgarresult.com/sainik-bank-junior-officer-2026/) | - | New | 2026-12-12 12:47:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-recruitment-2026-deo-mts-research-assistant-3090063) | - | New | 2026-12-12 12:47:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bbmku-dean-in-charge-recruitment-2026-3090061) | - | New | 2026-12-12 12:47:46 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-12 12:47:48 UTC | Showing latest 150 entries._
 | `csir_jobs` | [result_hrdg_hnd.pdf](https://www.csir.res.in/sites/default/files/2026-12/result_hrdg_hnd.pdf) | - | New | 2026-12-11 12:37:55 UTC |
 | `csir_jobs` | [विस्तृत सूचना](https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae) | - | New | 2026-12-11 12:37:55 UTC |
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से प्राचार्य के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121136.pdf) | - | New | 2026-12-11 12:37:54 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से उप प्राचार्य के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121130.pdf) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-research-associate-ii-recruitment-2026-3089793) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ansi-human-ecologist-recruitment-2026-3089815) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ansi-senior-secretariat-assistant-recruitment-2026-3089833) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wbpdcl-recruitment-2026-advisor-and-senior-executive-3089837) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ansi-office-superintendent-recruitment-2026-3089864) | - | New | 2026-12-11 12:37:54 UTC |
