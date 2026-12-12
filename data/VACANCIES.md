@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-12 10:34:53 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-12 11:47:59 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-hbch-varanasi-recruitment-2026-senior-resident-fellowship-3090054) | - | New | 2026-12-12 11:47:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nims-system-administrator-gpu-computing-recruitment-2026-3090052) | - | New | 2026-12-12 11:47:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiitdm-jabalpur-project-assistant-me-recruitment-2026-3090048) | - | New | 2026-12-12 11:47:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gail-medical-consultants-recruitment-2026-officer-consultant-3090049) | - | New | 2026-12-12 11:47:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-court-ernakulam-recruitment-2026-office-attendant-peon-3090053) | - | New | 2026-12-12 11:47:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cdpo-basohli-recruitment-2026-anganwadi-worker-anganwadi-helper-3090056) | - | New | 2026-12-12 11:47:57 UTC |
 | `rojgarresult_latest` | [Ordnance Factory Khamaria Tenure Based DBW Recruitment 2026](https://rojgarresult.com/ordnance-factory-khamaria-tenure-based-dbw-2026/) | - | New | 2026-12-12 10:34:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-application-support-engineer-recruitment-2026-3090042) | - | New | 2026-12-12 10:34:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-kalyani-recruitment-2026-mts-laboratory-technician-3090045) | - | New | 2026-12-12 10:34:51 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-12 10:34:53 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbpuat-research-fellow-agronomy-recruitment-2026-3089853) | - | New | 2026-12-11 12:37:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-hbch-varanasi-medical-officer-recruitment-2026-3089801) | - | New | 2026-12-11 12:37:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-mpmmcc-one-year-tmc-fellowship-in-molecular-recruitment-2026-3089805) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-hbch-varanasi-senior-resident-junior-resident-recruitment-2026-3089820) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upmscl-general-manager-ahl-recruitment-2026-3089823) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-hbch-varanasi-specialist-senior-resident-recruitment-2026-3089827) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shri-nepali-sanskrit-mahavidyalaya-recruitment-2026-assistant-lecturer-3089840) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ram-dulari-balika-sanskrit-pg-college-recruitment-2026-assistant-head-3089855) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nims-senior-resident-medical-gastroenterology-recruitment-2026-3089817) | - | New | 2026-12-11 12:37:54 UTC |
