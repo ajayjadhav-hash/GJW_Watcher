@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-12 17:44:25 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-12 18:42:17 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-junior-research-assistant-jra-recruitment-2026-3090083) | - | New | 2026-12-12 18:42:15 UTC |
 | `sarkariresult_latest` | [Sainik Bank Junior Officer Online Form 2026 / Last Date : 31/12/2026](https://www.sarkariresult.com/2026/sb-junior-officer-dec2026/) | - | New | 2026-12-12 17:44:23 UTC |
 | `sarkariresult_latest` | [UKSSSC Graduate Level Various Post Online Form 2026 / Last Date : 10/01/2027](https://www.sarkariresult.com/2026/uksssc-graduate-advt-87-2026/) | - | New | 2026-12-12 17:44:23 UTC |
 | `sarkariresult_latest` | [IOCL Mathura Refinery Apprentice Online Form 2026 for 59 Post / Last Date : 23/12/2026](https://www.sarkariresult.com/2026/iocl-mathura-apprentice-dec26/) | - | New | 2026-12-12 17:44:23 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-12 17:44:25 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-junior-research-fellow-cse-recruitment-2026-3089898) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/crcs-it-consultant-recruitment-2026-3089872) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhilai-project-staff-recruitment-2026-3089880) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-nbss-lup-recruitment-2026-project-associate-sr-project-associate-3089894) | - | New | 2026-12-11 14:31:27 UTC |
