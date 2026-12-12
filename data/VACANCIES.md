@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-12 02:56:10 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-12 04:32:34 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhilai-project-assistant-recruitment-2026-3089997) | - | New | 2026-12-12 04:32:32 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chennai-central-prison-i-sanitation-worker-recruitment-2026-3089998) | - | New | 2026-12-12 04:32:32 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drdo-dis-consultant-admin-recruitment-2026-3089999) | - | New | 2026-12-12 04:32:32 UTC |
+| `rojgarresult_latest` | [UPESSC UP PGT Teacher Admit Card 2026 for 2607 Post](https://rojgarresult.com/upessc-up-pgt-teacher-2026/) | - | Updated (1x) | 2026-12-12 04:32:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tifr-hyderabad-recruitment-2026-project-clerk-3089996) | - | New | 2026-12-12 02:56:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sxcj-student-administrative-work-under-earn-while-you-recruitment-2026-3089992) | - | New | 2026-12-12 02:56:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/abvims-dr-rml-hospital-recruitment-2026-deo-mts-3089994) | - | New | 2026-12-12 02:56:08 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-12 02:56:10 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhu-project-technical-assistant-i-recruitment-2026-3089725) | - | New | 2026-12-11 11:08:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-gorakhpur-senior-resident-recruitment-2026-3089736) | - | New | 2026-12-11 11:08:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-senior-resident-un-reg-recruitment-2026-3089752) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-demonstrator-medical-physics-non-medical-recruitment-2026-3089767) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-recruitment-2026-junior-resident-non-pg-junior-resident-3089770) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-warangal-senior-project-associate-recruitment-2026-3089754) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pjtau-research-associate-recruitment-2026-3089765) | - | New | 2026-12-11 11:08:55 UTC |
