@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-11 21:37:08 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-12 01:01:27 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icgeb-programme-specialist-recruitment-2026-3089990) | - | New | 2026-12-12 01:01:25 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icgeb-programme-assistant-recruitment-2026-3089988) | - | New | 2026-12-12 01:01:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dgms-young-professional-it-recruitment-2026-3089986) | - | New | 2026-12-11 21:37:06 UTC |
 | `rojgarresult_latest` | [UPESSC UP TGT Exam City 2026 for 17735 Post](https://rojgarresult.com/upessc-up-tgt-2026/) | - | Updated (2x) | 2026-12-11 20:24:26 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apsu-recruitment-2026-lecturer-assistant-professor-3089984) | - | New | 2026-12-11 18:56:56 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-11 21:37:08 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nilgiris-district-support-person-recruitment-2026-3089702) | - | New | 2026-12-11 11:08:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chennai-district-collectorate-support-person-recruitment-2026-3089708) | - | New | 2026-12-11 11:08:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sakhi-one-stop-centre-tenkasi-it-staff-recruitment-2026-3089715) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/irs-anna-university-project-associate-i-recruitment-2026-3089718) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-ciba-recruitment-2026-young-professional-ii-young-professional-i-3089748) | - | New | 2026-12-11 11:08:55 UTC |
