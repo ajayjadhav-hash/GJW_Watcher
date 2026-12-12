@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-12 01:01:27 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-12 02:56:10 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tifr-hyderabad-recruitment-2026-project-clerk-3089996) | - | New | 2026-12-12 02:56:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sxcj-student-administrative-work-under-earn-while-you-recruitment-2026-3089992) | - | New | 2026-12-12 02:56:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/abvims-dr-rml-hospital-recruitment-2026-deo-mts-3089994) | - | New | 2026-12-12 02:56:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icgeb-programme-specialist-recruitment-2026-3089990) | - | New | 2026-12-12 01:01:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icgeb-programme-assistant-recruitment-2026-3089988) | - | New | 2026-12-12 01:01:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dgms-young-professional-it-recruitment-2026-3089986) | - | New | 2026-12-11 21:37:06 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-12 01:01:27 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-recruitment-2026-junior-resident-non-pg-junior-resident-3089770) | - | New | 2026-12-11 11:08:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-warangal-senior-project-associate-recruitment-2026-3089754) | - | New | 2026-12-11 11:08:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pjtau-research-associate-recruitment-2026-3089765) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nilgiris-district-support-person-recruitment-2026-3089702) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chennai-district-collectorate-support-person-recruitment-2026-3089708) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sakhi-one-stop-centre-tenkasi-it-staff-recruitment-2026-3089715) | - | New | 2026-12-11 11:08:55 UTC |
