@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-12 04:32:34 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-12 06:08:52 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `niacl_recruitment` | [पूर्व-नियोजन चिकित्सा परीक्षण हेतु प्रशासनिक अधिकारी (सीधी भर्ती) – 2025 की द्वितीय प्रतीक्षा सूची के अंतर्गत अनंतिम रूप से चयनित अभ्यर्थियों की सूची](https://www.newindia.co.in/portal/readMore/assets/docs/recruitment/RECRUITMENT OF ADMINISTRATIVE OFFICERS 2025/Hindi_draft_PEMT_Schedule_2025_Second_Contingency_List.pdf) | - | New | 2026-12-12 06:08:51 UTC |
+| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/25 के अंतर्गत के. वि. सं. (KVS) और एनवीएस (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (भौतिक विज्ञान, रसायन विज्ञान एवं जीव विज्ञान) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121220.pdf) | - | New | 2026-12-12 06:08:50 UTC |
+| `rojgarresult_latest` | [DRDO ARDE Apprentice Online Form 2026](https://rojgarresult.com/drdo-arde-apprentice-2026/) | - | New | 2026-12-12 06:08:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-recruitment-2026-professor-associate-professor-3090007) | - | New | 2026-12-12 06:08:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ucms-recruitment-2026-senior-resident-senior-demonstrator-3090003) | - | New | 2026-12-12 06:08:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niper-guwahati-director-recruitment-2026-3090005) | - | New | 2026-12-12 06:08:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gu-research-associate-recruitment-2026-3090002) | - | New | 2026-12-12 06:08:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nsi-kanpur-assistant-professor-recruitment-2026-3090000) | - | New | 2026-12-12 06:08:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhilai-project-assistant-recruitment-2026-3089997) | - | New | 2026-12-12 04:32:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chennai-central-prison-i-sanitation-worker-recruitment-2026-3089998) | - | New | 2026-12-12 04:32:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drdo-dis-consultant-admin-recruitment-2026-3089999) | - | New | 2026-12-12 04:32:32 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-12 04:32:34 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [UPSSSC Vidhan Bhavan Rakshak Guard Mains Exam City Details 2026 for 170 Post](https://rojgarresult.com/upsssc-vidhan-bhavan-rakshak-2026/) | - | Updated (2x) | 2026-12-11 12:37:54 UTC |
 | `rojgarresult_latest` | [UPSSSC Computer Cadre Mains Exam City Details 2026](https://rojgarresult.com/upsssc-computer-cadre-2026/) | - | Updated (2x) | 2026-12-11 12:37:54 UTC |
 | `rojgarresult_latest` | [UPSSSC Livestock Extension Officer Mains Exam City Details 2026 for 1251 Post](https://rojgarresult.com/upsssc-livestock-extension-2026/) | - | Updated (2x) | 2026-12-11 12:37:54 UTC |
-| `rojgarresult_latest` | [UPSSSC Veterinary Pharmacist Mains Exam City Details 2026 for 1308 Post](https://rojgarresult.com/upsssc-veterinary-pharmacist-2026/) | - | Updated (2x) | 2026-12-11 12:37:54 UTC |
-| `rojgarresult_latest` | [DSSSB Result 2026 for Welfare Officer Post Code 801/23](https://rojgarresult.com/dsssb-result/) | - | Updated (3x) | 2026-12-11 12:37:54 UTC |
-| `rojgarresult_latest` | [UP TET Online Form 2026 Teacher Eligibility Test / February 2027 Exam](https://rojgarresult.com/up-tet-feb-2027/) | - | Updated (1x) | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-research-recruitment-2026-3089750) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/isdc-principal-and-professor-recruitment-2026-3089712) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhu-project-technical-assistant-i-recruitment-2026-3089725) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-gorakhpur-senior-resident-recruitment-2026-3089736) | - | New | 2026-12-11 11:08:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-senior-resident-un-reg-recruitment-2026-3089752) | - | New | 2026-12-11 11:08:55 UTC |
