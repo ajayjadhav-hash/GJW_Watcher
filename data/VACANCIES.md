@@ -1,10 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-12 14:14:34 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-12 15:26:49 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
-| `rojgarresult_latest` | [UP CM Kamal Yojana Online Form 2026](https://rojgarresult.com/up-cm-kamal-yojana/) | - | New | 2026-12-12 14:14:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kbcnmu-ipr-chair-recruitment-2026-3090072) | - | New | 2026-12-12 15:26:47 UTC |
+| `rojgarresult_latest` | [UP CM Kamal Yojana Registration 2026 Online Form](https://rojgarresult.com/up-cm-kamal-yojana/) | - | Updated (1x) | 2026-12-12 15:26:47 UTC |
+| `rojgarresult_latest` | [CTET December 2026 Admit Card](https://rojgarresult.com/ctet-september-2026/) | - | Updated (2x) | 2026-12-12 15:26:47 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/maa-manikeshwari-university-recruitment-2026-assistant-professor-3090066) | - | New | 2026-12-12 14:14:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ggdsd-college-palwal-recruitment-2026-teaching-staff-3090068) | - | New | 2026-12-12 14:14:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ilbs-social-worker-recruitment-2026-3090070) | - | New | 2026-12-12 14:14:33 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-12 14:14:34 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [NTA CSIR UGC NET December 2026 Exam City Details](https://rojgarresult.com/nta-csir-ugc-net-december-2026/) | - | Updated (2x) | 2026-12-11 14:31:27 UTC |
 | `rojgarresult_latest` | [UPSSSC Auditor and Assistant Accountant Mains Exam City Details 2026 for 1957 Post](https://rojgarresult.com/upsssc-auditor-and-assistant-accountant-2026/) | - | Updated (2x) | 2026-12-11 14:31:27 UTC |
 | `csir_jobs` | [result_hrdg_hnd.pdf](https://www.csir.res.in/sites/default/files/2026-12/result_hrdg_hnd.pdf) | - | New | 2026-12-11 12:37:55 UTC |
-| `csir_jobs` | [विस्तृत सूचना](https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae) | - | New | 2026-12-11 12:37:55 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से प्राचार्य के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121136.pdf) | - | New | 2026-12-11 12:37:54 UTC |
