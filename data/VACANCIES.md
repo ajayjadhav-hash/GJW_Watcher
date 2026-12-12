@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-12 16:38:21 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-12 17:44:25 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sarkariresult_latest` | [Sainik Bank Junior Officer Online Form 2026 / Last Date : 31/12/2026](https://www.sarkariresult.com/2026/sb-junior-officer-dec2026/) | - | New | 2026-12-12 17:44:23 UTC |
+| `sarkariresult_latest` | [UKSSSC Graduate Level Various Post Online Form 2026 / Last Date : 10/01/2027](https://www.sarkariresult.com/2026/uksssc-graduate-advt-87-2026/) | - | New | 2026-12-12 17:44:23 UTC |
+| `sarkariresult_latest` | [IOCL Mathura Refinery Apprentice Online Form 2026 for 59 Post / Last Date : 23/12/2026](https://www.sarkariresult.com/2026/iocl-mathura-apprentice-dec26/) | - | New | 2026-12-12 17:44:23 UTC |
+| `sarkariresult_latest` | [BEL Ghaziabad Trainee Engineer Online Form 2026 for 155 Post / Last Date : 20/12/2026](https://www.sarkariresult.com/2026/bel-trainee-engineer-dec26/) | - | New | 2026-12-12 17:44:23 UTC |
+| `sarkariresult_latest` | [DRDO ARDE Apprentice Online Form 2026 / Last Date : 01/01/2027](https://www.sarkariresult.com/2026/drdo-arde-apprentice-dec2026/) | - | New | 2026-12-12 17:44:23 UTC |
+| `sarkariresult_latest` | [HURL Various Post Online Form 2026 / Last Date : 18/12/2026](https://www.sarkariresult.com/2026/hurl-various-post-dec26/) | - | New | 2026-12-12 17:44:23 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-mandi-assistant-professor-grade-i-grade-ii-recruitment-2026-3090081) | - | New | 2026-12-12 17:44:23 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bau-sabour-young-professional-yp-i-recruitment-2026-3090079) | - | New | 2026-12-12 17:44:23 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-pune-recruitment-2026-npdf-senior-research-fellow-srf-3090075) | - | New | 2026-12-12 16:38:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-mandi-senior-research-fellow-recruitment-2026-3090077) | - | New | 2026-12-12 16:38:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kbcnmu-ipr-chair-recruitment-2026-3090072) | - | New | 2026-12-12 15:26:47 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-12 16:38:21 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/crcs-it-consultant-recruitment-2026-3089872) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhilai-project-staff-recruitment-2026-3089880) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-nbss-lup-recruitment-2026-project-associate-sr-project-associate-3089894) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/avfu-semi-skilled-worker-recruitment-2026-3089904) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ccras-senior-research-fellow-ayu-recruitment-2026-3089920) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-chief-mechanical-engineer-project-recruitment-2026-3089888) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-senior-section-engineer-junior-engineer-recruitment-2026-3089890) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-chief-engineer-recruitment-2026-3089896) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-deputy-chief-mechanical-engineer-recruitment-2026-3089912) | - | New | 2026-12-11 14:31:27 UTC |
-| `rojgarresult_latest` | [UPPSC Swasthya Shiksha Adhikari & Other Post Exam City Details 2026](https://rojgarresult.com/uppsc-advt-no-d-6-e-1-2025/) | - | Updated (1x) | 2026-12-11 14:31:27 UTC |
-| `rojgarresult_latest` | [NTA CSIR UGC NET December 2026 Exam City Details](https://rojgarresult.com/nta-csir-ugc-net-december-2026/) | - | Updated (2x) | 2026-12-11 14:31:27 UTC |
