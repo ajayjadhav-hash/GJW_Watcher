@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-12 11:47:59 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-12 12:47:48 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Sainik Bank Junior Officer Online Form 2026](https://rojgarresult.com/sainik-bank-junior-officer-2026/) | - | New | 2026-12-12 12:47:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-recruitment-2026-deo-mts-research-assistant-3090063) | - | New | 2026-12-12 12:47:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bbmku-dean-in-charge-recruitment-2026-3090061) | - | New | 2026-12-12 12:47:46 UTC |
+| `sarkariresult_latest` | [Exim Bank Management Trainee, Manager Online Form 2026 / Last Date : 20/12/2026](https://www.sarkariresult.com/2026/exim-bank-mt-manager-nov26/) | - | Updated (1x) | 2026-12-12 12:47:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-hbch-varanasi-recruitment-2026-senior-resident-fellowship-3090054) | - | New | 2026-12-12 11:47:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nims-system-administrator-gpu-computing-recruitment-2026-3090052) | - | New | 2026-12-12 11:47:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiitdm-jabalpur-project-assistant-me-recruitment-2026-3090048) | - | New | 2026-12-12 11:47:57 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-12 11:47:59 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ansi-senior-secretariat-assistant-recruitment-2026-3089833) | - | New | 2026-12-11 12:37:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wbpdcl-recruitment-2026-advisor-and-senior-executive-3089837) | - | New | 2026-12-11 12:37:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ansi-office-superintendent-recruitment-2026-3089864) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/usac-project-associate-i-recruitment-2026-3089842) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbpuat-research-fellow-agronomy-recruitment-2026-3089853) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-hbch-varanasi-medical-officer-recruitment-2026-3089801) | - | New | 2026-12-11 12:37:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-mpmmcc-one-year-tmc-fellowship-in-molecular-recruitment-2026-3089805) | - | New | 2026-12-11 12:37:54 UTC |
