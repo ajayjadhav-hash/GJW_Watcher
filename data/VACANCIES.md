@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-12 15:26:49 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-12 16:38:21 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-pune-recruitment-2026-npdf-senior-research-fellow-srf-3090075) | - | New | 2026-12-12 16:38:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-mandi-senior-research-fellow-recruitment-2026-3090077) | - | New | 2026-12-12 16:38:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kbcnmu-ipr-chair-recruitment-2026-3090072) | - | New | 2026-12-12 15:26:47 UTC |
 | `rojgarresult_latest` | [UP CM Kamal Yojana Registration 2026 Online Form](https://rojgarresult.com/up-cm-kamal-yojana/) | - | Updated (1x) | 2026-12-12 15:26:47 UTC |
 | `rojgarresult_latest` | [CTET December 2026 Admit Card](https://rojgarresult.com/ctet-september-2026/) | - | Updated (2x) | 2026-12-12 15:26:47 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-12 15:26:49 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-deputy-chief-mechanical-engineer-recruitment-2026-3089912) | - | New | 2026-12-11 14:31:27 UTC |
 | `rojgarresult_latest` | [UPPSC Swasthya Shiksha Adhikari & Other Post Exam City Details 2026](https://rojgarresult.com/uppsc-advt-no-d-6-e-1-2025/) | - | Updated (1x) | 2026-12-11 14:31:27 UTC |
 | `rojgarresult_latest` | [NTA CSIR UGC NET December 2026 Exam City Details](https://rojgarresult.com/nta-csir-ugc-net-december-2026/) | - | Updated (2x) | 2026-12-11 14:31:27 UTC |
-| `rojgarresult_latest` | [UPSSSC Auditor and Assistant Accountant Mains Exam City Details 2026 for 1957 Post](https://rojgarresult.com/upsssc-auditor-and-assistant-accountant-2026/) | - | Updated (2x) | 2026-12-11 14:31:27 UTC |
-| `csir_jobs` | [result_hrdg_hnd.pdf](https://www.csir.res.in/sites/default/files/2026-12/result_hrdg_hnd.pdf) | - | New | 2026-12-11 12:37:55 UTC |
