@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-12 20:03:39 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-13 06:33:40 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chengalpattu-dhs-recruitment-2026-deo-lab-technician-3090085) | - | New | 2026-12-13 06:33:38 UTC |
 | `rojgarresult_latest` | [BHU Non Teaching Post Group A B C Online Form 2026 for 578 Post](https://rojgarresult.com/bhu-non-teaching-2026/) | - | New | 2026-12-12 20:03:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-junior-research-assistant-jra-recruitment-2026-3090083) | - | New | 2026-12-12 18:42:15 UTC |
 | `sarkariresult_latest` | [Sainik Bank Junior Officer Online Form 2026 / Last Date : 31/12/2026](https://www.sarkariresult.com/2026/sb-junior-officer-dec2026/) | - | New | 2026-12-12 17:44:23 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-12 20:03:39 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nfsu-dharwad-recruitment-2026-assistant-professor-3089902) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/deputy-commissioner-office-bellary-technical-recruitment-2026-3089932) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-junior-research-fellow-cse-recruitment-2026-3089898) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/crcs-it-consultant-recruitment-2026-3089872) | - | New | 2026-12-11 14:31:27 UTC |
