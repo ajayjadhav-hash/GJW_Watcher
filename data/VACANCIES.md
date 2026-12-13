@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-13 15:24:56 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-13 20:03:09 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/balmer-lawrie-sr-associate-custom-operations-recruitment-2026-3090109) | - | New | 2026-12-13 20:03:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kau-assistant-professor-floriculture-landscaping-recruitment-2026-3090105) | - | New | 2026-12-13 15:24:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/biada-recruitment-2026-general-manager-deputy-general-manager-3090107) | - | New | 2026-12-13 15:24:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ssvv-recruitment-2026-guest-lecturer-3090101) | - | New | 2026-12-13 14:11:14 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-13 15:24:56 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cupb-senior-project-associate-hgmm-recruitment-2026-3089876) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bfuhs-recruitment-2026-lab-technician-lab-assistant-3089918) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ggsmch-recruitment-2026-project-technical-support-3089922) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-ctcri-skill-development-training-recruitment-2026-3089882) | - | New | 2026-12-11 14:31:27 UTC |
