@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-13 08:41:30 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-13 10:10:27 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-durgapur-senior-research-fellow-srf-recruitment-2026-3090093) | - | New | 2026-12-13 10:10:26 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drsc-karimnagar-district-road-safety-coordinator-recruitment-2026-3090091) | - | New | 2026-12-13 08:41:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-recruitment-2026-program-associate-3090089) | - | New | 2026-12-13 08:41:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mandi-samiti-sakti-assistant-grade-03-recruitment-2026-3090087) | - | New | 2026-12-13 08:41:28 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-13 08:41:30 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-thiruvananthapuram-project-scientist-ii-recruitment-2026-3089914) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ernakulam-district-court-confidential-assistant-recruitment-2026-3089916) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-block-manager-farm-livelihoods-recruitment-2026-3089878) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-office-assistant-recruitment-2026-3089892) | - | New | 2026-12-11 14:31:27 UTC |
