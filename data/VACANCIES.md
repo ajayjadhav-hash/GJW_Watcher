@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-13 12:43:34 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-13 14:11:15 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ssvv-recruitment-2026-guest-lecturer-3090101) | - | New | 2026-12-13 14:11:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uhf-recruitment-2026-project-assistant-office-assistant-deo-3090103) | - | New | 2026-12-13 14:11:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sanskrit-mahavidyalaya-rampur-principal-recruitment-2026-3090097) | - | New | 2026-12-13 12:43:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shri-sangved-adarsh-sanskrit-mahavidyalaya-recruitment-2026-assistant-3090099) | - | New | 2026-12-13 12:43:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rims-imphal-recruitment-2026-lab-technician-research-scientist-3090095) | - | New | 2026-12-13 11:34:51 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-13 12:43:34 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-ctcri-skill-development-training-recruitment-2026-3089882) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-actrec-programmer-recruitment-2026-3089874) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ari-project-associate-i-recruitment-2026-3089900) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/manit-bhopal-research-assistant-recruitment-2026-3089884) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/si-met-recruitment-2026-professor-and-nursing-professor-3089906) | - | New | 2026-12-11 14:31:27 UTC |
