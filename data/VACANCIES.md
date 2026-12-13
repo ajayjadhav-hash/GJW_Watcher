@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-13 06:33:40 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-13 08:41:30 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drsc-karimnagar-district-road-safety-coordinator-recruitment-2026-3090091) | - | New | 2026-12-13 08:41:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-recruitment-2026-program-associate-3090089) | - | New | 2026-12-13 08:41:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mandi-samiti-sakti-assistant-grade-03-recruitment-2026-3090087) | - | New | 2026-12-13 08:41:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chengalpattu-dhs-recruitment-2026-deo-lab-technician-3090085) | - | New | 2026-12-13 06:33:38 UTC |
 | `rojgarresult_latest` | [BHU Non Teaching Post Group A B C Online Form 2026 for 578 Post](https://rojgarresult.com/bhu-non-teaching-2026/) | - | New | 2026-12-12 20:03:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-junior-research-assistant-jra-recruitment-2026-3090083) | - | New | 2026-12-12 18:42:15 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-13 06:33:40 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ernakulam-district-court-confidential-assistant-recruitment-2026-3089916) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-block-manager-farm-livelihoods-recruitment-2026-3089878) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-office-assistant-recruitment-2026-3089892) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nfsu-dharwad-recruitment-2026-assistant-professor-3089902) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/deputy-commissioner-office-bellary-technical-recruitment-2026-3089932) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-junior-research-fellow-cse-recruitment-2026-3089898) | - | New | 2026-12-11 14:31:27 UTC |
