@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-13 11:34:53 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-13 12:43:34 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sanskrit-mahavidyalaya-rampur-principal-recruitment-2026-3090097) | - | New | 2026-12-13 12:43:32 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shri-sangved-adarsh-sanskrit-mahavidyalaya-recruitment-2026-assistant-3090099) | - | New | 2026-12-13 12:43:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rims-imphal-recruitment-2026-lab-technician-research-scientist-3090095) | - | New | 2026-12-13 11:34:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-durgapur-senior-research-fellow-srf-recruitment-2026-3090093) | - | New | 2026-12-13 10:10:26 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drsc-karimnagar-district-road-safety-coordinator-recruitment-2026-3090091) | - | New | 2026-12-13 08:41:28 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-13 11:34:53 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ari-project-associate-i-recruitment-2026-3089900) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/manit-bhopal-research-assistant-recruitment-2026-3089884) | - | New | 2026-12-11 14:31:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/si-met-recruitment-2026-professor-and-nursing-professor-3089906) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-thiruvananthapuram-project-scientist-ii-recruitment-2026-3089914) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ernakulam-district-court-confidential-assistant-recruitment-2026-3089916) | - | New | 2026-12-11 14:31:27 UTC |
