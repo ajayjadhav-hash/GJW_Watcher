@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-14 16:19:07 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-14 17:58:31 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chennai-port-authority-recruitment-2026-cardiologist-specialist-md-3090449) | - | New | 2026-12-14 17:58:30 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgu-instrument-technician-recruitment-2026-3090451) | - | New | 2026-12-14 17:58:30 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aera-director-policy-and-statistics-recruitment-2026-3090447) | - | New | 2026-12-14 17:58:30 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-young-professional-i-recruitment-2026-3090453) | - | New | 2026-12-14 17:58:30 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-teaching-associate-agricultural-economics-recruitment-2026-3090455) | - | New | 2026-12-14 17:58:30 UTC |
 | `csir_jobs` | [notice_04122026_0.pdf](https://www.csir.res.in/sites/default/files/2026-12/notice_04122026_0.pdf) | - | New | 2026-12-14 16:19:06 UTC |
 | `csir_jobs` | [notice_04122026_1.pdf](https://www.csir.res.in/sites/default/files/2026-12/notice_04122026_1.pdf) | - | New | 2026-12-14 16:19:06 UTC |
 | `csir_jobs` | [विस्तृत सूचना](https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa-0) | - | New | 2026-12-14 16:19:06 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-14 16:19:07 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spices-board-publicity-trainees-recruitment-2026-walkin-3090212) | - | New | 2026-12-14 08:21:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-recruitment-2026-clerks-deo-peon-pharmacist-3090157) | - | New | 2026-12-14 08:21:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-security-officer-recruitment-2026-3090161) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-goa-senior-research-fellow-recruitment-2026-3090169) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bcas-recruitment-2026-aviation-security-officer-3090159) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-project-research-scientist-iii-medical-recruitment-2026-3090184) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ncert-junior-project-fellow-recruitment-2026-3090186) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/negd-recruitment-2026-cloud-architect-java-developer-3090188) | - | New | 2026-12-14 08:21:28 UTC |
