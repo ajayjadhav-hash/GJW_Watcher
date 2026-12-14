@@ -1,9 +1,25 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-14 14:30:40 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-14 16:19:07 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `csir_jobs` | [notice_04122026_0.pdf](https://www.csir.res.in/sites/default/files/2026-12/notice_04122026_0.pdf) | - | New | 2026-12-14 16:19:06 UTC |
+| `csir_jobs` | [notice_04122026_1.pdf](https://www.csir.res.in/sites/default/files/2026-12/notice_04122026_1.pdf) | - | New | 2026-12-14 16:19:06 UTC |
+| `csir_jobs` | [विस्तृत सूचना](https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa-0) | - | New | 2026-12-14 16:19:06 UTC |
+| `csir_jobs` | [result_hrdg_hnd_0.pdf](https://www.csir.res.in/sites/default/files/2026-12/result_hrdg_hnd_0.pdf) | - | New | 2026-12-14 16:19:06 UTC |
+| `csir_jobs` | [advt_no_06-2026_hnd_0.pdf](https://www.csir.res.in/sites/default/files/2026-12/advt_no_06-2026_hnd_0.pdf) | - | New | 2026-12-14 16:19:06 UTC |
+| `rojgarresult_latest` | [PGIMER Chandigarh Group B and C Online Form 2026](https://rojgarresult.com/pgimer-chandigarh-group-b-c-2026/) | - | New | 2026-12-14 16:19:05 UTC |
+| `rojgarresult_latest` | [UPTET 2026 / UP TET Teacher Eligibility Test / Revised Result](https://rojgarresult.com/uptet-2026/) | - | New | 2026-12-14 16:19:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upreat-law-clerk-cum-research-assistant-recruitment-2026-3090441) | - | New | 2026-12-14 16:19:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gri-teaching-assistant-recruitment-2026-3090439) | - | New | 2026-12-14 16:19:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mswwda-executive-engineer-contractual-recruitment-2026-3090431) | - | New | 2026-12-14 16:19:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cift-young-professional-ii-recruitment-2026-3090435) | - | New | 2026-12-14 16:19:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-ranchi-student-intern-recruitment-2026-3090429) | - | New | 2026-12-14 16:19:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-bharuch-female-public-prosecutor-recruitment-2026-3090443) | - | New | 2026-12-14 16:19:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-bharuch-additional-public-prosecutor-recruitment-2026-3090445) | - | New | 2026-12-14 16:19:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aaal-company-secretary-recruitment-2026-3090433) | - | New | 2026-12-14 16:19:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhilai-project-engineer-software-developer-recruitment-2026-3090437) | - | New | 2026-12-14 16:19:05 UTC |
 | `nalco_careers` | [CSR Obligation And CSR Expenditure](https://mudira.nalcoindia.co.in:3443/CSR/CSRBudgetandExpenditure) | - | Updated (1x) | 2026-12-14 14:30:39 UTC |
 | `indgovtjobs_latest` | [DRDO CHESS](https://www.indgovtjobs.in/2026/12/drdo-chess-apprentice-recruitment.html) | - | New | 2026-12-14 14:30:37 UTC |
 | `indgovtjobs_latest` | [DRDO ISSA](https://www.indgovtjobs.in/2026/12/drdo-issa-jrf-recruitment.html) | - | New | 2026-12-14 14:30:37 UTC |
@@ -138,19 +154,3 @@ _Last updated: 2026-12-14 14:30:40 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-project-research-scientist-iii-medical-recruitment-2026-3090184) | - | New | 2026-12-14 08:21:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ncert-junior-project-fellow-recruitment-2026-3090186) | - | New | 2026-12-14 08:21:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/negd-recruitment-2026-cloud-architect-java-developer-3090188) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vmmc-safdarjung-hospital-project-research-scientist-recruitment-2026-3090208) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-scientific-officer-recruitment-2026-3090195) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-recruitment-2026-fireman-pump-operator-3090206) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhs-arunachal-pradesh-recruitment-2026-community-nurse-3090151) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cris-assistant-manager-wgps-recruitment-2026-3090204) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rrc-secr-sports-quota-recruitment-2026-3090190) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-recruitment-2026-clerk-deo-peon-3090177) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drdo-issa-junior-research-fellow-recruitment-2026-apply-online-3090201) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-iiim-recruitment-2026-project-associate-project-assistant-3086494) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/indian-navy-10-2-b-tech-cadet-entry-recruitment-2026-27-3090171) | - | New | 2026-12-14 08:21:28 UTC |
-| `rojgarresult_latest` | [NIPER Hyderabad Various Post Online Form 2026](https://rojgarresult.com/niper-various-post-2026/) | - | New | 2026-12-14 06:00:39 UTC |
-| `rojgarresult_latest` | [Indian Navy 10+2 B.Tech Cadet Entry Online Form 2027](https://rojgarresult.com/indian-navy-b-tech-cadet-entry-2027/) | - | New | 2026-12-14 06:00:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-kalyani-faculty-recruitment-2026-apply-online-for-115-professor-associate-professor-and-more-posts-3090131) | - | New | 2026-12-14 06:00:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ceg-cybersecurity-internship-recruitment-2026-3090127) | - | New | 2026-12-14 06:00:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kscste-natpac-project-fellow-recruitment-2026-apply-online-3090133) | - | New | 2026-12-14 06:00:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uidai-director-technology-recruitment-2026-3090119) | - | New | 2026-12-14 06:00:39 UTC |
