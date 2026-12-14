@@ -1,9 +1,21 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-14 04:08:41 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-14 06:00:40 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [NIPER Hyderabad Various Post Online Form 2026](https://rojgarresult.com/niper-various-post-2026/) | - | New | 2026-12-14 06:00:39 UTC |
+| `rojgarresult_latest` | [Indian Navy 10+2 B.Tech Cadet Entry Online Form 2027](https://rojgarresult.com/indian-navy-b-tech-cadet-entry-2027/) | - | New | 2026-12-14 06:00:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-kalyani-faculty-recruitment-2026-apply-online-for-115-professor-associate-professor-and-more-posts-3090131) | - | New | 2026-12-14 06:00:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ceg-cybersecurity-internship-recruitment-2026-3090127) | - | New | 2026-12-14 06:00:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kscste-natpac-project-fellow-recruitment-2026-apply-online-3090133) | - | New | 2026-12-14 06:00:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uidai-director-technology-recruitment-2026-3090119) | - | New | 2026-12-14 06:00:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hpnlu-field-investigator-recruitment-2026-walkin-3090121) | - | New | 2026-12-14 06:00:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nskfdc-consultant-finance-recruitment-2026-3090141) | - | New | 2026-12-14 06:00:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipa-recruitment-2026-apply-online-for-11-joint-director-dy-director-and-more-posts-3084714) | - | New | 2026-12-14 06:00:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ccrh-senior-research-fellows-homoeo-recruitment-2026-3090125) | - | New | 2026-12-14 06:00:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nsi-kanpur-assistant-professor-recruitment-2026-apply-offline-3090135) | - | New | 2026-12-14 06:00:39 UTC |
+| `rojgarresult_latest` | [Allahabad High Court ARO, RO, & Computer Assistant Answer Key 2026](https://rojgarresult.com/allahabad-high-court-aro-ro-2026/) | - | Updated (2x) | 2026-12-14 06:00:39 UTC |
 | `rojgarresult_latest` | [CWC Assistant Manager Admit Card 2026 for 327 Post](https://rojgarresult.com/cwc-assistant-manager-2026/) | - | New | 2026-12-14 04:08:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bbmku-recruitment-2026-head-in-charge-3090111) | - | New | 2026-12-13 23:18:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/balmer-lawrie-sr-associate-custom-operations-recruitment-2026-3090109) | - | New | 2026-12-13 20:03:07 UTC |
@@ -142,15 +154,3 @@ _Last updated: 2026-12-14 04:08:41 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dmrc-general-manager-rolling-stock-recruitment-2026-3089940) | - | New | 2026-12-11 16:07:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ansi-deputy-director-physical-anthropology-division-recruitment-2026-3089942) | - | New | 2026-12-11 16:07:00 UTC |
 | `niacl_recruitment` | [LIST OF PROVISIONALLY SELECTED CANDIDATES FOR PRE-EMPLOYMENT MEDICAL EXAMINATION AO DR 2025 SECOND CONTINGENCY LIST](https://www.newindia.co.in/portal/readMore/assets/docs/recruitment/RECRUITMENT OF ADMINISTRATIVE OFFICERS 2025/PEMT_Schedule_2025_Second_Contingency_List.pdf) | - | New | 2026-12-11 14:31:28 UTC |
-| `sbi_careers` | [RELATIONSHIP MANAGER-TEAM LEAD – INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/11122026_7_SCO_23_INT_SCH_RMTL.pdf/10f16576-c9cb-2ff4-a81f-d198674853b0?t=1796991419691) | - | New | 2026-12-11 14:31:28 UTC |
-| `rojgarresult_latest` | [BIADA Various Post Online Form 2026 For 92 Post](https://rojgarresult.com/biada-various-post-2026/) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-field-worker-recruitment-2026-3089910) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-office-peon-recruitment-2026-3089930) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-junior-research-assistant-obstetrics-recruitment-2026-3089908) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kmclu-recruitment-2026-assistant-professor-temporary-3089934) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nalgonda-district-court-special-judicial-magistrate-recruitment-2026-3089926) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tamil-nadu-forest-department-software-engineer-recruitment-2026-3089924) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tamil-nadu-forest-department-hardware-engineer-recruitment-2026-3089928) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tn-forest-department-gis-expert-recruitment-2026-3089936) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cipet-consultant-administration-recruitment-2026-3089938) | - | New | 2026-12-11 14:31:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cupb-senior-project-associate-hgmm-recruitment-2026-3089876) | - | New | 2026-12-11 14:31:27 UTC |
