@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-14 17:58:31 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-14 19:22:30 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [स्थापना दिवस-2026 के अवसर पर आयुक्त, के.वि.सं. का संदेश। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121456.pdf) | - | New | 2026-12-14 19:22:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-research-associate-i-ra-i-recruitment-2026-3090459) | - | New | 2026-12-14 19:22:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gssc-light-vehicle-driver-recruitment-2026-3090457) | - | New | 2026-12-14 19:22:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chennai-port-authority-recruitment-2026-cardiologist-specialist-md-3090449) | - | New | 2026-12-14 17:58:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgu-instrument-technician-recruitment-2026-3090451) | - | New | 2026-12-14 17:58:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aera-director-policy-and-statistics-recruitment-2026-3090447) | - | New | 2026-12-14 17:58:30 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-14 17:58:31 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cazri-senior-research-fellowship-srf-recruitment-2026-3090153) | - | New | 2026-12-14 08:21:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ari-research-associate-i-recruitment-2026-3090165) | - | New | 2026-12-14 08:21:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/d-r-mane-mahavidyalaya-recruitment-2026-assistant-professor-3090182) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spices-board-publicity-trainees-recruitment-2026-walkin-3090212) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-recruitment-2026-clerks-deo-peon-pharmacist-3090157) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-security-officer-recruitment-2026-3090161) | - | New | 2026-12-14 08:21:28 UTC |
