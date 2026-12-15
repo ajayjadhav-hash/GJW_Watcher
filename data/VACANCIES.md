@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-15 16:21:54 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-15 19:09:16 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [IBPS RRB XV Gramin Bank Scale II and III Admit Card / Scale I Mains Admit Card](https://rojgarresult.com/ibps-rrb-xv-2026/) | - | Updated (3x) | 2026-12-15 19:09:13 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/department-of-consumer-affairs-director-recruitment-2026-3090850) | - | New | 2026-12-15 16:21:53 UTC |
 | `rojgarresult_latest` | [RRC ER Apprentice Online Form 2026 For 3304 Post](https://rojgarresult.com/rrc-er-apprentice-2026/) | - | New | 2026-12-15 14:41:52 UTC |
 | `rojgarresult_latest` | [UPSC EPFO EO / AO / APFC Final Result 2025 for 230 Post](https://rojgarresult.com/upsc-epfo-2025/) | - | New | 2026-12-15 14:41:52 UTC |
@@ -81,7 +82,6 @@ _Last updated: 2026-12-15 16:21:54 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-recruitment-2026-walkin-for-teaching-associate-teaching-assistant-posts-3090730) | - | New | 2026-12-15 12:48:58 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mca-recruitment-2026-judicial-member-technical-member-3090754) | - | New | 2026-12-15 12:48:58 UTC |
 | `rojgarresult_latest` | [IBPS SO Specialist Officers XVI Score Card 2026 for 1035 Post](https://rojgarresult.com/ibps-so-2026/) | - | Updated (2x) | 2026-12-15 12:48:58 UTC |
-| `rojgarresult_latest` | [IBPS RRB XV Gramin Bank Scale II and III Admit Card 2026](https://rojgarresult.com/ibps-rrb-xv-2026/) | - | Updated (2x) | 2026-12-15 12:48:58 UTC |
 | `csir_jobs` | [csir_combined_advertisement_hnd.pdf](https://www.csir.res.in/sites/default/files/2026-12/csir_combined_advertisement_hnd.pdf) | - | New | 2026-12-15 11:12:24 UTC |
 | `csir_jobs` | [विस्तृत सूचना](https://www.csir.res.in/hi/career-opportunities/recruitment/saikayaoraitai-ophaisara-saikayaoraitai-asaisataentavaoca-enda) | - | New | 2026-12-15 11:12:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/west-bengal-government-asha-recruitment-2026-3090696) | - | New | 2026-12-15 11:12:24 UTC |
