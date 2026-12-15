@@ -1,9 +1,19 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-15 03:48:32 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-15 05:27:51 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [शिक्षा मंत्री ने केंद्रीय विद्यालय के छात्रों के लिए व्यवहार और स्वच्छता कार्यक्रम की शुरुआत की](https://www.ndtv.com/education/education-minister-launches-behaviour-and-cleanliness-programme-for-kendriya-vidyalaya-students-12449901) | - | New | 2026-12-15 05:27:49 UTC |
+| `kvs_announcements` | [शिक्षा मंत्री जोशी ने केंद्रीय विद्यालयों के लिए नागरिक व्यवहार और स्वच्छता पाठ्यक्रम की शुरुआत की](https://news.careers360.com/kvs-education-minister-joshi-launches-civic-behaviour-cleanliness-course-kendriya-vidyalayas-class-1-10-students) | - | New | 2026-12-15 05:27:49 UTC |
+| `kvs_announcements` | [KVS ने कक्षा 1 से 10 तक के लिए नागरिक व्यवहार और स्वच्छता कार्यक्रम शुरू किया, विवरण पढ़ें](https://www.telegraphindia.com/amp/edugraph/news/kvs-launches-civic-behaviour-and-cleanliness-programme-for-classes-1-to-10-read-details/cid/2193873) | - | New | 2026-12-15 05:27:49 UTC |
+| `kvs_announcements` | [शिक्षा मंत्री प्रह्लाद जोशी ने कक्षा 1 से 10 के लिए KVS का ‘नागरिक व्यवहार और स्वच्छता कार्यक्रम’ लॉन्च किया।](https://newsonair.gov.in/education-minister-pralhad-joshi-launches-civic-behaviour-cleanliness-programme-of-kvs-for-grades-1-10/) | - | New | 2026-12-15 05:27:49 UTC |
+| `kvs_announcements` | [KVS ने कक्षा 1 से 10 तक के छात्रों के लिए नागरिक व्यवहार और स्वच्छता कार्यक्रम तथा एकीकृत पाठ्यक्रम शुरू किया।](https://education21.in/kvs-launches-civic-behaviour-and-cleanliness-programme-integrated-curriculum-for-students-in-classes-1-10/) | - | New | 2026-12-15 05:27:49 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/air-lucknow-part-time-correspondent-ptc-recruitment-2026-3090467) | - | New | 2026-12-15 05:27:49 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nehu-guest-faculty-recruitment-2026-3090474) | - | New | 2026-12-15 05:27:49 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ircon-to-recruit-54-apprentices-posts-3074181) | - | New | 2026-12-15 05:27:49 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/goa-ssc-group-c-recruitment-2026-3090472) | - | New | 2026-12-15 05:27:49 UTC |
+| `rojgarresult_latest` | [NHPC Apprentice Online Form 2026 for 136 Post](https://rojgarresult.com/nhpc-apprentice-2026/) | - | Updated (1x) | 2026-12-15 05:27:49 UTC |
 | `rojgarresult_latest` | [WBSETCL Junior Engineer Online Form 2026 for 202 Post](https://rojgarresult.com/wbsetcl-junior-engineer-2026/) | - | New | 2026-12-15 03:48:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bank-of-maharashtra-generalist-officer-recruitment-2026-3090465) | - | New | 2026-12-15 02:06:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-chandrapur-recruitment-2026-gynecologist-and-mobile-gynecologist-3090463) | - | New | 2026-12-14 21:50:30 UTC |
@@ -67,7 +77,6 @@ _Last updated: 2026-12-15 03:48:32 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [GATE 2027 Graduate Aptitude Test in Engineering Exam Schedule](https://rojgarresult.com/gate-2027/) | - | Updated (1x) | 2026-12-14 14:30:37 UTC |
 | `rojgarresult_latest` | [SSC Combined Hindi Translator Final Result 2026](https://rojgarresult.com/ssc-combined-hindi-translator/) | - | Updated (1x) | 2026-12-14 14:30:37 UTC |
 | `rojgarresult_latest` | [508 Army Base Workshop Prayagraj Recruitment 2026](https://rojgarresult.com/508-army-base-workshop-2026/) | - | New | 2026-12-14 12:24:16 UTC |
-| `rojgarresult_latest` | [NHPC Apprentice Online Form 2026 For 136 Post](https://rojgarresult.com/nhpc-apprentice-2026/) | - | New | 2026-12-14 12:24:16 UTC |
 | `rojgarresult_latest` | [ISRO ICRB Scientist Engineer SC Final Answer Key 2026](https://rojgarresult.com/isro-icrb-scientist-engineer-sc-2026/) | - | New | 2026-12-14 12:24:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-project-associate-research-recruitment-2026-3090345) | - | New | 2026-12-14 12:24:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiest-shibpur-field-worker-recruitment-2026-3090375) | - | New | 2026-12-14 12:24:16 UTC |
@@ -145,12 +154,3 @@ _Last updated: 2026-12-15 03:48:32 UTC | Showing latest 150 entries._
 | `indgovtjobs_latest` | [NLC India Limited](https://www.indgovtjobs.in/2026/12/nlc-nurse-and-paramedics-recruitment.html) | - | New | 2026-12-14 08:21:28 UTC |
 | `indgovtjobs_latest` | [CSIR CBRI](https://www.indgovtjobs.in/2026/12/csir-cbri-technician-recruitment.html) | - | New | 2026-12-14 08:21:28 UTC |
 | `indgovtjobs_latest` | [NHPC Limited](https://www.indgovtjobs.in/2026/11/nhpc-trainee-engineer-recruitment.html) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/india-optel-recruitment-2026-apply-offline-for-19-project-technician-divisional-project-manager-and-more-posts-3090179) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-cbri-multi-tasking-staff-recruitment-2026-3090192) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/india-optel-recruitment-2026-apply-offline-for-9-project-technician-project-manager-and-more-posts-3090210) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rishikesh-data-entry-operator-pathology-recruitment-2026-3090218) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-isri-recruitment-2026-young-professional-3090214) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-isri-senior-research-fellow-recruitment-2026-3090216) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dm-ho-nizamabad-mid-level-health-providers-recruitment-2026-3090197) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-support-persons-recruitment-2026-3090167) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/anna-university-ceg-recruitment-2026-office-assistant-3090175) | - | New | 2026-12-14 08:21:28 UTC |
