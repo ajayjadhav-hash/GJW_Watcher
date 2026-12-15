@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-15 14:41:54 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-15 16:21:54 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/department-of-consumer-affairs-director-recruitment-2026-3090850) | - | New | 2026-12-15 16:21:53 UTC |
 | `rojgarresult_latest` | [RRC ER Apprentice Online Form 2026 For 3304 Post](https://rojgarresult.com/rrc-er-apprentice-2026/) | - | New | 2026-12-15 14:41:52 UTC |
 | `rojgarresult_latest` | [UPSC EPFO EO / AO / APFC Final Result 2025 for 230 Post](https://rojgarresult.com/upsc-epfo-2025/) | - | New | 2026-12-15 14:41:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-research-recruitment-2026-3090789) | - | New | 2026-12-15 14:41:52 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-15 14:41:54 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wb-home-and-hill-affairs-department-consultant-recruitment-2026-3090547) | - | New | 2026-12-15 07:16:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbpnihe-field-worker-recruitment-2026-3090519) | - | New | 2026-12-15 07:16:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbu-assistant-professor-on-contract-for-fixed-recruitment-2026-3090501) | - | New | 2026-12-15 07:16:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-bijnor-peon-recruitment-2026-3090523) | - | New | 2026-12-15 07:16:50 UTC |
