@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-15 19:09:16 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-15 21:49:43 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sarkariresult_latest` | [PGIMER Chandigarh Group B and C Online Form 2026 / Last Date : 30/01/2027](https://www.sarkariresult.com/2026/pgimer-group-b-and-c-dec26/) | - | New | 2026-12-15 21:49:41 UTC |
+| `sarkariresult_latest` | [Bank of Maharashtra Specialist Officer Online Form 2026 / Last Date : 31/12/2026](https://www.sarkariresult.com/2026/bom-specialist-officer-dec26/) | - | New | 2026-12-15 21:49:41 UTC |
+| `sarkariresult_latest` | [Bihar BPSC Agriculture Assistant Director Online Form 2026 /Last Date:12/01/2027](https://www.sarkariresult.com/2026/bpsc-ag-assistant-director-nov26/) | - | New | 2026-12-15 21:49:41 UTC |
 | `rojgarresult_latest` | [IBPS RRB XV Gramin Bank Scale II and III Admit Card / Scale I Mains Admit Card](https://rojgarresult.com/ibps-rrb-xv-2026/) | - | Updated (3x) | 2026-12-15 19:09:13 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/department-of-consumer-affairs-director-recruitment-2026-3090850) | - | New | 2026-12-15 16:21:53 UTC |
 | `rojgarresult_latest` | [RRC ER Apprentice Online Form 2026 For 3304 Post](https://rojgarresult.com/rrc-er-apprentice-2026/) | - | New | 2026-12-15 14:41:52 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-15 19:09:16 UTC | Showing latest 150 entries._
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (गणित) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121594.pdf) | - | New | 2026-12-15 07:16:50 UTC |
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से प्रशिक्षित स्नातक शिक्षक (गणित एवं विज्ञान) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121538.pdf) | - | New | 2026-12-15 07:16:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sxuk-field-investigator-recruitment-2026-3090543) | - | New | 2026-12-15 07:16:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wb-home-and-hill-affairs-department-consultant-recruitment-2026-3090547) | - | New | 2026-12-15 07:16:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbpnihe-field-worker-recruitment-2026-3090519) | - | New | 2026-12-15 07:16:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbu-assistant-professor-on-contract-for-fixed-recruitment-2026-3090501) | - | New | 2026-12-15 07:16:50 UTC |
