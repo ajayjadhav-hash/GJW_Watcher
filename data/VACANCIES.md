@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-14 21:50:31 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-15 02:06:05 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bank-of-maharashtra-generalist-officer-recruitment-2026-3090465) | - | New | 2026-12-15 02:06:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-chandrapur-recruitment-2026-gynecologist-and-mobile-gynecologist-3090463) | - | New | 2026-12-14 21:50:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uco-bank-recruitment-2026-ai-ml-advisor-cyber-security-advisor-3090461) | - | New | 2026-12-14 20:48:51 UTC |
 | `kvs_announcements` | [स्थापना दिवस-2026 के अवसर पर आयुक्त, के.वि.सं. का संदेश। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121456.pdf) | - | New | 2026-12-14 19:22:28 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-14 21:50:31 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-support-persons-recruitment-2026-3090167) | - | New | 2026-12-14 08:21:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/anna-university-ceg-recruitment-2026-office-assistant-3090175) | - | New | 2026-12-14 08:21:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sikkim-university-project-associate-i-recruitment-2026-3090155) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cazri-senior-research-fellowship-srf-recruitment-2026-3090153) | - | New | 2026-12-14 08:21:28 UTC |
