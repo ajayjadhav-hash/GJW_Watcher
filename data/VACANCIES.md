@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-15 02:06:05 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-15 03:48:32 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [WBSETCL Junior Engineer Online Form 2026 for 202 Post](https://rojgarresult.com/wbsetcl-junior-engineer-2026/) | - | New | 2026-12-15 03:48:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bank-of-maharashtra-generalist-officer-recruitment-2026-3090465) | - | New | 2026-12-15 02:06:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-chandrapur-recruitment-2026-gynecologist-and-mobile-gynecologist-3090463) | - | New | 2026-12-14 21:50:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uco-bank-recruitment-2026-ai-ml-advisor-cyber-security-advisor-3090461) | - | New | 2026-12-14 20:48:51 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-15 02:06:05 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dm-ho-nizamabad-mid-level-health-providers-recruitment-2026-3090197) | - | New | 2026-12-14 08:21:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-support-persons-recruitment-2026-3090167) | - | New | 2026-12-14 08:21:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/anna-university-ceg-recruitment-2026-office-assistant-3090175) | - | New | 2026-12-14 08:21:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sikkim-university-project-associate-i-recruitment-2026-3090155) | - | New | 2026-12-14 08:21:28 UTC |
