@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-16 20:57:53 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-16 23:29:41 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sarkariresult_latest` | [RRC ER Apprentice Online Form 2026 / Last Date : 21/01/2026](https://www.sarkariresult.com/2026/rrc-er-apprentice-dec26/) | - | New | 2026-12-16 23:29:40 UTC |
+| `sarkariresult_latest` | [AVFCCL Executive Online Form 2026](https://www.sarkariresult.com/2026/avfccl-executive-dec26/) | - | New | 2026-12-16 23:29:40 UTC |
+| `sarkariresult_latest` | [Haryana Special Teacher Eligibility Test HTET Online Form 2027 / Last Date : 21/12/2026](https://www.sarkariresult.com/2027/haryana-special-tet-jan27/) | - | New | 2026-12-16 23:29:40 UTC |
+| `sarkariresult_latest` | [Bank of Maharashtra Generalist Officer Online Form 2026 / Last Date : 31/12/2026](https://www.sarkariresult.com/2026/bom-specialist-officer-dec26/) | - | Updated (1x) | 2026-12-16 23:29:40 UTC |
+| `sarkariresult_latest` | [UPSSSC One Time Registration OTR Online Form 2026](https://www.sarkariresult.com/2026/upsssc-otr-online-form-2026/) | - | Updated (1x) | 2026-12-16 23:29:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-thiruvananthapuram-junior-research-fellow-recruitment-2026-3091325) | - | New | 2026-12-16 20:57:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uttarakhand-lokayukta-recruitment-2026-chairperson-3091321) | - | New | 2026-12-16 19:33:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/c-dit-recruitment-2026-content-developer-digital-media-expert-3091323) | - | New | 2026-12-16 19:33:40 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-16 20:57:53 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-research-scientist-3091119) | - | New | 2026-12-16 12:00:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-senior-project-assistant-recruitment-2026-3091135) | - | New | 2026-12-16 12:00:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-actrec-occupational-therapist-recruitment-2026-3091112) | - | New | 2026-12-16 12:00:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-nagpur-city-recruitment-2026-revenue-servant-kotwal-3091117) | - | New | 2026-12-16 12:00:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-manager-recruitment-2026-3091141) | - | New | 2026-12-16 12:00:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wcdc-data-entry-operator-deo-recruitment-2026-3091139) | - | New | 2026-12-16 12:00:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-project-associate-ii-recruitment-2026-3091121) | - | New | 2026-12-16 12:00:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-project-research-scientist-iii-recruitment-2026-3091137) | - | New | 2026-12-16 12:00:51 UTC |
