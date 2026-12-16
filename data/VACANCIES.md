@@ -1,11 +1,24 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-16 09:24:46 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-16 10:21:28 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [केवीएस स्थापना दिवस-2026](https://kvs.gov.in/event/%e0%a4%95%e0%a5%87%e0%a4%b5%e0%a5%80%e0%a4%8f%e0%a4%b8-%e0%a4%b8%e0%a5%8d%e0%a4%a5%e0%a4%be%e0%a4%aa%e0%a4%a8%e0%a4%be-%e0%a4%a6%e0%a4%bf%e0%a4%b5%e0%a4%b8/) | - | Updated (1x) | 2026-12-16 10:21:27 UTC |
+| `rojgarresult_latest` | [AVFCCL Executive Online Form 2026](https://rojgarresult.com/avfccl-executive-2026/) | - | New | 2026-12-16 10:21:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-nibmg-recruitment-2026-project-research-scientist-3091048) | - | New | 2026-12-16 10:21:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-magistrate-office-udham-singh-nagar-recruitment-2026-3091058) | - | New | 2026-12-16 10:21:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jalandhar-district-court-lift-operator-recruitment-2026-3091060) | - | New | 2026-12-16 10:21:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ouat-senior-research-fellow-srf-recruitment-2026-3091050) | - | New | 2026-12-16 10:21:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/berhampur-university-project-associate-1-recruitment-2026-3091066) | - | New | 2026-12-16 10:21:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-office-mul-recruitment-2026-revenue-servant-kotwal-3091044) | - | New | 2026-12-16 10:21:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-kuhi-mahsul-sevak-kotwal-recruitment-2026-3091046) | - | New | 2026-12-16 10:21:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-nashik-revenue-servant-kotwal-recruitment-2026-3091054) | - | New | 2026-12-16 10:21:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-karad-mahsul-sevak-kotwal-recruitment-2026-3091056) | - | New | 2026-12-16 10:21:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iips-research-officer-recruitment-2026-3091062) | - | New | 2026-12-16 10:21:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dpiit-recruitment-2026-technical-assistants-junior-consultants-3091052) | - | New | 2026-12-16 10:21:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-young-professional-1-recruitment-2026-3091064) | - | New | 2026-12-16 10:21:26 UTC |
 | `kvs_announcements` | [मा. शिक्षा मंत्री द्वारा के.वि.सं. नागरिक व्यवहार एवं स्वच्छता कार्यक्रम का लोकार्पण](https://kvs.gov.in/event/%e0%a4%ae%e0%a4%be-%e0%a4%b6%e0%a4%bf%e0%a4%95%e0%a5%8d%e0%a4%b7%e0%a4%be-%e0%a4%ae%e0%a4%82%e0%a4%a4%e0%a5%8d%e0%a4%b0%e0%a5%80-%e0%a4%a6%e0%a5%8d%e0%a4%b5%e0%a4%be%e0%a4%b0%e0%a4%be-%e0%a4%95/) | - | New | 2026-12-16 09:24:44 UTC |
-| `kvs_announcements` | [केवीएस स्थापना दिवस](https://kvs.gov.in/event/%e0%a4%95%e0%a5%87%e0%a4%b5%e0%a5%80%e0%a4%8f%e0%a4%b8-%e0%a4%b8%e0%a5%8d%e0%a4%a5%e0%a4%be%e0%a4%aa%e0%a4%a8%e0%a4%be-%e0%a4%a6%e0%a4%bf%e0%a4%b5%e0%a4%b8/) | - | New | 2026-12-16 09:24:44 UTC |
 | `rojgarresult_latest` | [UPSSSC Livestock Extension Officer Mains Admit Card 2026 for 1251 Post](https://rojgarresult.com/upsssc-livestock-extension-2026/) | - | Updated (3x) | 2026-12-16 09:24:44 UTC |
 | `rojgarresult_latest` | [UPSSSC Veterinary Pharmacist Mains Exam Admit Card 2026 for 1308 Post](https://rojgarresult.com/upsssc-veterinary-pharmacist-2026/) | - | Updated (3x) | 2026-12-16 09:24:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbpnihe-recruitment-2026-field-assistant-research-officer-3091000) | - | New | 2026-12-16 09:24:43 UTC |
@@ -141,16 +154,3 @@ _Last updated: 2026-12-16 09:24:46 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-mangrulpir-recruitment-2026-revenue-sevak-kotwal-3090848) | - | New | 2026-12-15 14:41:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-calicut-jrf-project-associate-i-recruitment-2026-3090791) | - | New | 2026-12-15 14:41:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-calicut-project-associate-i-electrical-recruitment-2026-3090810) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kasaragod-district-court-confidential-assistant-grade-recruitment-2026-3090844) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/thsti-recruitment-2026-project-assistant-data-manager-3090840) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-transport-planner-recruitment-2026-3090822) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-surat-junior-urban-planner-recruitment-2026-3090828) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-architect-recruitment-2026-3090830) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-surat-gis-expert-recruitment-2026-3090832) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-environment-planner-recruitment-2026-3090834) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lbsh-junior-resident-medical-recruitment-2026-3090802) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ggsipu-recruitment-2026-professor-associate-professor-3090806) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sgmh-recruitment-2026-senior-resident-3090816) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ncst-research-officer-recruitment-2026-3090838) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ram-lal-anand-college-guest-faculty-microbiology-recruitment-2026-3090842) | - | New | 2026-12-15 14:41:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmho-balrampur-recruitment-2026-driver-cum-support-staff-nurse-3090798) | - | New | 2026-12-15 14:41:52 UTC |
