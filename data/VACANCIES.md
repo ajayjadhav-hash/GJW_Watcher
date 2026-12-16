@@ -1,9 +1,22 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-16 05:29:38 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-16 06:15:46 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `nalco_careers` | [FAQs](https://nalcoindia.com/wp-content/uploads/2026/12/General-Circular-No-14-of-2021-FAQ-CSR-25-08-2021.pdf) | - | New | 2026-12-16 06:15:46 UTC |
+| `nalco_careers` | [Schedule VII](https://nalcoindia.com/wp-content/uploads/2026/12/Schedule-VII-Companies-Act-Section-135-CSR.pdf) | - | New | 2026-12-16 06:15:46 UTC |
+| `cag_recruitment` | [Telephone Directory New](https://cagiaas.php-staging.com/TelephoneDirectory) | - | New | 2026-12-16 06:15:45 UTC |
+| `rojgarresult_latest` | [Bank of Maharashtra Generalist Officers Online Form 2026 for 500 Post](https://rojgarresult.com/bom-generalist-officers-2026/) | - | New | 2026-12-16 06:15:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-associate-architecture-planning-recruitment-2026-3090928) | - | New | 2026-12-16 06:15:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nims-project-technical-support-ii-field-worker-recruitment-2026-3090930) | - | New | 2026-12-16 06:15:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-selection-committee-ausa-revenue-servant-recruitment-2026-3090921) | - | New | 2026-12-16 06:15:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-selection-committee-latur-revenue-sevak-recruitment-2026-3090923) | - | New | 2026-12-16 06:15:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-selection-committee-renapur-mahasul-sevak-recruitment-2026-3090925) | - | New | 2026-12-16 06:15:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sindhudurg-district-mahsul-sevak-kotwal-recruitment-2026-3072843) | - | New | 2026-12-16 06:15:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-ampri-recruitment-2026-project-associate-research-associate-3090917) | - | New | 2026-12-16 06:15:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-thiruvananthapuram-recruitment-2026-junior-research-fellow-3090919) | - | New | 2026-12-16 06:15:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kptcl-junior-station-attendant-and-junior-powerman-recruitment-2027-3090926) | - | New | 2026-12-16 06:15:44 UTC |
 | `rojgarresult_latest` | [KEA Textile Inspector Online Form 2026](https://rojgarresult.com/kea-textile-inspector-2026/) | - | New | 2026-12-16 05:29:36 UTC |
 | `rojgarresult_latest` | [CRSU Assistant Professor Online Form 2026](https://rojgarresult.com/crsu-assistant-professor-2026/) | - | New | 2026-12-16 05:29:36 UTC |
 | `rojgarresult_latest` | [HSSC Haryana Police Constable PMT Admit Card for 5500 Post Out](https://rojgarresult.com/hssc-advt-01-2026/) | - | New | 2026-12-16 05:29:36 UTC |
@@ -141,16 +154,3 @@ _Last updated: 2026-12-16 05:29:38 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/samagra-shiksha-mahasamund-recruitment-2026-physiotherapist-3090681) | - | New | 2026-12-15 11:12:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-project-office-samagra-shiksha-mahasamund-recruitment-2026-3090699) | - | New | 2026-12-15 11:12:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-chief-project-manager-civil-recruitment-2026-3090693) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcc-bank-recruitment-2026-apply-offline-for-29-junior-assistant-senior-manager-and-more-posts-3090663) | - | New | 2026-12-15 11:12:24 UTC |
-| `rojgarresult_latest` | [CISF ASI Paramedical Staff Exam City 2026](https://rojgarresult.com/cisf-paramedical-staff-2026/) | - | Updated (1x) | 2026-12-15 11:12:24 UTC |
-| `rojgarresult_latest` | [NCL Assistant Foreman Re-Exam Answer Key 2026](https://rojgarresult.com/ncl-assistant-foreman-2026/) | - | Updated (2x) | 2026-12-15 11:12:24 UTC |
-| `rojgarresult_latest` | [Bank of Maharashtra Specialist Officer SO Online Form 2026 For 500 Post](https://rojgarresult.com/bom-specialist-officer-2026/) | - | New | 2026-12-15 09:28:22 UTC |
-| `rojgarresult_latest` | [BPSC Agriculture Online Form 2026 For 147 Post](https://rojgarresult.com/bpsc-agriculture-2026/) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-recruitment-2026-junior-research-fellow-field-assistant-3090567) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-nbri-recruitment-2026-walkin-for-38-project-associate-project-assistant-and-more-posts-3090590) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dbrau-faculty-recruitment-2026-apply-online-3090592) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbtu-junior-research-assistant-jra-recruitment-2026-3090596) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/amu-assistant-professor-contractual-foreign-languages-recruitment-2026-3090602) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/eflu-guest-faculty-in-chinese-recruitment-2026-3090573) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aft-recruitment-2026-stenographer-deo-ldc-3090622) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/repco-home-finance-manager-senior-manager-legal-recruitment-2026-3090626) | - | New | 2026-12-15 09:28:22 UTC |
