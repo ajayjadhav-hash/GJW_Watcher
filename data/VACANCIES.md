@@ -1,9 +1,21 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-16 06:15:46 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-16 07:22:27 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [RSSB Junior Engineer Online Form 2026 for 1909 Post](https://rojgarresult.com/rssb-junior-engineer-2026/) | - | New | 2026-12-16 07:22:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mjpru-guest-faculty-recruitment-2026-3090943) | - | New | 2026-12-16 07:22:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-health-society-tiruchirappalli-recruitment-2026-male-3090946) | - | New | 2026-12-16 07:22:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/inst-project-technical-support-iii-recruitment-2026-3090941) | - | New | 2026-12-16 07:22:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cup-field-assistant-recruitment-2026-3090948) | - | New | 2026-12-16 07:22:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-palghar-revenue-servant-kotwal-recruitment-2026-3090932) | - | New | 2026-12-16 07:22:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-selection-committee-nilanga-revenue-servant-recruitment-2026-3090934) | - | New | 2026-12-16 07:22:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/raja-shivchhatrapati-arts-commerce-college-director-recruitment-2026-3090939) | - | New | 2026-12-16 07:22:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmd-accounts-assistant-recruitment-2026-3090950) | - | New | 2026-12-16 07:22:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkdfc-recruitment-2026-executive-assistant-management-executive-3089944) | - | New | 2026-12-16 07:22:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cdpo-kunzer-sanginis-anganwadi-workers-recruitment-2026-3090952) | - | New | 2026-12-16 07:22:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rmc-ex-serviceman-recruitment-2026-3090936) | - | New | 2026-12-16 07:22:26 UTC |
 | `nalco_careers` | [FAQs](https://nalcoindia.com/wp-content/uploads/2026/12/General-Circular-No-14-of-2021-FAQ-CSR-25-08-2021.pdf) | - | New | 2026-12-16 06:15:46 UTC |
 | `nalco_careers` | [Schedule VII](https://nalcoindia.com/wp-content/uploads/2026/12/Schedule-VII-Companies-Act-Section-135-CSR.pdf) | - | New | 2026-12-16 06:15:46 UTC |
 | `cag_recruitment` | [Telephone Directory New](https://cagiaas.php-staging.com/TelephoneDirectory) | - | New | 2026-12-16 06:15:45 UTC |
@@ -142,15 +154,3 @@ _Last updated: 2026-12-16 06:15:46 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-district-magistrate-khammam-district-road-recruitment-2026-3090679) | - | New | 2026-12-15 11:12:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhopal-recruitment-2026-project-nurse-and-project-technical-3090689) | - | New | 2026-12-15 11:12:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/custom-house-cochin-recruitment-2026-apply-offline-for-4-clerk-canteen-attendant-posts-3090671) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-kerala-recruitment-2026-walkin-for-2-team-leader-public-health-consultant-posts-3090673) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/copa-deputy-chief-mechanical-engineer-mechanical-recruitment-2026-3090685) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bnu-recruitment-2026-guest-lecturer-contractual-faculty-3090701) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-nirdh-recruitment-2026-young-professional-i-young-professional-ii-3090665) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-data-entry-operator-grade-b-recruitment-2026-3090668) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dtc-chief-medical-officer-recruitment-2026-3090683) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mamc-senior-resident-recruitment-2026-3090687) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spa-new-delhi-recruitment-2026-visiting-professor-visiting-faculty-3090658) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/samagra-shiksha-mahasamund-part-time-yoga-sports-recruitment-2026-3090677) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/samagra-shiksha-mahasamund-recruitment-2026-physiotherapist-3090681) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-project-office-samagra-shiksha-mahasamund-recruitment-2026-3090699) | - | New | 2026-12-15 11:12:24 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-chief-project-manager-civil-recruitment-2026-3090693) | - | New | 2026-12-15 11:12:24 UTC |
