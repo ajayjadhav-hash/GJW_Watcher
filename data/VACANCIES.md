@@ -1,9 +1,41 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-16 14:40:04 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-16 15:28:53 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `nalco_careers` | [Career Results & Archive](https://nalcoindia.com/career/career-archive/) | - | New | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Archives](https://nalcoindia.com/home/recent-updates/recent-updates-archive/) | - | New | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Ministry of Mines](https://www.mines.gov.in/) | - | New | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/638702412164203980_12240214.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/638872446871534429_Advertisement-No_10250414.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639026943963760065_Advertisement-No-10250803.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639033850997371924_Advertisement-No-10260105.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639047035429264721_Advertisement-for-Gynaecologist-on-Contract-basis-for-Nalco-Hospital-MR-Complex-Damanjodi.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639115246651373286_Walk-in-interview-for-engagement-of-Retainer-Land-on-contractual-basis-at-MR-Complex-Damanjodi.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639120128402856650_NALCO-ROJGAR-PROTSAHAN-YOJANA-NOTICE-APPLICATION-FORM.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639144655968105605_Final-Adv-10260213-14-May2026.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639180879531729726_Advt_NF17-1.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639202303340126639_V1-Detailed-Advertisement-1.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Notices (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/09/Notice-extension-for-last-date-of-ED-posts.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
+| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/09/639261850988345994_Detailed-advertisement_10260401.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
+| `rojgarresult_latest` | [IPPB Cyber Security Expert Online Form 2026](https://rojgarresult.com/ippb-cyber-security-expert-2026/) | - | New | 2026-12-16 15:28:52 UTC |
+| `rojgarresult_latest` | [NLC Executive Online Form 2026 for 145 Post](https://rojgarresult.com/nlc-executive-2026/) | - | New | 2026-12-16 15:28:52 UTC |
+| `rojgarresult_latest` | [Haryana Special TET HTET Online Form 2027](https://rojgarresult.com/haryana-special-tet-htet-2027/) | - | New | 2026-12-16 15:28:52 UTC |
+| `indgovtjobs_latest` | [AVFCCL](https://www.indgovtjobs.in/2026/12/avfccl-executive-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
+| `indgovtjobs_latest` | [BGSSL](https://www.indgovtjobs.in/2026/12/bgssl-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
+| `indgovtjobs_latest` | [Damodar Valley Corporation (DVC)](https://www.indgovtjobs.in/2026/12/dvc-medical-officer-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
+| `indgovtjobs_latest` | [Kamarajar Port Limited](https://www.indgovtjobs.in/2026/12/kamarajar-port-limited-pilot.html) | - | New | 2026-12-16 15:28:52 UTC |
+| `indgovtjobs_latest` | [NLC India Limited](https://www.indgovtjobs.in/2026/12/nlc-senior-executive-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
+| `indgovtjobs_latest` | [Yoga MDNIY](https://www.indgovtjobs.in/2026/12/yoga-mdniy-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
+| `indgovtjobs_latest` | [JKDFC](https://www.indgovtjobs.in/2026/12/jkdfc-experienced-professionals.html) | - | New | 2026-12-16 15:28:52 UTC |
+| `indgovtjobs_latest` | [Sainik Sahakari Bank](https://www.indgovtjobs.in/2026/12/sainik-sahakari-bank-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
+| `indgovtjobs_latest` | [IFFCO](https://www.indgovtjobs.in/2026/12/iffco-management-trainee-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
+| `indgovtjobs_latest` | [Bharat Electronics Limited (BEL)](https://www.indgovtjobs.in/2026/12/bel-ghaziabad-trainee-engineer.html) | - | New | 2026-12-16 15:28:52 UTC |
+| `indgovtjobs_latest` | [Bank of Maharashtra](https://www.indgovtjobs.in/2026/12/bank-of-maharashtra-generalist-officer.html) | - | New | 2026-12-16 15:28:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/etawah-district-court-driver-recruitment-2026-3091289) | - | New | 2026-12-16 15:28:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-gondia-kotwal-recruitment-2026-3091287) | - | New | 2026-12-16 15:28:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/poshan-project-barnoti-recruitment-2026-anganwadi-helper-sahayika-3091291) | - | New | 2026-12-16 15:28:52 UTC |
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (वाणिज्य) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121663.pdf) | - | New | 2026-12-16 14:40:02 UTC |
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (अर्थशास्त्र) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121634.pdf) | - | New | 2026-12-16 14:40:02 UTC |
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (भूगोल) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121647.pdf) | - | New | 2026-12-16 14:40:02 UTC |
@@ -122,35 +154,3 @@ _Last updated: 2026-12-16 14:40:04 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-saoner-recruitment-2026-kotwal-3091095) | - | New | 2026-12-16 11:14:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-katol-recruitment-2026-kotwal-3091097) | - | New | 2026-12-16 11:14:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/office-of-the-tahsildar-dhanora-recruitment-2026-kotwal-3091099) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-manora-recruitment-2026-mahsul-sevak-kotwal-3091100) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-office-karanja-revenue-servant-kotwal-recruitment-2026-3091109) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgu-co-ordinator-food-science-and-technology-recruitment-2026-3091087) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uas-dharwad-recruitment-2026-young-professional-senior-research-fellow-3091089) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uas-dharwad-assistant-professor-of-agril-extension-recruitment-2026-3091091) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nccs-research-associate-recruitment-2026-3091102) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/skims-senior-resident-recruitment-2026-3091073) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gsssb-technical-assistant-class-3-recruitment-2026-3091077) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hansraj-college-research-associate-ra-recruitment-2026-3091081) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-project-scientist-3091104) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gmc-ambikapur-recruitment-2026-professor-assistant-professor-3091098) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgu-recruitment-2026-office-assistant-mts-nursing-officer-3091108) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mazagon-dock-apprentice-recruitment-2026-27-3091067) | - | New | 2026-12-16 11:14:06 UTC |
-| `rojgarresult_latest` | [HPPSC HPAS Answer Key 2026](https://rojgarresult.com/hppsc-hpas-2026/) | - | Updated (1x) | 2026-12-16 11:14:06 UTC |
-| `kvs_announcements` | [केवीएस स्थापना दिवस-2026](https://kvs.gov.in/event/%e0%a4%95%e0%a5%87%e0%a4%b5%e0%a5%80%e0%a4%8f%e0%a4%b8-%e0%a4%b8%e0%a5%8d%e0%a4%a5%e0%a4%be%e0%a4%aa%e0%a4%a8%e0%a4%be-%e0%a4%a6%e0%a4%bf%e0%a4%b5%e0%a4%b8/) | - | Updated (1x) | 2026-12-16 10:21:27 UTC |
-| `rojgarresult_latest` | [AVFCCL Executive Online Form 2026](https://rojgarresult.com/avfccl-executive-2026/) | - | New | 2026-12-16 10:21:26 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-nibmg-recruitment-2026-project-research-scientist-3091048) | - | New | 2026-12-16 10:21:26 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-magistrate-office-udham-singh-nagar-recruitment-2026-3091058) | - | New | 2026-12-16 10:21:26 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jalandhar-district-court-lift-operator-recruitment-2026-3091060) | - | New | 2026-12-16 10:21:26 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ouat-senior-research-fellow-srf-recruitment-2026-3091050) | - | New | 2026-12-16 10:21:26 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/berhampur-university-project-associate-1-recruitment-2026-3091066) | - | New | 2026-12-16 10:21:26 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-office-mul-recruitment-2026-revenue-servant-kotwal-3091044) | - | New | 2026-12-16 10:21:26 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-kuhi-mahsul-sevak-kotwal-recruitment-2026-3091046) | - | New | 2026-12-16 10:21:26 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-nashik-revenue-servant-kotwal-recruitment-2026-3091054) | - | New | 2026-12-16 10:21:26 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-karad-mahsul-sevak-kotwal-recruitment-2026-3091056) | - | New | 2026-12-16 10:21:26 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iips-research-officer-recruitment-2026-3091062) | - | New | 2026-12-16 10:21:26 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dpiit-recruitment-2026-technical-assistants-junior-consultants-3091052) | - | New | 2026-12-16 10:21:26 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-young-professional-1-recruitment-2026-3091064) | - | New | 2026-12-16 10:21:26 UTC |
-| `kvs_announcements` | [मा. शिक्षा मंत्री द्वारा के.वि.सं. नागरिक व्यवहार एवं स्वच्छता कार्यक्रम का लोकार्पण](https://kvs.gov.in/event/%e0%a4%ae%e0%a4%be-%e0%a4%b6%e0%a4%bf%e0%a4%95%e0%a5%8d%e0%a4%b7%e0%a4%be-%e0%a4%ae%e0%a4%82%e0%a4%a4%e0%a5%8d%e0%a4%b0%e0%a5%80-%e0%a4%a6%e0%a5%8d%e0%a4%b5%e0%a4%be%e0%a4%b0%e0%a4%be-%e0%a4%95/) | - | New | 2026-12-16 09:24:44 UTC |
-| `rojgarresult_latest` | [UPSSSC Livestock Extension Officer Mains Admit Card 2026 for 1251 Post](https://rojgarresult.com/upsssc-livestock-extension-2026/) | - | Updated (3x) | 2026-12-16 09:24:44 UTC |
-| `rojgarresult_latest` | [UPSSSC Veterinary Pharmacist Mains Exam Admit Card 2026 for 1308 Post](https://rojgarresult.com/upsssc-veterinary-pharmacist-2026/) | - | Updated (3x) | 2026-12-16 09:24:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbpnihe-recruitment-2026-field-assistant-research-officer-3091000) | - | New | 2026-12-16 09:24:43 UTC |
