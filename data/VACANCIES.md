@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-16 15:28:53 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-16 16:12:19 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-research-associate-ii-recruitment-2026-3091295) | - | New | 2026-12-16 16:12:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-mahagaon-revenue-servant-kotwal-recruitment-2026-3091297) | - | New | 2026-12-16 16:12:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-ner-revenue-servant-kotwal-recruitment-2026-3091299) | - | New | 2026-12-16 16:12:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdau-field-investigator-recruitment-2026-3091293) | - | New | 2026-12-16 16:12:16 UTC |
 | `nalco_careers` | [Career Results & Archive](https://nalcoindia.com/career/career-archive/) | - | New | 2026-12-16 15:28:53 UTC |
 | `nalco_careers` | [Archives](https://nalcoindia.com/home/recent-updates/recent-updates-archive/) | - | New | 2026-12-16 15:28:53 UTC |
 | `nalco_careers` | [Ministry of Mines](https://www.mines.gov.in/) | - | New | 2026-12-16 15:28:53 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-16 15:28:53 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-office-narkhed-recruitment-2026-kotwal-3091075) | - | New | 2026-12-16 11:14:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-kuhi-recruitment-2026-mahasul-sevak-kotwal-3091079) | - | New | 2026-12-16 11:14:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-nagpur-rural-revenue-servant-kotwal-recruitment-2026-3091083) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-bhiwapur-recruitment-2026-revenue-servant-kotwal-3091093) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-saoner-recruitment-2026-kotwal-3091095) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-katol-recruitment-2026-kotwal-3091097) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/office-of-the-tahsildar-dhanora-recruitment-2026-kotwal-3091099) | - | New | 2026-12-16 11:14:06 UTC |
