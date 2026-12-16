@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-16 16:12:19 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-16 16:56:35 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-udham-singh-nagar-receptionist-cum-data-entry-recruitment-2026-3091309) | - | New | 2026-12-16 16:56:34 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-kalamb-recruitment-2026-revenue-servant-kotwal-3091301) | - | New | 2026-12-16 16:56:34 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-wani-revenue-servant-kotwal-recruitment-2026-3091303) | - | New | 2026-12-16 16:56:34 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-project-assistant-project-consultant-3091305) | - | New | 2026-12-16 16:56:34 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-research-manager-project-scientist-3091307) | - | New | 2026-12-16 16:56:34 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-tirupati-recruitment-2026-junior-executive-senior-executive-3091311) | - | New | 2026-12-16 16:56:34 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-research-associate-ii-recruitment-2026-3091295) | - | New | 2026-12-16 16:12:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-mahagaon-revenue-servant-kotwal-recruitment-2026-3091297) | - | New | 2026-12-16 16:12:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-ner-revenue-servant-kotwal-recruitment-2026-3091299) | - | New | 2026-12-16 16:12:16 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-16 16:12:19 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [CBSE KVS NVS TGT English Final Result 2026](https://rojgarresult.com/cbse-kvs-nvs-various-post-2025/) | - | Updated (2x) | 2026-12-16 12:00:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nibmg-project-associate-i-recruitment-2026-3091085) | - | New | 2026-12-16 11:14:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/khammam-district-recruitment-2026-typist-junior-assistant-3091106) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-junior-lab-field-helper-horticulture-and-forestry-recruitment-2026-3091069) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-recruitment-2026-professor-assistant-professor-3091110) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-kalmeshwar-recruitment-2026-kotwal-3091071) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-office-narkhed-recruitment-2026-kotwal-3091075) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-kuhi-recruitment-2026-mahasul-sevak-kotwal-3091079) | - | New | 2026-12-16 11:14:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-nagpur-rural-revenue-servant-kotwal-recruitment-2026-3091083) | - | New | 2026-12-16 11:14:06 UTC |
