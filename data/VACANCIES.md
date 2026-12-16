@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-16 18:55:41 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-16 19:33:41 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uttarakhand-lokayukta-recruitment-2026-chairperson-3091321) | - | New | 2026-12-16 19:33:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/c-dit-recruitment-2026-content-developer-digital-media-expert-3091323) | - | New | 2026-12-16 19:33:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-jra-sra-ra-computer-science-recruitment-2026-3091319) | - | New | 2026-12-16 18:55:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-rourkela-recruitment-2026-ad-hoc-faculty-3091315) | - | New | 2026-12-16 18:55:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-rourkela-ad-hoc-faculty-recruitment-2026-3091317) | - | New | 2026-12-16 18:55:39 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-16 18:55:41 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-project-associate-ii-recruitment-2026-3091121) | - | New | 2026-12-16 12:00:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-project-research-scientist-iii-recruitment-2026-3091137) | - | New | 2026-12-16 12:00:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/basu-young-professional-i-yp-i-recruitment-2026-3091114) | - | New | 2026-12-16 12:00:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rites-recruitment-2026-site-engineer-section-engineer-3091129) | - | New | 2026-12-16 12:00:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rites-recruitment-2026-individual-consultant-and-site-engineer-3091133) | - | New | 2026-12-16 12:00:51 UTC |
