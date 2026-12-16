@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-16 17:31:25 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-16 18:55:41 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-jra-sra-ra-computer-science-recruitment-2026-3091319) | - | New | 2026-12-16 18:55:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-rourkela-recruitment-2026-ad-hoc-faculty-3091315) | - | New | 2026-12-16 18:55:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-rourkela-ad-hoc-faculty-recruitment-2026-3091317) | - | New | 2026-12-16 18:55:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-punjab-technician-electrical-recruitment-2026-3091313) | - | New | 2026-12-16 17:31:23 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-udham-singh-nagar-receptionist-cum-data-entry-recruitment-2026-3091309) | - | New | 2026-12-16 16:56:34 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-kalamb-recruitment-2026-revenue-servant-kotwal-3091301) | - | New | 2026-12-16 16:56:34 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-16 17:31:25 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/basu-young-professional-i-yp-i-recruitment-2026-3091114) | - | New | 2026-12-16 12:00:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rites-recruitment-2026-site-engineer-section-engineer-3091129) | - | New | 2026-12-16 12:00:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rites-recruitment-2026-individual-consultant-and-site-engineer-3091133) | - | New | 2026-12-16 12:00:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cgpsc-subedar-sub-inspector-cadre-platoon-commander-recruitment-2026-3091131) | - | New | 2026-12-16 12:00:51 UTC |
-| `rojgarresult_latest` | [CBSE KVS NVS TGT English Final Result 2026](https://rojgarresult.com/cbse-kvs-nvs-various-post-2025/) | - | Updated (2x) | 2026-12-16 12:00:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nibmg-project-associate-i-recruitment-2026-3091085) | - | New | 2026-12-16 11:14:06 UTC |
