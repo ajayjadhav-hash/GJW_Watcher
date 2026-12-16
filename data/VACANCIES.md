@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-16 04:44:22 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-16 05:29:38 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [KEA Textile Inspector Online Form 2026](https://rojgarresult.com/kea-textile-inspector-2026/) | - | New | 2026-12-16 05:29:36 UTC |
+| `rojgarresult_latest` | [CRSU Assistant Professor Online Form 2026](https://rojgarresult.com/crsu-assistant-professor-2026/) | - | New | 2026-12-16 05:29:36 UTC |
+| `rojgarresult_latest` | [HSSC Haryana Police Constable PMT Admit Card for 5500 Post Out](https://rojgarresult.com/hssc-advt-01-2026/) | - | New | 2026-12-16 05:29:36 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wii-recruitment-2026-project-associate-project-assistant-3090915) | - | New | 2026-12-16 05:29:36 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pgich-noida-faculty-recruitment-2026-3090913) | - | New | 2026-12-16 05:29:36 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpkv-skilled-helper-recruitment-2026-3090910) | - | New | 2026-12-16 05:29:36 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpkv-plant-manager-recruitment-2026-3090912) | - | New | 2026-12-16 05:29:36 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/avfccl-recruitment-2026-senior-officer-assistant-manager-safety-3090908) | - | New | 2026-12-16 05:29:36 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hnbgu-student-intern-recruitment-2026-3090901) | - | New | 2026-12-16 04:44:21 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-senior-resident-medical-officer-recruitment-2026-3090889) | - | New | 2026-12-16 04:44:21 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-senior-project-manager-recruitment-2026-3090891) | - | New | 2026-12-16 04:44:21 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-16 04:44:22 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/eflu-guest-faculty-in-chinese-recruitment-2026-3090573) | - | New | 2026-12-15 09:28:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aft-recruitment-2026-stenographer-deo-ldc-3090622) | - | New | 2026-12-15 09:28:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/repco-home-finance-manager-senior-manager-legal-recruitment-2026-3090626) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pspcl-recruitment-2026-sub-station-attendant-lineman-3090606) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pcu-language-teacher-german-recruitment-2026-3090577) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pcu-ph-d-research-coordinator-recruitment-2026-3090579) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gp-yavatmal-guest-lecturer-recruitment-2026-walkin-3090600) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-selection-committee-udgir-kotwal-recruitment-2026-3090608) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-project-assistant-computer-science-recruitment-2026-3090612) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/samrat-vikramaditya-vishwavidyalaya-recruitment-2026-visiting-vidwan-3090652) | - | New | 2026-12-15 09:28:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoc-assistant-professor-on-contract-recruitment-2026-3090569) | - | New | 2026-12-15 09:28:22 UTC |
