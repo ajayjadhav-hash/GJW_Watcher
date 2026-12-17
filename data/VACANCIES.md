@@ -1,9 +1,48 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-17 13:33:45 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-17 14:27:50 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sci_recruitments` | [Link to view Score Card for the posts of Junior Court Assistant-cum-Junior Programmer and Senior Court Assistant-cum-Senior Programmer held on 21.10.2026 and 02.11.2026, respectively](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121739-1.pdf) | - | New | 2026-12-17 14:27:48 UTC |
+| `sci_recruitments` | [Link to view Score Card of Written Test for the posts of Assistant Director (Ex-cadre), Supreme Court Museum and Senior Court Assistant (Ex-cadre), Supreme Court Museum held on 27.10.2026](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121739.pdf) | - | New | 2026-12-17 14:27:48 UTC |
+| `rojgarresult_latest` | [UPSC Engineering Services Final Result 2026](https://rojgarresult.com/upsc-engineering-services-mains-admit-card/) | - | New | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UP Police SI Confidential / ASI Clerk and Account Online Form 2026 / Last Date :17/01/2027](https://www.sarkariresult.com/2027/up-police-si-asi-01-2026/) | - | New | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [Goa SSC GSSC Various Post Online Form 2026 / Last Date : 04/01/2027](https://www.sarkariresult.com/2026/goa-gssc-advt-05-06-2026/) | - | New | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPSSSC Excise Constable Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-excise-constable-08-exam2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [State Bank of India SBI Apprentices Online Form 2026](https://www.sarkariresult.com/bank/sbi-apprentices-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [Bank of Baroda Apprentices Online Form 2026](https://www.sarkariresult.com/bank/bob-apprentices-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPSSSC UP Vidhan Bhawan Guard / Fireman Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-vidhan-09-exam-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [Coal India CIL Management Trainee Online Form 2026](https://www.sarkariresult.com/2026/coal-india-mt-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [NALCO Non Executive Online Form 2026](https://www.sarkariresult.com/2026/nalco-non-executive-may26/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [Railway RRB ALP CEN 01/2026 Online Form](https://www.sarkariresult.com/railway/rrb-alp-cen-01-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [Navy 10+2 B.Tech Entry Online Form 2026](https://www.sarkariresult.com/force/navy-btech-jan2027/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [AFCAT 02/2026 Online Form](https://www.sarkariresult.com/force/afcat-02-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [NTA CSIR UGC NET June 2026 Online Form](https://www.sarkariresult.com/2026/nta-csir-net-june2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPPSC LT Grade Assistant Teacher Mains Online Form 2026](https://www.sarkariresult.com/2025/uppsc-lt-grade-teacher-2025/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [MPESB Primary Teacher PSTST 2025 Update Qualification](https://www.sarkariresult.com/mp/mp-primary-teacher-pstst-2025/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [SSC Combined Graduate Level CGL Online Form 2026](https://www.sarkariresult.com/ssc/ssc-cgl-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [Jharkhand Teacher Eligibility Test JHTET Online Form 2026](https://www.sarkariresult.com/2026/jac-jhtet-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPSSSC Lower PCS Graduate Level Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-lower-07-exam-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [Railway RRB Technician CEN 02/2026 Online Form](https://www.sarkariresult.com/railway/rrb-technician-cen-02-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPSSSC Forest Guard Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-forest-guard-12-exam-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPSSSC Cane Supervisor Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-cane-13-exam-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [BSNL Junior Telecom Officer JTO Online Form 2026](https://www.sarkariresult.com/2026/bsnl-jto-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPESSC Assistant Professor BEd Online Form 2026 (Re Apply)](https://www.sarkariresult.com/2025/upessc-asst-professor-51/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [MPPSC ADPO Online Form 2026](https://www.sarkariresult.com/mp/mppsc-adpo-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPSC Civil Services IAS / IFS Pre Edit / Correction Form 2026](https://www.sarkariresult.com/upsc/upsc-ias-ifs-pre-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPSSSC Cane Supervisor Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-pet-all-form-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [MP Guest Teacher Online Form 2026](https://www.sarkariresult.com/mp/mp-guest-teacher-may26/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [MPESB Primary School MPTET Online Form 2024](https://www.sarkariresult.com/mp/mpesb-primary-tet-2024/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPPSC GIC Lecturer Edit / Modify Form 2026](https://www.sarkariresult.com/2025/uppsc-gic-lecturer-2025/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [CTET September 2026 Online Form](https://www.sarkariresult.com/2026/ctet-september-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPSSSC Nakshanavish and Manchitrak Online Form 2023](https://www.sarkariresult.com/upsssc/upsssc-advt-11-2023/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPSSSC Lekhpal Correction Edit Form 2026](https://www.sarkariresult.com/upsssc/upsssc-lekhpal-02-exam-2025/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [SSC Stenographer Online Form 2026](https://www.sarkariresult.com/ssc/ssc-stenographer-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [BPSC School Teacher TRE 4.0 OTR Registration 2026](https://www.sarkariresult.com/bihar/bpsc-tre-4-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPSSSC Stenographer Online Form 2024](https://www.sarkariresult.com/upsssc/upsssc-steno-13-exam-2024/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [UPSSSC Stenographer Online Form 2023](https://www.sarkariresult.com/upsssc/upsssc-stenographer-09-2023/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
+| `sarkariresult_latest` | [ASRB ICAR Technical Assistant Online Form 2026 / Last Date : 31/12/2026](https://www.sarkariresult.com/2026/asrb-icar-technical-assistant-nov26/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
 | `rojgarresult_latest` | [UP RTE admission online form 2027](https://rojgarresult.com/up-rte-admission-2027/) | - | New | 2026-12-17 13:33:43 UTC |
 | `rojgarresult_latest` | [ASRB ICAR Technical Assistant Online Form 2026 for 1393 Post](https://rojgarresult.com/asrb-icar-technical-assistant-2026/) | - | Updated (1x) | 2026-12-17 13:33:43 UTC |
 | `rojgarresult_latest` | [UP ECCE Educator Online Form 2026 / Balrampur, Ballia](https://rojgarresult.com/up-ecce-educator-2026/) | - | Updated (4x) | 2026-12-17 13:33:43 UTC |
@@ -115,42 +154,3 @@ _Last updated: 2026-12-17 13:33:45 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-kottayam-recruitment-2026-junior-research-fellow-3091480) | - | New | 2026-12-17 08:35:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-dharwad-civil-quality-control-engineer-recruitment-2026-3091482) | - | New | 2026-12-17 08:35:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-dharwad-research-associate-structural-engineer-recruitment-2026-3091488) | - | New | 2026-12-17 08:35:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nbt-recruitment-2026-content-manager-regional-engagement-expert-3091490) | - | New | 2026-12-17 08:35:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-recruitment-2026-young-professional-research-associate-3091496) | - | New | 2026-12-17 08:35:52 UTC |
-| `isro_careers` | [Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A against the advertisement No. URSC:04:2026 dated 24.10.2026 is scheduled on 31 st December 2026 (Thursday). Read More](https://www.isro.gov.in/URSCRecruitment13.html) | - | Updated (1x) | 2026-12-17 07:43:47 UTC |
-| `cag_recruitment` | [iSAP portal](https://isaudit.cag.gov.in) | - | New | 2026-12-17 07:43:46 UTC |
-| `rojgarresult_latest` | [GSSC Various Post Online Form 2026 for 708 Post](https://rojgarresult.com/gssc-various-post-2026/) | - | New | 2026-12-17 07:43:46 UTC |
-| `rojgarresult_latest` | [ISRO URSC Technician B, Driver Exam Date 2026](https://rojgarresult.com/isro-ursc-technician-b-driver-2026/) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhfws-jalpaiguri-recruitment-2026-apply-online-for-38-pharmacist-medical-officer-and-more-posts-3091435) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rajanna-sircilla-district-road-safety-coordinator-recruitment-2026-apply-offline-3091416) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/siddipet-district-recruitment-2026-apply-offline-for-30-junior-assistant-typist-and-more-posts-3091457) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niot-recruitment-2026-consultant-3091397) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niot-recruitment-2026-project-engineer-and-technical-associate-3091459) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/curaj-junior-research-fellow-jrf-recruitment-2026-3091463) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/umarkhed-district-revenue-servant-recruitment-2026-apply-offline-3091401) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-office-washim-revenue-servant-recruitment-2026-3091414) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-senior-resident-paediatric-oncology-recruitment-2026-3091421) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tehsildar-office-pauni-revenue-servant-recruitment-2026-3091423) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tehsildar-office-sakoli-revenue-sevak-recruitment-2026-apply-online-3091425) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tehsildar-lakhani-recruitment-2026-revenue-servant-mahsul-sevak-3091427) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tehsildar-office-amravati-recruitment-2026-revenue-servant-kotwal-3091432) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-kelapur-revenue-servant-kotwal-recruitment-2026-3091437) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-ralegaon-mahsul-sevak-kotwal-recruitment-2026-3091439) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-zari-jamani-mahsul-sevak-kotwal-recruitment-2026-3091441) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-sengaon-revenue-servant-kotwal-recruitment-2026-3091445) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-research-associate-recruitment-2026-apply-online-3091405) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iica-consultant-recruitment-2026-3091465) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-post-doctoral-fellow-mathematics-recruitment-2026-3091407) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-project-scientist-center-for-creative-recruitment-2026-3091410) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-post-doctoral-fellow-civil-recruitment-2026-3091412) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hpl-consultant-civil-engineering-recruitment-2026-3091399) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-delhi-junior-resident-recruitment-2026-3091403) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/negd-recruitment-2026-senior-full-stack-developer-full-stack-developer-3091443) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cbse-recruitment-2026-director-joint-secretary-3091448) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-bsa-hospital-recruitment-2026-senior-resident-3091461) | - | New | 2026-12-17 07:43:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csl-storekeeper-recruitment-2026-3091419) | - | New | 2026-12-17 07:43:46 UTC |
-| `keralapsc_kerala` | [EXTRA ORDINARY GAZETTE DATE 16/12/2026](https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16122026) | - | New | 2026-12-17 06:33:47 UTC |
-| `rojgarresult_latest` | [HPRCA Clerk LDR Online Form 2026](https://rojgarresult.com/hprca-clerk-ldr-2026/) | - | New | 2026-12-17 06:33:45 UTC |
-| `rojgarresult_latest` | [HPRCA Fireman and Sub Fire Officer Online Form 2026 for 232 Post](https://rojgarresult.com/hprca-fireman-2026/) | - | New | 2026-12-17 06:33:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wbpdcl-executive-director-recruitment-2026-apply-online-3091372) | - | New | 2026-12-17 06:33:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icsil-recruitment-2026-staff-nurse-lab-technician-3091386) | - | New | 2026-12-17 06:33:45 UTC |
