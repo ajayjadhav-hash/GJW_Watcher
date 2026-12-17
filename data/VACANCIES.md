@@ -1,9 +1,28 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-17 08:35:54 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-17 09:29:47 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UP Police SI Confidential ASI Clerk and Accounts Online Form 2026](https://rojgarresult.com/up-police-si-asi-2026/) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rishikesh-project-research-scientist-i-recruitment-2026-3091523) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upsrlm-recruitment-2026-deo-account-assistant-3091529) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-recruitment-2026-senior-resident-3091533) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-cdri-research-intern-recruitment-2026-3091539) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnjfu-assistant-professor-contractual-recruitment-2026-3091543) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-nuclear-medicine-recruitment-2026-technologist-3091506) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-digras-revenue-servant-kotwal-recruitment-2026-3091510) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-maregaon-recruitment-2026-revenue-sevak-kotwal-3091512) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-hospital-beed-medical-officer-art-recruitment-2026-3091531) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mandya-district-court-recruitment-2026-peon-typist-copyist-3091521) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cdpo-singhpora-sahayikas-anganwadi-helpers-recruitment-2026-3091519) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbu-junior-research-fellow-jrf-recruitment-2026-3091537) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbu-junior-research-fellow-jrf-recruitment-2026-3091541) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gipmer-recruitment-2026-junior-resident-3091508) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/janpad-panchayat-kuakonda-gram-rozgar-sahayak-recruitment-2026-3091535) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-visakhapatnam-recruitment-2026-clinical-trial-coordinator-3091514) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-crri-rcrrs-young-professional-i-yp-i-recruitment-2026-3091527) | - | New | 2026-12-17 09:29:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upprpb-recruitment-2026-police-sub-inspector-3091516) | - | New | 2026-12-17 09:29:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iocl-recruitment-2026-technician-apprentice-trade-apprentice-3091470) | - | New | 2026-12-17 08:35:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rbu-recruitment-2026-research-assistant-3091502) | - | New | 2026-12-17 08:35:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/siddharth-university-technical-assistant-bba-recruitment-2026-3091484) | - | New | 2026-12-17 08:35:52 UTC |
@@ -135,22 +154,3 @@ _Last updated: 2026-12-17 08:35:54 UTC | Showing latest 150 entries._
 | `indgovtjobs_latest` | [Damodar Valley Corporation (DVC)](https://www.indgovtjobs.in/2026/12/dvc-medical-officer-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
 | `indgovtjobs_latest` | [Kamarajar Port Limited](https://www.indgovtjobs.in/2026/12/kamarajar-port-limited-pilot.html) | - | New | 2026-12-16 15:28:52 UTC |
 | `indgovtjobs_latest` | [NLC India Limited](https://www.indgovtjobs.in/2026/12/nlc-senior-executive-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
-| `indgovtjobs_latest` | [Yoga MDNIY](https://www.indgovtjobs.in/2026/12/yoga-mdniy-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
-| `indgovtjobs_latest` | [JKDFC](https://www.indgovtjobs.in/2026/12/jkdfc-experienced-professionals.html) | - | New | 2026-12-16 15:28:52 UTC |
-| `indgovtjobs_latest` | [Sainik Sahakari Bank](https://www.indgovtjobs.in/2026/12/sainik-sahakari-bank-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
-| `indgovtjobs_latest` | [IFFCO](https://www.indgovtjobs.in/2026/12/iffco-management-trainee-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
-| `indgovtjobs_latest` | [Bharat Electronics Limited (BEL)](https://www.indgovtjobs.in/2026/12/bel-ghaziabad-trainee-engineer.html) | - | New | 2026-12-16 15:28:52 UTC |
-| `indgovtjobs_latest` | [Bank of Maharashtra](https://www.indgovtjobs.in/2026/12/bank-of-maharashtra-generalist-officer.html) | - | New | 2026-12-16 15:28:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/etawah-district-court-driver-recruitment-2026-3091289) | - | New | 2026-12-16 15:28:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-gondia-kotwal-recruitment-2026-3091287) | - | New | 2026-12-16 15:28:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/poshan-project-barnoti-recruitment-2026-anganwadi-helper-sahayika-3091291) | - | New | 2026-12-16 15:28:52 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (वाणिज्य) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121663.pdf) | - | New | 2026-12-16 14:40:02 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (अर्थशास्त्र) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121634.pdf) | - | New | 2026-12-16 14:40:02 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (भूगोल) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121647.pdf) | - | New | 2026-12-16 14:40:02 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (इतिहास) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121650.pdf) | - | New | 2026-12-16 14:40:02 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (हिन्दी) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/20261216100.pdf) | - | New | 2026-12-16 14:40:02 UTC |
-| `rojgarresult_latest` | [SJVN Apprentice Online Form 2026 for 100 Post](https://rojgarresult.com/sjvn-apprentice-2026/) | - | New | 2026-12-16 14:40:02 UTC |
-| `rojgarresult_latest` | [ASRB ICAR Technical Assistant Online Form 2026 for 1393](https://rojgarresult.com/asrb-icar-technical-assistant-2026/) | - | New | 2026-12-16 14:40:02 UTC |
-| `rojgarresult_latest` | [UPSSSC OTR One Time Registration Online Form 2026 New Notice](https://rojgarresult.com/upsssc-otr-one-time-registration/) | - | New | 2026-12-16 14:40:02 UTC |
-| `rojgarresult_latest` | [UP Anganwadi Helper Online Form 2026 / Muzaffarnagar, Saharanpur , Mirzapur, Amroha, Jhansi, Pratapgarh, Sultanpur, Raebareli](https://rojgarresult.com/up-anganwadi-helper-2026/) | - | New | 2026-12-16 14:40:02 UTC |
-| `rojgarresult_latest` | [JMI Non Teaching Post Online Form 2026 For 85 Post](https://rojgarresult.com/jmi-non-teaching-2026/) | - | Updated (3x) | 2026-12-16 14:40:02 UTC |
