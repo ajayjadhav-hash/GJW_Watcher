@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-16 23:29:41 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-17 00:04:19 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-selection-committee-lohara-revenue-sevak-recruitment-2026-3091327) | - | New | 2026-12-17 00:04:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-selection-committee-umarga-mahsul-sevak-kotwal-recruitment-2026-3091329) | - | New | 2026-12-17 00:04:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-selection-committee-washi-revenue-sevak-kotwal-recruitment-2026-3091331) | - | New | 2026-12-17 00:04:18 UTC |
 | `sarkariresult_latest` | [RRC ER Apprentice Online Form 2026 / Last Date : 21/01/2026](https://www.sarkariresult.com/2026/rrc-er-apprentice-dec26/) | - | New | 2026-12-16 23:29:40 UTC |
 | `sarkariresult_latest` | [AVFCCL Executive Online Form 2026](https://www.sarkariresult.com/2026/avfccl-executive-dec26/) | - | New | 2026-12-16 23:29:40 UTC |
 | `sarkariresult_latest` | [Haryana Special Teacher Eligibility Test HTET Online Form 2027 / Last Date : 21/12/2026](https://www.sarkariresult.com/2027/haryana-special-tet-jan27/) | - | New | 2026-12-16 23:29:40 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-16 23:29:41 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-neist-project-associate-i-recruitment-2026-3091158) | - | New | 2026-12-16 12:55:15 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-recruitment-2026-pharmacist-medical-officers-3091168) | - | New | 2026-12-16 12:55:15 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nalsar-consultant-legal-fellow-recruitment-2026-3091126) | - | New | 2026-12-16 12:00:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-research-scientist-3091119) | - | New | 2026-12-16 12:00:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-senior-project-assistant-recruitment-2026-3091135) | - | New | 2026-12-16 12:00:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-actrec-occupational-therapist-recruitment-2026-3091112) | - | New | 2026-12-16 12:00:51 UTC |
