@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-17 00:04:19 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-17 04:14:12 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `eil_careers` | [Print Application](https://recruitment.eil.co.in/applicnExpRecruitment/Printout_regno.aspx?adv=HRD/RECTT./ADVT./2026-27/12) | - | New | 2026-12-17 04:14:11 UTC |
+| `icmr_jobs` | [Opening of online portal for submission of Interim Reports under STS 2024 (1st and 2nd Year Batch) Last Date: December 30, 2026](https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1797480400_sts2024officememoramdum.pdf) | - | New | 2026-12-17 04:14:11 UTC |
+| `rojgarresult_latest` | [CGSSB Sub Engineer Online Form 2026 for 215 Post](https://rojgarresult.com/cgssb-sub-engineer-2026/) | - | New | 2026-12-17 04:14:10 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-selection-committee-lohara-revenue-sevak-recruitment-2026-3091327) | - | New | 2026-12-17 00:04:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-selection-committee-umarga-mahsul-sevak-kotwal-recruitment-2026-3091329) | - | New | 2026-12-17 00:04:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-selection-committee-washi-revenue-sevak-kotwal-recruitment-2026-3091331) | - | New | 2026-12-17 00:04:18 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-17 00:04:19 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pu-recruitment-2026-registrar-controller-of-examinations-3091149) | - | New | 2026-12-16 12:55:15 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pu-chandigarh-project-scientist-ai-expert-recruitment-2026-3091162) | - | New | 2026-12-16 12:55:15 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/begusarai-collectorate-creche-worker-recruitment-2026-3091191) | - | New | 2026-12-16 12:55:15 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-neist-project-associate-i-recruitment-2026-3091158) | - | New | 2026-12-16 12:55:15 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-recruitment-2026-pharmacist-medical-officers-3091168) | - | New | 2026-12-16 12:55:15 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nalsar-consultant-legal-fellow-recruitment-2026-3091126) | - | New | 2026-12-16 12:00:51 UTC |
