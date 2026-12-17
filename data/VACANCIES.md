@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-17 15:18:15 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-17 16:45:42 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UPCSFFL UP Sugar Corp Chemist and Accountant Online Form 2026](https://rojgarresult.com/upcsffl-up-sugar-corp-2026/) | - | New | 2026-12-17 16:45:40 UTC |
 | `rojgarresult_latest` | [Uttar Pradesh Cooperative Sugar Factories Federation Limited 2026](https://rojgarresult.com/up-cooperative-sugar-factories-2026/) | - | New | 2026-12-17 15:18:13 UTC |
 | `rojgarresult_latest` | [UPSSSC Junior Engineer Agriculture Eligibility Result 2026 for 134 Post](https://rojgarresult.com/upsssc-junior-engineer-agriculture-2026/) | - | New | 2026-12-17 15:18:13 UTC |
 | `sci_recruitments` | [Link to view Score Card for the posts of Junior Court Assistant-cum-Junior Programmer and Senior Court Assistant-cum-Senior Programmer held on 21.10.2026 and 02.11.2026, respectively](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121739-1.pdf) | - | New | 2026-12-17 14:27:48 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-17 15:18:15 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-darwha-revenue-servant-kotwal-recruitment-2026-3091500) | - | New | 2026-12-17 08:35:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-pusad-revenue-servant-kotwal-recruitment-2026-3091504) | - | New | 2026-12-17 08:35:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-senior-research-fellow-srf-recruitment-2026-3091492) | - | New | 2026-12-17 08:35:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-kottayam-recruitment-2026-junior-research-fellow-3091480) | - | New | 2026-12-17 08:35:52 UTC |
