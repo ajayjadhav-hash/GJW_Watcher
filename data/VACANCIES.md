@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-17 12:25:18 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-17 13:33:45 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UP RTE admission online form 2027](https://rojgarresult.com/up-rte-admission-2027/) | - | New | 2026-12-17 13:33:43 UTC |
+| `rojgarresult_latest` | [ASRB ICAR Technical Assistant Online Form 2026 for 1393 Post](https://rojgarresult.com/asrb-icar-technical-assistant-2026/) | - | Updated (1x) | 2026-12-17 13:33:43 UTC |
+| `rojgarresult_latest` | [UP ECCE Educator Online Form 2026 / Balrampur, Ballia](https://rojgarresult.com/up-ecce-educator-2026/) | - | Updated (4x) | 2026-12-17 13:33:43 UTC |
 | `isro_careers` | [Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More](https://www.isro.gov.in/DOSRecruitment10.html) | - | Updated (1x) | 2026-12-17 12:25:17 UTC |
 | `isro_careers` | [Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science Read More](https://www.isro.gov.in/ICRB_Recruitment13.html) | - | Updated (4x) | 2026-12-17 12:25:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/adrde-junior-research-fellow-jrf-recruitment-2026-3091663) | - | New | 2026-12-17 12:25:16 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-17 12:25:18 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [HPRCA Fireman and Sub Fire Officer Online Form 2026 for 232 Post](https://rojgarresult.com/hprca-fireman-2026/) | - | New | 2026-12-17 06:33:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wbpdcl-executive-director-recruitment-2026-apply-online-3091372) | - | New | 2026-12-17 06:33:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icsil-recruitment-2026-staff-nurse-lab-technician-3091386) | - | New | 2026-12-17 06:33:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mancherial-district-recruitment-2026-apply-offline-for-16-junior-assistant-mali-and-more-posts-3091383) | - | New | 2026-12-17 06:33:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mahabubnagar-district-recruitment-2026-junior-assistant-3091388) | - | New | 2026-12-17 06:33:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-office-risod-revenue-servant-recruitment-2026-3091366) | - | New | 2026-12-17 06:33:45 UTC |
