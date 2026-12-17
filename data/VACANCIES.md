@@ -1,9 +1,18 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-17 18:47:49 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-17 20:53:30 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhubaneswar-recruitment-2026-project-research-scientist-3091687) | - | New | 2026-12-17 20:53:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dapcu-recruitment-2026-medical-officer-ictc-lab-tech-3091685) | - | New | 2026-12-17 20:53:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-district-manager-farm-livelihood-recruitment-2026-3091689) | - | New | 2026-12-17 20:53:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-taluk-program-manager-recruitment-2026-3091691) | - | New | 2026-12-17 20:53:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-block-technical-coordinator-enterprise-recruitment-2026-3091693) | - | New | 2026-12-17 20:53:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-block-manager-non-farm-livelihood-recruitment-2026-3091695) | - | New | 2026-12-17 20:53:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-cluster-supervisor-skill-recruitment-2026-3091697) | - | New | 2026-12-17 20:53:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ppsm-post-doctoral-fellow-recruitment-2026-3091699) | - | New | 2026-12-17 20:53:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-block-manager-farm-livelihoods-recruitment-2026-3091701) | - | New | 2026-12-17 20:53:29 UTC |
 | `rojgarresult_latest` | [UPSSSC Lekhpal Final Result 2026](https://rojgarresult.com/upsssc-lekhpal-advt-02-exam-2025/) | - | New | 2026-12-17 18:47:47 UTC |
 | `rojgarresult_latest` | [UPSSSC Senior Instructor Cadre Eligibility Result 2026](https://rojgarresult.com/upsssc-senior-instructor-cadre-2026/) | - | New | 2026-12-17 18:47:47 UTC |
 | `rojgarresult_latest` | [UPCSFFL UP Sugar Corp Chemist and Accountant Online Form 2026](https://rojgarresult.com/upcsffl-up-sugar-corp-2026/) | - | New | 2026-12-17 16:45:40 UTC |
@@ -145,12 +154,3 @@ _Last updated: 2026-12-17 18:47:49 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iocl-recruitment-2026-technician-apprentice-trade-apprentice-3091470) | - | New | 2026-12-17 08:35:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rbu-recruitment-2026-research-assistant-3091502) | - | New | 2026-12-17 08:35:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/siddharth-university-technical-assistant-bba-recruitment-2026-3091484) | - | New | 2026-12-17 08:35:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/prsu-vice-chancellor-recruitment-2026-3091494) | - | New | 2026-12-17 08:35:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pondicherry-university-guest-faculty-recruitment-2026-3091486) | - | New | 2026-12-17 08:35:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-meghalaya-guest-faculty-civil-engineering-recruitment-2026-3091472) | - | New | 2026-12-17 08:35:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-meghalaya-guest-faculty-computer-science-recruitment-2026-3091474) | - | New | 2026-12-17 08:35:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-nivad-samiti-shirur-anantpal-revenue-sevak-recruitment-2026-3091468) | - | New | 2026-12-17 08:35:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-mumbai-project-associate-ecosystem-community-recruitment-2026-3091476) | - | New | 2026-12-17 08:35:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-mumbai-recruitment-2026-junior-assistant-executive-assistant-3091478) | - | New | 2026-12-17 08:35:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-arni-mahsul-sevak-kotwal-recruitment-2026-3091498) | - | New | 2026-12-17 08:35:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-darwha-revenue-servant-kotwal-recruitment-2026-3091500) | - | New | 2026-12-17 08:35:52 UTC |
