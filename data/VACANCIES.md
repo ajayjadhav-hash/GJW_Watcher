@@ -1,9 +1,21 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-17 09:29:47 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-17 10:20:38 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rltri-recruitment-2026-assistant-director-3091549) | - | New | 2026-12-17 10:20:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jangaon-district-court-recruitment-2026-typist-senior-assistant-3091553) | - | New | 2026-12-17 10:20:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coimbatore-medical-college-recruitment-2026-deo-3091551) | - | New | 2026-12-17 10:20:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iips-mumbai-recruitment-2026-field-investigator-field-supervisor-3091559) | - | New | 2026-12-17 10:20:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gec-tcr-pta-recruitment-2026-office-assistant-male-contingent-worker-3091557) | - | New | 2026-12-17 10:20:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-project-associate-i-center-recruitment-2026-3091566) | - | New | 2026-12-17 10:20:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-project-engineer-project-assistant-3091561) | - | New | 2026-12-17 10:20:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-project-scientist-recruitment-2026-3091563) | - | New | 2026-12-17 10:20:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-arunachal-pradesh-recruitment-2026-guest-faculty-3091545) | - | New | 2026-12-17 10:20:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rari-senior-research-fellow-ayurveda-recruitment-2026-3091568) | - | New | 2026-12-17 10:20:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dw-cw-eo-recruitment-2026-case-workers-psycho-social-counselor-3091547) | - | New | 2026-12-17 10:20:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dme-ap-registrar-recruitment-2026-3091555) | - | New | 2026-12-17 10:20:37 UTC |
 | `rojgarresult_latest` | [UP Police SI Confidential ASI Clerk and Accounts Online Form 2026](https://rojgarresult.com/up-police-si-asi-2026/) | - | New | 2026-12-17 09:29:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rishikesh-project-research-scientist-i-recruitment-2026-3091523) | - | New | 2026-12-17 09:29:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upsrlm-recruitment-2026-deo-account-assistant-3091529) | - | New | 2026-12-17 09:29:44 UTC |
@@ -142,15 +154,3 @@ _Last updated: 2026-12-17 09:29:47 UTC | Showing latest 150 entries._
 | `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639115246651373286_Walk-in-interview-for-engagement-of-Retainer-Land-on-contractual-basis-at-MR-Complex-Damanjodi.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
 | `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639120128402856650_NALCO-ROJGAR-PROTSAHAN-YOJANA-NOTICE-APPLICATION-FORM.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
 | `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639144655968105605_Final-Adv-10260213-14-May2026.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
-| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639180879531729726_Advt_NF17-1.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
-| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/08/639202303340126639_V1-Detailed-Advertisement-1.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
-| `nalco_careers` | [Notices (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/09/Notice-extension-for-last-date-of-ED-posts.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
-| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/09/639261850988345994_Detailed-advertisement_10260401.pdf) | - | Updated (1x) | 2026-12-16 15:28:53 UTC |
-| `rojgarresult_latest` | [IPPB Cyber Security Expert Online Form 2026](https://rojgarresult.com/ippb-cyber-security-expert-2026/) | - | New | 2026-12-16 15:28:52 UTC |
-| `rojgarresult_latest` | [NLC Executive Online Form 2026 for 145 Post](https://rojgarresult.com/nlc-executive-2026/) | - | New | 2026-12-16 15:28:52 UTC |
-| `rojgarresult_latest` | [Haryana Special TET HTET Online Form 2027](https://rojgarresult.com/haryana-special-tet-htet-2027/) | - | New | 2026-12-16 15:28:52 UTC |
-| `indgovtjobs_latest` | [AVFCCL](https://www.indgovtjobs.in/2026/12/avfccl-executive-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
-| `indgovtjobs_latest` | [BGSSL](https://www.indgovtjobs.in/2026/12/bgssl-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
-| `indgovtjobs_latest` | [Damodar Valley Corporation (DVC)](https://www.indgovtjobs.in/2026/12/dvc-medical-officer-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
-| `indgovtjobs_latest` | [Kamarajar Port Limited](https://www.indgovtjobs.in/2026/12/kamarajar-port-limited-pilot.html) | - | New | 2026-12-16 15:28:52 UTC |
-| `indgovtjobs_latest` | [NLC India Limited](https://www.indgovtjobs.in/2026/12/nlc-senior-executive-recruitment.html) | - | New | 2026-12-16 15:28:52 UTC |
