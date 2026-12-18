@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 20:31:27 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 21:12:29 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iasri-recruitment-2026-young-professional-it-professional-3092173) | - | New | 2026-12-18 21:12:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iipa-recruitment-2026-office-cum-documentation-assistant-3092169) | - | New | 2026-12-18 20:31:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iipa-recruitment-2026-research-assistant-data-analyst-3092171) | - | New | 2026-12-18 20:31:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gims-scientist-c-recruitment-2026-3092167) | - | New | 2026-12-18 19:12:26 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-18 20:31:27 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [IIM Sambalpur Various Post Online Form 2026](https://rojgarresult.com/iim-sambalpur-various-post-2026/) | - | New | 2026-12-18 09:23:42 UTC |
 | `rojgarresult_latest` | [Rajasthan High Court Stenographer Final Result 2026 for 163 Post](https://rojgarresult.com/rajasthan-high-court-stenographer-2026/) | - | New | 2026-12-18 09:23:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-project-assistant-pa-recruitment-2026-3091921) | - | New | 2026-12-18 09:23:41 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mdsu-guest-visiting-coach-badminton-recruitment-2026-3091923) | - | New | 2026-12-18 09:23:41 UTC |
