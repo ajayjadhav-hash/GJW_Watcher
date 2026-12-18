@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 16:25:10 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 17:03:33 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-recruitment-2026-project-associate-software-engineer-3092159) | - | New | 2026-12-18 17:03:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/malda-medical-college-recruitment-2026-data-entry-officer-3092157) | - | New | 2026-12-18 16:25:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-chandrapur-data-entry-operator-recruitment-2026-3092155) | - | New | 2026-12-18 16:25:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-para-legal-volunteers-recruitment-2026-3092153) | - | New | 2026-12-18 16:25:04 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-18 16:25:10 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgkvp-research-assistant-recruitment-2026-3091902) | - | New | 2026-12-18 08:30:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-warangal-para-legal-volunteers-recruitment-2026-3091906) | - | New | 2026-12-18 08:30:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bhel-recruitment-2026-lead-consultant-sr-consultant-3091908) | - | New | 2026-12-18 08:30:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/art-and-culture-tn-recruitment-2026-dance-teacher-3091912) | - | New | 2026-12-18 08:30:46 UTC |
