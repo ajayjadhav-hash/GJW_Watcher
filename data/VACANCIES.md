@@ -1,9 +1,18 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 08:30:49 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 09:23:43 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [IIM Sambalpur Various Post Online Form 2026](https://rojgarresult.com/iim-sambalpur-various-post-2026/) | - | New | 2026-12-18 09:23:42 UTC |
+| `rojgarresult_latest` | [Rajasthan High Court Stenographer Final Result 2026 for 163 Post](https://rojgarresult.com/rajasthan-high-court-stenographer-2026/) | - | New | 2026-12-18 09:23:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-project-assistant-pa-recruitment-2026-3091921) | - | New | 2026-12-18 09:23:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mdsu-guest-visiting-coach-badminton-recruitment-2026-3091923) | - | New | 2026-12-18 09:23:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shishu-gruha-suryapet-recruitment-2026-chowkidar-nurse-3091919) | - | New | 2026-12-18 09:23:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hemrl-paid-intern-recruitment-2026-3091914) | - | New | 2026-12-18 09:23:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/divisional-commissioner-office-amravati-legal-officer-recruitment-2026-3091917) | - | New | 2026-12-18 09:23:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-dentist-recruitment-2026-3091928) | - | New | 2026-12-18 09:23:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/government-polytechnic-college-betul-skilled-recruitment-2026-3091926) | - | New | 2026-12-18 09:23:41 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgkvp-research-assistant-recruitment-2026-3091902) | - | New | 2026-12-18 08:30:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-warangal-para-legal-volunteers-recruitment-2026-3091906) | - | New | 2026-12-18 08:30:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bhel-recruitment-2026-lead-consultant-sr-consultant-3091908) | - | New | 2026-12-18 08:30:46 UTC |
@@ -145,12 +154,3 @@ _Last updated: 2026-12-18 08:30:49 UTC | Showing latest 150 entries._
 | `sarkariresult_latest` | [UPSSSC Lower PCS Graduate Level Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-lower-07-exam-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
 | `sarkariresult_latest` | [Railway RRB Technician CEN 02/2026 Online Form](https://www.sarkariresult.com/railway/rrb-technician-cen-02-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
 | `sarkariresult_latest` | [UPSSSC Forest Guard Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-forest-guard-12-exam-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPSSSC Cane Supervisor Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-cane-13-exam-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [BSNL Junior Telecom Officer JTO Online Form 2026](https://www.sarkariresult.com/2026/bsnl-jto-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPESSC Assistant Professor BEd Online Form 2026 (Re Apply)](https://www.sarkariresult.com/2025/upessc-asst-professor-51/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [MPPSC ADPO Online Form 2026](https://www.sarkariresult.com/mp/mppsc-adpo-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPSC Civil Services IAS / IFS Pre Edit / Correction Form 2026](https://www.sarkariresult.com/upsc/upsc-ias-ifs-pre-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPSSSC Cane Supervisor Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-pet-all-form-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [MP Guest Teacher Online Form 2026](https://www.sarkariresult.com/mp/mp-guest-teacher-may26/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [MPESB Primary School MPTET Online Form 2024](https://www.sarkariresult.com/mp/mpesb-primary-tet-2024/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPPSC GIC Lecturer Edit / Modify Form 2026](https://www.sarkariresult.com/2025/uppsc-gic-lecturer-2025/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
