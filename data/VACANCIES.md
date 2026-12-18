@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 03:16:53 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 04:08:57 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `indgovtjobs_latest` | [Uttar Pradesh Police](https://www.indgovtjobs.in/2026/12/up-police-si-asi-recruitment.html) | - | New | 2026-12-18 04:08:56 UTC |
+| `indgovtjobs_latest` | [NMDC Limited](https://www.indgovtjobs.in/2026/12/nmdc-maintenance-assistant-recruitment.html) | - | New | 2026-12-18 04:08:56 UTC |
+| `indgovtjobs_latest` | [NMDC Limited](https://www.indgovtjobs.in/2026/12/nmdc-junior-engineer-recruitment.html) | - | New | 2026-12-18 04:08:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kea-ao-aao-recruitment-2026-27-3091805) | - | New | 2026-12-18 04:08:56 UTC |
+| `indgovtjobs_latest` | [ICAR ASRB](https://www.indgovtjobs.in/2026/11/asrb-ta-sta-recruitment.html) | - | Updated (1x) | 2026-12-18 04:08:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/doon-university-recruitment-2026-assistant-professor-3091801) | - | New | 2026-12-18 03:16:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/doon-university-professor-urban-development-recruitment-2026-3091803) | - | New | 2026-12-18 03:16:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cifri-young-professional-ii-yp-ii-recruitment-2026-3091773) | - | New | 2026-12-18 02:25:52 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-18 03:16:53 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gp-amravati-visiting-lecturer-recruitment-2026-3091638) | - | New | 2026-12-17 11:45:49 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-project-research-scientist-i-nonmedical-recruitment-2026-3091605) | - | New | 2026-12-17 11:45:49 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jk-anganwadi-sangini-anganwadi-worker-recruitment-2026-3091634) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-kurukshetra-adjunct-faculty-recruitment-2026-3091631) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cie-experimental-basic-school-recruitment-2027-tgt-3091636) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cari-senior-research-fellow-ayurveda-recruitment-2026-3091640) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/insbpcl-recruitment-2026-accountant-chief-executive-officer-3091607) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-quality-manager-recruitment-2026-3091625) | - | New | 2026-12-17 11:45:49 UTC |
