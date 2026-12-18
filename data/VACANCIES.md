@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 02:25:53 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 03:16:53 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/doon-university-recruitment-2026-assistant-professor-3091801) | - | New | 2026-12-18 03:16:51 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/doon-university-professor-urban-development-recruitment-2026-3091803) | - | New | 2026-12-18 03:16:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cifri-young-professional-ii-yp-ii-recruitment-2026-3091773) | - | New | 2026-12-18 02:25:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cifri-recruitment-2026-young-professional-3091779) | - | New | 2026-12-18 02:25:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ukmssb-tutor-nursing-recruitment-2026-3091755) | - | New | 2026-12-18 02:25:52 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-18 02:25:53 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cari-senior-research-fellow-ayurveda-recruitment-2026-3091640) | - | New | 2026-12-17 11:45:49 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/insbpcl-recruitment-2026-accountant-chief-executive-officer-3091607) | - | New | 2026-12-17 11:45:49 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-quality-manager-recruitment-2026-3091625) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coa-pasighat-recruitment-2026-young-professional-project-coordinator-3091603) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-research-associate-genetics-and-plant-breeding-recruitment-2026-3091644) | - | New | 2026-12-17 11:45:49 UTC |
