@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 04:57:17 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 05:38:50 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hju-recruitment-2026-guest-faculty-assistant-professor-3091815) | - | New | 2026-12-18 05:38:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iips-recruitment-2026-research-officer-research-investigator-field-3091818) | - | New | 2026-12-18 05:38:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-project-technical-support-staff-iii-recruitment-2026-apply-online-3070248) | - | New | 2026-12-18 05:38:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-sambalpur-non-teaching-recruitment-2026-3091812) | - | New | 2026-12-18 04:57:15 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/udupi-zilla-panchayat-recruitment-2026-apply-offline-for-194-clerk-cum-data-entry-operator-cleaner-and-more-posts-3091809) | - | New | 2026-12-18 04:57:15 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/department-of-space-recruitment-2026-apply-offline-for-60-personal-assistant-deputy-secretary-and-more-posts-3074019) | - | New | 2026-12-18 04:57:15 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-18 04:57:17 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-recruitment-2026-office-clerk-accountant-3091627) | - | New | 2026-12-17 11:45:49 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-recruitment-2026-senior-resident-or-d-g-non-pg-junior-resident-3091629) | - | New | 2026-12-17 11:45:49 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vmrf-recruitment-2026-professor-associate-professor-3091618) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/punjabi-university-senior-fellow-recruitment-2026-3091620) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/punjabi-university-junior-fellow-recruitment-2026-3091623) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-office-ratnagiri-revenue-servant-recruitment-2026-apply-offline-3091612) | - | New | 2026-12-17 11:45:49 UTC |
