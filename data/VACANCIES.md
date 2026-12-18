@@ -1,9 +1,20 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 07:36:20 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 08:30:49 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgkvp-research-assistant-recruitment-2026-3091902) | - | New | 2026-12-18 08:30:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-warangal-para-legal-volunteers-recruitment-2026-3091906) | - | New | 2026-12-18 08:30:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bhel-recruitment-2026-lead-consultant-sr-consultant-3091908) | - | New | 2026-12-18 08:30:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/art-and-culture-tn-recruitment-2026-dance-teacher-3091912) | - | New | 2026-12-18 08:30:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-malshiras-recruitment-2026-revenue-sevak-kotwal-3091910) | - | New | 2026-12-18 08:30:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-recruitment-2026-project-associate-project-assistant-3091894) | - | New | 2026-12-18 08:30:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gujarat-high-court-recruitment-2026-3091904) | - | New | 2026-12-18 08:30:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiasl-chief-human-resources-officer-recruitment-2026-3091892) | - | New | 2026-12-18 08:30:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/du-south-campus-junior-research-fellow-recruitment-2026-3091896) | - | New | 2026-12-18 08:30:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/du-project-scientist-ii-recruitment-2026-3091898) | - | New | 2026-12-18 08:30:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pesb-managing-director-recruitment-2026-3091900) | - | New | 2026-12-18 08:30:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-etawah-recruitment-2026-stenographer-peshkar-3091846) | - | New | 2026-12-18 07:36:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-junior-research-fellow-jrf-recruitment-2026-3091876) | - | New | 2026-12-18 07:36:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iimr-young-professional-i-recruitment-2026-3091869) | - | New | 2026-12-18 07:36:18 UTC |
@@ -143,14 +154,3 @@ _Last updated: 2026-12-18 07:36:20 UTC | Showing latest 150 entries._
 | `sarkariresult_latest` | [MP Guest Teacher Online Form 2026](https://www.sarkariresult.com/mp/mp-guest-teacher-may26/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
 | `sarkariresult_latest` | [MPESB Primary School MPTET Online Form 2024](https://www.sarkariresult.com/mp/mpesb-primary-tet-2024/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
 | `sarkariresult_latest` | [UPPSC GIC Lecturer Edit / Modify Form 2026](https://www.sarkariresult.com/2025/uppsc-gic-lecturer-2025/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [CTET September 2026 Online Form](https://www.sarkariresult.com/2026/ctet-september-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPSSSC Nakshanavish and Manchitrak Online Form 2023](https://www.sarkariresult.com/upsssc/upsssc-advt-11-2023/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPSSSC Lekhpal Correction Edit Form 2026](https://www.sarkariresult.com/upsssc/upsssc-lekhpal-02-exam-2025/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [SSC Stenographer Online Form 2026](https://www.sarkariresult.com/ssc/ssc-stenographer-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [BPSC School Teacher TRE 4.0 OTR Registration 2026](https://www.sarkariresult.com/bihar/bpsc-tre-4-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPSSSC Stenographer Online Form 2024](https://www.sarkariresult.com/upsssc/upsssc-steno-13-exam-2024/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPSSSC Stenographer Online Form 2023](https://www.sarkariresult.com/upsssc/upsssc-stenographer-09-2023/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [ASRB ICAR Technical Assistant Online Form 2026 / Last Date : 31/12/2026](https://www.sarkariresult.com/2026/asrb-icar-technical-assistant-nov26/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `rojgarresult_latest` | [UP RTE admission online form 2027](https://rojgarresult.com/up-rte-admission-2027/) | - | New | 2026-12-17 13:33:43 UTC |
-| `rojgarresult_latest` | [ASRB ICAR Technical Assistant Online Form 2026 for 1393 Post](https://rojgarresult.com/asrb-icar-technical-assistant-2026/) | - | Updated (1x) | 2026-12-17 13:33:43 UTC |
-| `rojgarresult_latest` | [UP ECCE Educator Online Form 2026 / Balrampur, Ballia](https://rojgarresult.com/up-ecce-educator-2026/) | - | Updated (4x) | 2026-12-17 13:33:43 UTC |
