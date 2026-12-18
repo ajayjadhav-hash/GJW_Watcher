@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 17:41:47 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 18:17:06 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [सीधी भर्ती के अंतर्गत चयनित अभ्यर्थियों द्वारा केंद्रीय विद्यालय / क्षेत्रीय कार्यालय के आवंटन हेतु वरीयता प्रस्तुत करने के संबंध में। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121857.pdf) | - | New | 2026-12-18 18:17:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nsc-delhi-recruitment-2026-trainee-craft-3092165) | - | New | 2026-12-18 18:17:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cbi-suaps-attender-sub-staff-recruitment-2026-3092163) | - | New | 2026-12-18 18:17:05 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-recruitment-2026-technician-junior-research-fellow-3092161) | - | New | 2026-12-18 17:41:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-recruitment-2026-project-associate-software-engineer-3092159) | - | New | 2026-12-18 17:03:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/malda-medical-college-recruitment-2026-data-entry-officer-3092157) | - | New | 2026-12-18 16:25:04 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-18 17:41:47 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hemrl-paid-intern-recruitment-2026-3091914) | - | New | 2026-12-18 09:23:41 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/divisional-commissioner-office-amravati-legal-officer-recruitment-2026-3091917) | - | New | 2026-12-18 09:23:41 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-dentist-recruitment-2026-3091928) | - | New | 2026-12-18 09:23:41 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/government-polytechnic-college-betul-skilled-recruitment-2026-3091926) | - | New | 2026-12-18 09:23:41 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgkvp-research-assistant-recruitment-2026-3091902) | - | New | 2026-12-18 08:30:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-warangal-para-legal-volunteers-recruitment-2026-3091906) | - | New | 2026-12-18 08:30:46 UTC |
