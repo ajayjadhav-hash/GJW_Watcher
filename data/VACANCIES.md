@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 15:03:05 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 15:42:52 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Coast Guard Navik Yantrik CGEPT Answer Key 2026](https://rojgarresult.com/coast-guard-navik-yantrik-2026/) | - | New | 2026-12-18 15:42:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/abv-iiitm-gwalior-project-assistant-recruitment-2026-3092149) | - | New | 2026-12-18 15:42:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-cimfr-recruitment-2026-project-associate-project-assistant-3092137) | - | New | 2026-12-18 15:42:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-child-protection-unit-panchkula-support-recruitment-2026-3092147) | - | New | 2026-12-18 15:42:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/prl-project-assistant-recruitment-2026-3092139) | - | New | 2026-12-18 15:42:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/andc-guest-faculty-recruitment-2026-3092143) | - | New | 2026-12-18 15:42:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-arunachal-pradesh-associate-professor-recruitment-2026-3092141) | - | New | 2026-12-18 15:42:50 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sub-divisional-magistrate-office-erandol-police-patil-recruitment-2026-3092145) | - | New | 2026-12-18 15:42:50 UTC |
 | `rojgarresult_latest` | [Delhi AIIMS Junior Resident Online Form 2026 for 220 Post](https://rojgarresult.com/delhi-aiims-junior-resident-2026/) | - | New | 2026-12-18 15:03:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upsrtc-contract-driver-recruitment-2026-3092111) | - | New | 2026-12-18 15:03:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-muzaffarnagar-para-legal-volunteers-recruitment-2026-3092131) | - | New | 2026-12-18 15:03:03 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-18 15:03:05 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-recruitment-2026-project-associate-project-assistant-3091894) | - | New | 2026-12-18 08:30:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gujarat-high-court-recruitment-2026-3091904) | - | New | 2026-12-18 08:30:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiasl-chief-human-resources-officer-recruitment-2026-3091892) | - | New | 2026-12-18 08:30:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/du-south-campus-junior-research-fellow-recruitment-2026-3091896) | - | New | 2026-12-18 08:30:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/du-project-scientist-ii-recruitment-2026-3091898) | - | New | 2026-12-18 08:30:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pesb-managing-director-recruitment-2026-3091900) | - | New | 2026-12-18 08:30:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-etawah-recruitment-2026-stenographer-peshkar-3091846) | - | New | 2026-12-18 07:36:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-junior-research-fellow-jrf-recruitment-2026-3091876) | - | New | 2026-12-18 07:36:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iimr-young-professional-i-recruitment-2026-3091869) | - | New | 2026-12-18 07:36:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-nirwoh-junior-consultant-recruitment-2026-3091855) | - | New | 2026-12-18 07:36:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-specialist-senior-resident-bmt-recruitment-2026-3091867) | - | New | 2026-12-18 07:36:18 UTC |
