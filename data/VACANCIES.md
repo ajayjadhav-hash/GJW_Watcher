@@ -1,9 +1,20 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 05:38:50 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 06:21:45 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [भर्ती अधिसूचना 01/2025 के अंतर्गत KVS एवं NVS में सीधी भर्ती से प्रशिक्षित स्नातक शिक्षक (पुस्तकालय)/पुस्तकालयाध्यक्ष एवं KVS में सीधी भर्ती से प्रशिक्षित स्नातक शिक्षक (संस्कृत) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121842.pdf) | - | New | 2026-12-18 06:21:44 UTC |
+| `rojgarresult_latest` | [Lucknow Passport Office Young Professional Recruitment 2026](https://rojgarresult.com/lpo-young-professional-2026/) | - | New | 2026-12-18 06:21:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-clinical-research-coordinator-recruitment-2026-3091835) | - | New | 2026-12-18 06:21:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/duvasu-mathura-recruitment-2026-apply-offline-for-22-professor-associate-professor-posts-3091821) | - | New | 2026-12-18 06:21:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/duvasu-mathura-assistant-professor-recruitment-2026-3091826) | - | New | 2026-12-18 06:21:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/duvasu-dean-recruitment-2026-apply-offline-3091831) | - | New | 2026-12-18 06:21:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-lucknow-recruitment-2026-research-assistant-3091837) | - | New | 2026-12-18 06:21:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/taluka-selection-committee-shirur-anantpal-revenue-recruitment-2026-3091833) | - | New | 2026-12-18 06:21:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wapcos-recruitment-2026-hindi-translator-sr-hindi-translator-3091829) | - | New | 2026-12-18 06:21:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-visakhapatnam-medical-officer-recruitment-2026-3091823) | - | New | 2026-12-18 06:21:44 UTC |
+| `rojgarresult_latest` | [CBSE KVS NVS TGT Sanskrit Final Result 2026](https://rojgarresult.com/cbse-kvs-nvs-various-post-2025/) | - | Updated (3x) | 2026-12-18 06:21:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hju-recruitment-2026-guest-faculty-assistant-professor-3091815) | - | New | 2026-12-18 05:38:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iips-recruitment-2026-research-officer-research-investigator-field-3091818) | - | New | 2026-12-18 05:38:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-project-technical-support-staff-iii-recruitment-2026-apply-online-3070248) | - | New | 2026-12-18 05:38:48 UTC |
@@ -143,14 +154,3 @@ _Last updated: 2026-12-18 05:38:50 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bcas-guest-faculty-recruitment-2026-3091676) | - | New | 2026-12-17 12:25:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/darbha-project-anganwadi-sahayika-recruitment-2026-3091651) | - | New | 2026-12-17 12:25:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/debel-junior-research-fellow-jrf-recruitment-2026-3091672) | - | New | 2026-12-17 12:25:16 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (वाणिज्य) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121739.pdf) | - | New | 2026-12-17 11:45:49 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (अर्थशास्त्र) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121765.pdf) | - | New | 2026-12-17 11:45:49 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (भूगोल) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121790.pdf) | - | New | 2026-12-17 11:45:49 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (इतिहास) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121728.pdf) | - | New | 2026-12-17 11:45:49 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (हिन्दी) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121766.pdf) | - | New | 2026-12-17 11:45:49 UTC |
-| `rojgarresult_latest` | [Bihar BSEIDC AE JE Online Form 2026 for 264 Post](https://rojgarresult.com/bihar-bseidc-ae-je-2026/) | - | New | 2026-12-17 11:45:49 UTC |
-| `rojgarresult_latest` | [SSC JHT Junior Hindi Translator Result 2026](https://rojgarresult.com/ssc-jht-2026/) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/etawah-district-court-vehicle-driver-recruitment-2026-apply-offline-3091610) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-recruitment-2026-office-clerk-accountant-3091627) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-recruitment-2026-senior-resident-or-d-g-non-pg-junior-resident-3091629) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vmrf-recruitment-2026-professor-associate-professor-3091618) | - | New | 2026-12-17 11:45:49 UTC |
