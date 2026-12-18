@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 04:08:57 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 04:57:17 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-sambalpur-non-teaching-recruitment-2026-3091812) | - | New | 2026-12-18 04:57:15 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/udupi-zilla-panchayat-recruitment-2026-apply-offline-for-194-clerk-cum-data-entry-operator-cleaner-and-more-posts-3091809) | - | New | 2026-12-18 04:57:15 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/department-of-space-recruitment-2026-apply-offline-for-60-personal-assistant-deputy-secretary-and-more-posts-3074019) | - | New | 2026-12-18 04:57:15 UTC |
+| `rojgarresult_latest` | [Railway RRB NTPC Graduate Level Exam City Details 2026 for 3548 Post](https://rojgarresult.com/railway-rrb-ntpc-graduate-level-06-2026/) | - | Updated (4x) | 2026-12-18 04:57:15 UTC |
 | `indgovtjobs_latest` | [Uttar Pradesh Police](https://www.indgovtjobs.in/2026/12/up-police-si-asi-recruitment.html) | - | New | 2026-12-18 04:08:56 UTC |
 | `indgovtjobs_latest` | [NMDC Limited](https://www.indgovtjobs.in/2026/12/nmdc-maintenance-assistant-recruitment.html) | - | New | 2026-12-18 04:08:56 UTC |
 | `indgovtjobs_latest` | [NMDC Limited](https://www.indgovtjobs.in/2026/12/nmdc-junior-engineer-recruitment.html) | - | New | 2026-12-18 04:08:56 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-18 04:08:57 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/punjabi-university-senior-fellow-recruitment-2026-3091620) | - | New | 2026-12-17 11:45:49 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/punjabi-university-junior-fellow-recruitment-2026-3091623) | - | New | 2026-12-17 11:45:49 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-office-ratnagiri-revenue-servant-recruitment-2026-apply-offline-3091612) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tehsildar-office-mandangad-revenue-servant-recruitment-2026-apply-offline-3091614) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gp-amravati-visiting-lecturer-recruitment-2026-3091638) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-project-research-scientist-i-nonmedical-recruitment-2026-3091605) | - | New | 2026-12-17 11:45:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jk-anganwadi-sangini-anganwadi-worker-recruitment-2026-3091634) | - | New | 2026-12-17 11:45:49 UTC |
