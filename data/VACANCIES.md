@@ -1,9 +1,22 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 10:13:33 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 10:58:36 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-hbch-varanasi-emergency-medical-officer-recruitment-2026-3091972) | - | New | 2026-12-18 10:58:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-punjab-scientific-officer-healthcare-data-recruitment-2026-3091962) | - | New | 2026-12-18 10:58:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-sangrur-scientific-assistant-nuclear-medicine-recruitment-2026-3091964) | - | New | 2026-12-18 10:58:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mu-non-net-fellowship-recruitment-2026-3091960) | - | New | 2026-12-18 10:58:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-cce-counselor-recruitment-2026-3091950) | - | New | 2026-12-18 10:58:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-mehkar-recruitment-2026-revenue-servant-3091952) | - | New | 2026-12-18 10:58:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spices-board-consultant-assistant-recruitment-2026-3091958) | - | New | 2026-12-18 10:58:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-placement-executive-recruitment-2026-3091966) | - | New | 2026-12-18 10:58:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-assistant-manager-career-development-cell-recruitment-2026-3091968) | - | New | 2026-12-18 10:58:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-project-scientist-recruitment-2026-3091956) | - | New | 2026-12-18 10:58:35 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/assam-university-digital-archivist-field-assistant-recruitment-2026-3091970) | - | New | 2026-12-18 10:58:35 UTC |
+| `rojgarresult_latest` | [HTET Admit Card Notice 2026 / Teacher Eligibility Test](https://rojgarresult.com/htet-2026/) | - | Updated (1x) | 2026-12-18 10:58:35 UTC |
+| `rojgarresult_latest` | [RRB Railway Section Controller Result 2026](https://rojgarresult.com/rrb-railway-section-controller-2026/) | - | Updated (1x) | 2026-12-18 10:58:35 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-gorakhpur-recruitment-2026-project-research-scientist-3091940) | - | New | 2026-12-18 10:13:31 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/punjabi-university-senior-fellow-history-recruitment-2026-3091932) | - | New | 2026-12-18 10:13:31 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/civil-hospital-raigad-alibag-recruitment-2026-counsellor-3091938) | - | New | 2026-12-18 10:13:31 UTC |
@@ -141,16 +154,3 @@ _Last updated: 2026-12-18 10:13:33 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-block-manager-farm-livelihoods-recruitment-2026-3091701) | - | New | 2026-12-17 20:53:29 UTC |
 | `rojgarresult_latest` | [UPSSSC Lekhpal Final Result 2026](https://rojgarresult.com/upsssc-lekhpal-advt-02-exam-2025/) | - | New | 2026-12-17 18:47:47 UTC |
 | `rojgarresult_latest` | [UPSSSC Senior Instructor Cadre Eligibility Result 2026](https://rojgarresult.com/upsssc-senior-instructor-cadre-2026/) | - | New | 2026-12-17 18:47:47 UTC |
-| `rojgarresult_latest` | [UPCSFFL UP Sugar Corp Chemist and Accountant Online Form 2026](https://rojgarresult.com/upcsffl-up-sugar-corp-2026/) | - | New | 2026-12-17 16:45:40 UTC |
-| `rojgarresult_latest` | [Uttar Pradesh Cooperative Sugar Factories Federation Limited 2026](https://rojgarresult.com/up-cooperative-sugar-factories-2026/) | - | New | 2026-12-17 15:18:13 UTC |
-| `rojgarresult_latest` | [UPSSSC Junior Engineer Agriculture Eligibility Result 2026 for 134 Post](https://rojgarresult.com/upsssc-junior-engineer-agriculture-2026/) | - | New | 2026-12-17 15:18:13 UTC |
-| `sci_recruitments` | [Link to view Score Card for the posts of Junior Court Assistant-cum-Junior Programmer and Senior Court Assistant-cum-Senior Programmer held on 21.10.2026 and 02.11.2026, respectively](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121739-1.pdf) | - | New | 2026-12-17 14:27:48 UTC |
-| `sci_recruitments` | [Link to view Score Card of Written Test for the posts of Assistant Director (Ex-cadre), Supreme Court Museum and Senior Court Assistant (Ex-cadre), Supreme Court Museum held on 27.10.2026](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121739.pdf) | - | New | 2026-12-17 14:27:48 UTC |
-| `rojgarresult_latest` | [UPSC Engineering Services Final Result 2026](https://rojgarresult.com/upsc-engineering-services-mains-admit-card/) | - | New | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UP Police SI Confidential / ASI Clerk and Account Online Form 2026 / Last Date :17/01/2027](https://www.sarkariresult.com/2027/up-police-si-asi-01-2026/) | - | New | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [Goa SSC GSSC Various Post Online Form 2026 / Last Date : 04/01/2027](https://www.sarkariresult.com/2026/goa-gssc-advt-05-06-2026/) | - | New | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPSSSC Excise Constable Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-excise-constable-08-exam2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [State Bank of India SBI Apprentices Online Form 2026](https://www.sarkariresult.com/bank/sbi-apprentices-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [Bank of Baroda Apprentices Online Form 2026](https://www.sarkariresult.com/bank/bob-apprentices-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPSSSC UP Vidhan Bhawan Guard / Fireman Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-vidhan-09-exam-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [Coal India CIL Management Trainee Online Form 2026](https://www.sarkariresult.com/2026/coal-india-mt-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
