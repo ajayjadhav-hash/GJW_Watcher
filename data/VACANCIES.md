@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 15:42:52 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 16:25:10 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/malda-medical-college-recruitment-2026-data-entry-officer-3092157) | - | New | 2026-12-18 16:25:04 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-chandrapur-data-entry-operator-recruitment-2026-3092155) | - | New | 2026-12-18 16:25:04 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-para-legal-volunteers-recruitment-2026-3092153) | - | New | 2026-12-18 16:25:04 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/college-of-art-delhi-recruitment-2026-peon-carpenter-attendant-3092151) | - | New | 2026-12-18 16:25:04 UTC |
 | `rojgarresult_latest` | [Coast Guard Navik Yantrik CGEPT Answer Key 2026](https://rojgarresult.com/coast-guard-navik-yantrik-2026/) | - | New | 2026-12-18 15:42:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/abv-iiitm-gwalior-project-assistant-recruitment-2026-3092149) | - | New | 2026-12-18 15:42:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-cimfr-recruitment-2026-project-associate-project-assistant-3092137) | - | New | 2026-12-18 15:42:50 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-18 15:42:52 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-warangal-para-legal-volunteers-recruitment-2026-3091906) | - | New | 2026-12-18 08:30:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bhel-recruitment-2026-lead-consultant-sr-consultant-3091908) | - | New | 2026-12-18 08:30:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/art-and-culture-tn-recruitment-2026-dance-teacher-3091912) | - | New | 2026-12-18 08:30:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-malshiras-recruitment-2026-revenue-sevak-kotwal-3091910) | - | New | 2026-12-18 08:30:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-recruitment-2026-project-associate-project-assistant-3091894) | - | New | 2026-12-18 08:30:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gujarat-high-court-recruitment-2026-3091904) | - | New | 2026-12-18 08:30:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiasl-chief-human-resources-officer-recruitment-2026-3091892) | - | New | 2026-12-18 08:30:46 UTC |
