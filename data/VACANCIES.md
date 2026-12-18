@@ -1,9 +1,21 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 09:23:43 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 10:13:33 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-gorakhpur-recruitment-2026-project-research-scientist-3091940) | - | New | 2026-12-18 10:13:31 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/punjabi-university-senior-fellow-history-recruitment-2026-3091932) | - | New | 2026-12-18 10:13:31 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/civil-hospital-raigad-alibag-recruitment-2026-counsellor-3091938) | - | New | 2026-12-18 10:13:31 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-lakhandur-recruitment-2026-revenue-servant-mahsul-sevak-3091942) | - | New | 2026-12-18 10:13:31 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpeda-director-recruitment-2026-3091930) | - | New | 2026-12-18 10:13:31 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cvv-assistant-director-sports-physical-education-recruitment-2026-3091944) | - | New | 2026-12-18 10:13:31 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cci-consultant-information-technology-recruitment-2026-3091934) | - | New | 2026-12-18 10:13:31 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dop-gnctd-director-of-prosecution-recruitment-2026-3091936) | - | New | 2026-12-18 10:13:31 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nitrd-recruitment-2026-senior-resident-3091946) | - | New | 2026-12-18 10:13:31 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apsc-assistant-accounts-officer-recruitment-2026-3091948) | - | New | 2026-12-18 10:13:31 UTC |
+| `rojgarresult_latest` | [CLAT Admission 2027 Result](https://rojgarresult.com/clat-2026/) | - | Updated (1x) | 2026-12-18 10:13:31 UTC |
+| `rojgarresult_latest` | [IBPS RRB XV Gramin Bank Scale II and III Admit Card / Scale I Score Card](https://rojgarresult.com/ibps-rrb-xv-2026/) | - | Updated (4x) | 2026-12-18 10:13:31 UTC |
 | `rojgarresult_latest` | [IIM Sambalpur Various Post Online Form 2026](https://rojgarresult.com/iim-sambalpur-various-post-2026/) | - | New | 2026-12-18 09:23:42 UTC |
 | `rojgarresult_latest` | [Rajasthan High Court Stenographer Final Result 2026 for 163 Post](https://rojgarresult.com/rajasthan-high-court-stenographer-2026/) | - | New | 2026-12-18 09:23:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-project-assistant-pa-recruitment-2026-3091921) | - | New | 2026-12-18 09:23:41 UTC |
@@ -142,15 +154,3 @@ _Last updated: 2026-12-18 09:23:43 UTC | Showing latest 150 entries._
 | `sarkariresult_latest` | [Bank of Baroda Apprentices Online Form 2026](https://www.sarkariresult.com/bank/bob-apprentices-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
 | `sarkariresult_latest` | [UPSSSC UP Vidhan Bhawan Guard / Fireman Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-vidhan-09-exam-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
 | `sarkariresult_latest` | [Coal India CIL Management Trainee Online Form 2026](https://www.sarkariresult.com/2026/coal-india-mt-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [NALCO Non Executive Online Form 2026](https://www.sarkariresult.com/2026/nalco-non-executive-may26/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [Railway RRB ALP CEN 01/2026 Online Form](https://www.sarkariresult.com/railway/rrb-alp-cen-01-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [Navy 10+2 B.Tech Entry Online Form 2026](https://www.sarkariresult.com/force/navy-btech-jan2027/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [AFCAT 02/2026 Online Form](https://www.sarkariresult.com/force/afcat-02-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [NTA CSIR UGC NET June 2026 Online Form](https://www.sarkariresult.com/2026/nta-csir-net-june2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPPSC LT Grade Assistant Teacher Mains Online Form 2026](https://www.sarkariresult.com/2025/uppsc-lt-grade-teacher-2025/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [MPESB Primary Teacher PSTST 2025 Update Qualification](https://www.sarkariresult.com/mp/mp-primary-teacher-pstst-2025/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [SSC Combined Graduate Level CGL Online Form 2026](https://www.sarkariresult.com/ssc/ssc-cgl-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [Jharkhand Teacher Eligibility Test JHTET Online Form 2026](https://www.sarkariresult.com/2026/jac-jhtet-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPSSSC Lower PCS Graduate Level Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-lower-07-exam-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [Railway RRB Technician CEN 02/2026 Online Form](https://www.sarkariresult.com/railway/rrb-technician-cen-02-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
-| `sarkariresult_latest` | [UPSSSC Forest Guard Online Form 2026](https://www.sarkariresult.com/upsssc/upsssc-forest-guard-12-exam-2026/) | - | Updated (1x) | 2026-12-17 14:27:48 UTC |
