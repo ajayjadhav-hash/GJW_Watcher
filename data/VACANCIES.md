@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 10:58:36 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 11:37:13 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/west-bengal-fire-emergency-services-auxiliary-fire-recruitment-2026-3091974) | - | New | 2026-12-18 11:37:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpkv-recruitment-2026-young-professional-senior-research-fellow-3091976) | - | New | 2026-12-18 11:37:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mbpa-chief-engineer-recruitment-2026-3091980) | - | New | 2026-12-18 11:37:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-manager-career-development-cell-recruitment-2026-3091978) | - | New | 2026-12-18 11:37:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nddtc-aiims-project-technical-support-iii-recruitment-2026-3091984) | - | New | 2026-12-18 11:37:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bodoland-university-recruitment-2026-field-worker-project-assistant-3091982) | - | New | 2026-12-18 11:37:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-hbch-varanasi-emergency-medical-officer-recruitment-2026-3091972) | - | New | 2026-12-18 10:58:35 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-punjab-scientific-officer-healthcare-data-recruitment-2026-3091962) | - | New | 2026-12-18 10:58:35 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-sangrur-scientific-assistant-nuclear-medicine-recruitment-2026-3091964) | - | New | 2026-12-18 10:58:35 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-18 10:58:36 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-district-manager-farm-livelihood-recruitment-2026-3091689) | - | New | 2026-12-17 20:53:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-taluk-program-manager-recruitment-2026-3091691) | - | New | 2026-12-17 20:53:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-block-technical-coordinator-enterprise-recruitment-2026-3091693) | - | New | 2026-12-17 20:53:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-block-manager-non-farm-livelihood-recruitment-2026-3091695) | - | New | 2026-12-17 20:53:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-cluster-supervisor-skill-recruitment-2026-3091697) | - | New | 2026-12-17 20:53:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ppsm-post-doctoral-fellow-recruitment-2026-3091699) | - | New | 2026-12-17 20:53:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nrlm-karnataka-block-manager-farm-livelihoods-recruitment-2026-3091701) | - | New | 2026-12-17 20:53:29 UTC |
-| `rojgarresult_latest` | [UPSSSC Lekhpal Final Result 2026](https://rojgarresult.com/upsssc-lekhpal-advt-02-exam-2025/) | - | New | 2026-12-17 18:47:47 UTC |
-| `rojgarresult_latest` | [UPSSSC Senior Instructor Cadre Eligibility Result 2026](https://rojgarresult.com/upsssc-senior-instructor-cadre-2026/) | - | New | 2026-12-17 18:47:47 UTC |
