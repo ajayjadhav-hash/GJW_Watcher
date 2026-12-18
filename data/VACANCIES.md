@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 21:12:29 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-18 23:28:49 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sarkariresult_latest` | [Indian Navy 10+2 B.Tech Entry July 2027 Online Form 2026 / Last Date : 11/01/2027](https://www.sarkariresult.com/2026/navy-btech-entry-july2027/) | - | New | 2026-12-18 23:28:48 UTC |
+| `sarkariresult_latest` | [HPRCA Clerk LDR Online Form 2026 / Last Date : 15/01/2027](https://www.sarkariresult.com/2026/hprca-clerk-ldr-advt-16-2026/) | - | New | 2026-12-18 23:28:48 UTC |
+| `sarkariresult_latest` | [RLBCAU Jhansi Teaching Post Online Form 2026 / Last Date : 24/12/2026](https://www.sarkariresult.com/2026/rlbcau-jhansi-teaching-post-dec26/) | - | New | 2026-12-18 23:28:48 UTC |
+| `sarkariresult_latest` | [HPRCA Fireman and Sub Fire Officer Online Form 2026 / Last Date : 15/01/2027](https://www.sarkariresult.com/2026/hprca-fireman-dec26/) | - | New | 2026-12-18 23:28:48 UTC |
+| `sarkariresult_latest` | [Bihar BSEIDC AE / JE Online Form 2026 / Last Date : 31/12/2026](https://www.sarkariresult.com/2026/bihar-bseidc-ae-je-dec26/) | - | New | 2026-12-18 23:28:48 UTC |
+| `sarkariresult_latest` | [CGSSB Sub Engineer Online Form 2026 / Last Date : 08/01/2027](https://www.sarkariresult.com/2026/cgssb-sub-engineer-dec26/) | - | New | 2026-12-18 23:28:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-recruitment-2026-young-professional-ii-young-professional-i-3092175) | - | New | 2026-12-18 23:28:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iasri-recruitment-2026-young-professional-it-professional-3092173) | - | New | 2026-12-18 21:12:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iipa-recruitment-2026-office-cum-documentation-assistant-3092169) | - | New | 2026-12-18 20:31:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iipa-recruitment-2026-research-assistant-data-analyst-3092171) | - | New | 2026-12-18 20:31:25 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-18 21:12:29 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cvv-assistant-director-sports-physical-education-recruitment-2026-3091944) | - | New | 2026-12-18 10:13:31 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cci-consultant-information-technology-recruitment-2026-3091934) | - | New | 2026-12-18 10:13:31 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dop-gnctd-director-of-prosecution-recruitment-2026-3091936) | - | New | 2026-12-18 10:13:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nitrd-recruitment-2026-senior-resident-3091946) | - | New | 2026-12-18 10:13:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apsc-assistant-accounts-officer-recruitment-2026-3091948) | - | New | 2026-12-18 10:13:31 UTC |
-| `rojgarresult_latest` | [CLAT Admission 2027 Result](https://rojgarresult.com/clat-2026/) | - | Updated (1x) | 2026-12-18 10:13:31 UTC |
-| `rojgarresult_latest` | [IBPS RRB XV Gramin Bank Scale II and III Admit Card / Scale I Score Card](https://rojgarresult.com/ibps-rrb-xv-2026/) | - | Updated (4x) | 2026-12-18 10:13:31 UTC |
-| `rojgarresult_latest` | [IIM Sambalpur Various Post Online Form 2026](https://rojgarresult.com/iim-sambalpur-various-post-2026/) | - | New | 2026-12-18 09:23:42 UTC |
-| `rojgarresult_latest` | [Rajasthan High Court Stenographer Final Result 2026 for 163 Post](https://rojgarresult.com/rajasthan-high-court-stenographer-2026/) | - | New | 2026-12-18 09:23:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-project-assistant-pa-recruitment-2026-3091921) | - | New | 2026-12-18 09:23:41 UTC |
