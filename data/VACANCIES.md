@@ -1,9 +1,18 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 17:33:12 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 19:25:09 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sarkariresult_latest` | [NIPER Hyderabad Various Post Online Form 2027 / Last Date : 10/01/2027](https://www.sarkariresult.com/2026/niper-hyderabad-various-post-dec26/) | - | New | 2026-12-19 19:25:08 UTC |
+| `sarkariresult_latest` | [IPPB Junior Associate and Assistant Manager Online Form 2026 / Last Date : 10/01/2027](https://www.sarkariresult.com/2026/ippb-ja-am-dec-2026/) | - | New | 2026-12-19 19:25:08 UTC |
+| `sarkariresult_latest` | [508 Army Base Workshop Chheoki Prayagraj Online Form 2026 / Last Date : 27/12/2026](https://www.sarkariresult.com/2026/508-army-base-workshop-2026/) | - | New | 2026-12-19 19:25:08 UTC |
+| `sarkariresult_latest` | [ECIL Executive Various Post Online Form 2026 / Last Date : 08/01/2026](https://www.sarkariresult.com/2026/ecil-advt-no-13-14-2026/) | - | New | 2026-12-19 19:25:08 UTC |
+| `sarkariresult_latest` | [NHPC Apprentice Online Form 2026 / Last Date : 15/12/2026](https://www.sarkariresult.com/2026/nhpc-apprentice-dec-2026/) | - | New | 2026-12-19 19:25:08 UTC |
+| `sarkariresult_latest` | [MDL Mazagon Dock Apprentice Online Form 2026 / Last Date : 06/01/2027](https://www.sarkariresult.com/2026/mdl-mazagon-apprentices-dec26/) | - | New | 2026-12-19 19:25:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aic-stpinext-chief-operating-officer-coo-recruitment-2026-3092348) | - | New | 2026-12-19 19:25:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gmc-multi-purpose-assistant-recruitment-2026-3092350) | - | New | 2026-12-19 19:25:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gmc-office-assistant-recruitment-2026-3092352) | - | New | 2026-12-19 19:25:08 UTC |
 | `rojgarresult_latest` | [IBPS Clerk XVI Mains Admit Card 2026 for 11403 Post](https://rojgarresult.com/ibps-clerk-xvi-2026/) | - | Updated (1x) | 2026-12-19 17:33:10 UTC |
 | `rojgarresult_latest` | [UPESSC UP PGT Teacher Answer Key 2026 for 2607 Post](https://rojgarresult.com/upessc-up-pgt-teacher-2026/) | - | Updated (2x) | 2026-12-19 17:01:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/abvmu-recruitment-2026-professor-associate-professor-3092346) | - | New | 2026-12-19 15:51:59 UTC |
@@ -145,12 +154,3 @@ _Last updated: 2026-12-19 17:33:12 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-iiim-project-associate-i-pat-i-recruitment-2026-3092133) | - | New | 2026-12-18 15:03:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spu-mandi-guest-faculty-recruitment-2026-3092123) | - | New | 2026-12-18 15:03:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mhu-recruitment-2026-store-keeper-accountant-3092135) | - | New | 2026-12-18 15:03:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niper-hajipur-project-research-scientist-i-recruitment-2026-3092119) | - | New | 2026-12-18 15:03:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-dibrugarh-office-assistant-ladcs-recruitment-2026-3092109) | - | New | 2026-12-18 15:03:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-commissioner-kokrajhar-recruitment-2026-accountant-3092113) | - | New | 2026-12-18 15:03:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sub-divisional-magistrate-faizpur-police-patil-recruitment-2026-3092117) | - | New | 2026-12-18 15:03:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdo-amalner-police-patil-recruitment-2026-3092127) | - | New | 2026-12-18 15:03:03 UTC |
-| `rojgarresult_latest` | [ISRO URSC Technician B, Driver Exam City Details 2026](https://rojgarresult.com/isro-ursc-technician-b-driver-2026/) | - | Updated (1x) | 2026-12-18 15:03:03 UTC |
-| `rojgarresult_latest` | [UP ECCE Educator Online Form 2026 / Saharanpur, Balrampur, Ballia](https://rojgarresult.com/up-ecce-educator-2026/) | - | Updated (5x) | 2026-12-18 15:03:03 UTC |
-| `rojgarresult_latest` | [MDL Mazagon Dock Apprentice Online Form 2026 for 200 Post](https://rojgarresult.com/mdl-mazagon-dock-apprentice-2026/) | - | New | 2026-12-18 14:14:45 UTC |
-| `rojgarresult_latest` | [SSC MTS Multi Tasking Staff Havaldar Final Result 2026](https://rojgarresult.com/ssc-mts-havaldar-2025/) | - | New | 2026-12-18 14:14:45 UTC |
