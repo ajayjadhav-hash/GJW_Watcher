@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 15:15:30 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 15:52:01 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/abvmu-recruitment-2026-professor-associate-professor-3092346) | - | New | 2026-12-19 15:51:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upums-junior-research-assistant-recruitment-2026-3092344) | - | New | 2026-12-19 15:15:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kv-gachibowli-special-educator-recruitment-2026-3092332) | - | New | 2026-12-19 15:15:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/skrau-young-professional-ii-recruitment-2026-3092340) | - | New | 2026-12-19 15:15:28 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-19 15:15:30 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [SSC MTS Multi Tasking Staff Havaldar Final Result 2026](https://rojgarresult.com/ssc-mts-havaldar-2025/) | - | New | 2026-12-18 14:14:45 UTC |
 | `rojgarresult_latest` | [Railway RRB NTPC Graduate Level Final Result 2026 / CEN 06/2025](https://rojgarresult.com/railway-rrb-ntpc-graduate-cen-06-2025/) | - | New | 2026-12-18 14:14:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/block-development-officer-matiali-superintendent-recruitment-2026-3092067) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-kolkata-para-legal-volunteer-adhikar-mitra-recruitment-2026-3092103) | - | New | 2026-12-18 14:14:45 UTC |
