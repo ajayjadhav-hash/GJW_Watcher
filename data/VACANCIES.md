@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 11:59:58 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 12:44:53 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-kashipur-project-associate-recruitment-2026-3092306) | - | New | 2026-12-19 12:44:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-junior-research-fellow-jrf-recruitment-2026-3092297) | - | New | 2026-12-19 12:44:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-jra-computer-science-and-engineering-recruitment-2026-3092299) | - | New | 2026-12-19 12:44:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-recruitment-2026-junior-resident-non-pg-junior-resident-3092302) | - | New | 2026-12-19 12:44:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sndt-women-s-university-recruitment-2026-assistant-professor-3092304) | - | New | 2026-12-19 12:44:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ggh-kakinada-cardiologist-recruitment-2026-3092310) | - | New | 2026-12-19 12:44:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-recruitment-2026-junior-technical-assistant-3092312) | - | New | 2026-12-19 12:44:52 UTC |
 | `rojgarresult_latest` | [UPPSC Civil Judge PCS J Pre Online Form 2026 for 365 Post](https://rojgarresult.com/uppsc-civil-judge-2026/) | - | New | 2026-12-19 11:59:57 UTC |
 | `rojgarresult_latest` | [ECIL Various Post Online Form 2026](https://rojgarresult.com/ecil-various-post-2026/) | - | New | 2026-12-19 11:59:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kannur-university-assistant-engineer-civil-recruitment-2026-3092292) | - | New | 2026-12-19 11:59:56 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-19 11:59:58 UTC | Showing latest 150 entries._
 | `nalco_careers` | [MSME Discount for Sale of Chemical Products to MSME Units in the Domestic Market (PDF, 289.5 KB) 13/03/2026 /](https://nalcoindia.com/wp-content/uploads/2026/03/MSME-Discount-for-Sale-of-Chemical-Products-to-MSME-units-in-Domestic-Market-NALCO-Website-F.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
 | `nalco_careers` | [Kind Attention Shareholders: 100 days Campaign “Saksham Niveshak” (PDF, 2.3 MB) 15/04/2026 /](https://nalcoindia.com/wp-content/uploads/2026/04/Letter.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
 | `nalco_careers` | [EOI for Empanelment of Scheduled Commercial Banks for Investment of surplus fund in term deposits (PDF, 98.8 KB) 04/05/2026 /](https://nalcoindia.com/wp-content/uploads/2026/05/EOI-for-Empanelment-of-Scheduled-Commercial-Banks-for-Investment-04-05-26.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
-| `nalco_careers` | [EOI for Smelter Improvement Projects (PDF, 303.8 KB) 19/05/2026 /](https://nalcoindia.com/wp-content/uploads/2026/05/EoI-for-smelter-improvement-projects.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
-| `nalco_careers` | [Engagement of Consultant for Preparation of Roadmap and Implementation of Digital Transformation (Industry 4.0) (PDF, 219.8 KB) 17/07/2026 /](https://nalcoindia.com/wp-content/uploads/2026/07/NALCO-LIVE-TENDER-1.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
-| `nalco_careers` | [45th Annual Report 2025-26 (PDF, 18.8 MB) 07/08/2026 /](https://nalcoindia.com/wp-content/uploads/2026/08/45th-Annual-Report-2025-26.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
-| `nalco_careers` | [EoI for Setting up of Manufacturing Facilities / Securing Supply Chains for Aluminum Fluoride (Alf3) (PDF, 860.2 KB) 18/09/2026 /](https://nalcoindia.com/wp-content/uploads/2026/09/NALCO_EoI-AlF3-1.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
-| `nalco_careers` | [EoI for Setting up of Manufacturing Facilities / Securing Supply Chains for Calcined Petroleum Coke (CP Coke) (PDF, 833.4 KB) 18/09/2026 /](https://nalcoindia.com/wp-content/uploads/2026/09/NALCO_EoI-CPC-1.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
-| `nalco_careers` | [EoI for Setting up of Manufacturing Facilities / Securing Supply Chains for Coal Tar Pitch (CT Pitch) (PDF, 427.9 KB) 18/09/2026 /](https://nalcoindia.com/wp-content/uploads/2026/09/NALCO_EoI-CTP-1.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
-| `nalco_careers` | [EoI for Empanelment of Consultants for preparation of PFR,TEFR, DFR,DPR and Financial Appraisal. (PDF, 292.8 KB) 19/11/2026 /](https://nalcoindia.com/wp-content/uploads/2026/11/EoI_Empanelment_of_Consultants.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
