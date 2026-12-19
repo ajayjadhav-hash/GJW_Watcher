@@ -1,9 +1,18 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 07:39:19 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 08:22:14 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `nalco_careers` | [Copyright Policy](https://nalcoindia.com/home/copyright-policy/) | - | New | 2026-12-19 08:22:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cet-adhoc-assistant-professor-recruitment-2026-3092246) | - | New | 2026-12-19 08:22:13 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chikkaballapur-district-court-recruitment-2026-peon-typist-3092242) | - | New | 2026-12-19 08:22:13 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-sonepat-deputy-registrar-recruitment-2026-3092249) | - | New | 2026-12-19 08:22:13 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-magistrate-kutch-recruitment-2026-additional-public-3092236) | - | New | 2026-12-19 08:22:13 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-magistrate-office-kutch-district-public-recruitment-2026-3092238) | - | New | 2026-12-19 08:22:13 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spmcil-sr-security-officer-coordination-recruitment-2026-3092244) | - | New | 2026-12-19 08:22:13 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jalgaon-district-police-patil-recruitment-2026-3092234) | - | New | 2026-12-19 08:22:13 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sainik-school-chhingchhip-recruitment-2026-lab-assistant-3092240) | - | New | 2026-12-19 08:22:13 UTC |
 | `ecil_careers` | [Advertisement](https://www.ecil.co.in/jobs/Advt_13_2026.pdf) | - | New | 2026-12-19 07:39:19 UTC |
 | `ecil_careers` | [Reprint Application](https://ecerecprd01.ecil.gov.in/ecilerec/reprint) | - | New | 2026-12-19 07:39:19 UTC |
 | `ecil_careers` | [Apply Online](https://ecerecprd01.ecil.gov.in/ecilerec) | - | New | 2026-12-19 07:39:19 UTC |
@@ -145,12 +154,3 @@ _Last updated: 2026-12-19 07:39:19 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-ayush-committee-east-singhbhum-yoga-recruitment-2026-3092014) | - | New | 2026-12-18 13:22:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nsic-consultant-law-recovery-recruitment-2026-3092032) | - | New | 2026-12-18 13:22:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-hindi-translator-consultant-recruitment-2026-3092065) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bsbb-project-associate-recruitment-2026-3092063) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iocl-recruitment-2026-trade-apprentice-3092050) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhs-recruitment-2026-specialist-medical-specialist-3092045) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/railtel-manager-marketing-recruitment-2026-3092057) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apjakgc-guest-visiting-faculty-chemistry-recruitment-2026-3092034) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bis-recruitment-2026-intern-3092006) | - | New | 2026-12-18 12:19:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-hyderabad-project-research-scientist-ii-recruitment-2026-3092008) | - | New | 2026-12-18 12:19:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-hingoli-revenue-servant-kotwal-recruitment-2026-3091993) | - | New | 2026-12-18 12:19:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/padmabhushan-vasantraodada-patil-mahavidyalaya-recruitment-2026-3092012) | - | New | 2026-12-18 12:19:29 UTC |
