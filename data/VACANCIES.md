@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 11:25:24 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 11:59:58 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UPPSC Civil Judge PCS J Pre Online Form 2026 for 365 Post](https://rojgarresult.com/uppsc-civil-judge-2026/) | - | New | 2026-12-19 11:59:57 UTC |
+| `rojgarresult_latest` | [ECIL Various Post Online Form 2026](https://rojgarresult.com/ecil-various-post-2026/) | - | New | 2026-12-19 11:59:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kannur-university-assistant-engineer-civil-recruitment-2026-3092292) | - | New | 2026-12-19 11:59:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hprca-assistant-forest-guards-recruitment-2026-3092294) | - | New | 2026-12-19 11:59:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icds-sankoo-anganwadi-helper-recruitment-2026-3092290) | - | New | 2026-12-19 11:25:23 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhqh-narayanpet-recruitment-2026-doctor-3092284) | - | New | 2026-12-19 10:54:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-berhampur-post-doctoral-research-fellow-recruitment-2026-3092282) | - | New | 2026-12-19 10:54:45 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-19 11:25:24 UTC | Showing latest 150 entries._
 | `nalco_careers` | [EoI for Setting up of Manufacturing Facilities / Securing Supply Chains for Calcined Petroleum Coke (CP Coke) (PDF, 833.4 KB) 18/09/2026 /](https://nalcoindia.com/wp-content/uploads/2026/09/NALCO_EoI-CPC-1.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
 | `nalco_careers` | [EoI for Setting up of Manufacturing Facilities / Securing Supply Chains for Coal Tar Pitch (CT Pitch) (PDF, 427.9 KB) 18/09/2026 /](https://nalcoindia.com/wp-content/uploads/2026/09/NALCO_EoI-CTP-1.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
 | `nalco_careers` | [EoI for Empanelment of Consultants for preparation of PFR,TEFR, DFR,DPR and Financial Appraisal. (PDF, 292.8 KB) 19/11/2026 /](https://nalcoindia.com/wp-content/uploads/2026/11/EoI_Empanelment_of_Consultants.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
-| `sbi_careers` | [INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/SCO_20_INT_SCH_NEW.pdf/6eb636f3-91fc-c8f8-ac95-99de89d88da2?t=1797598436646) | - | New | 2026-12-18 13:22:12 UTC |
-| `sci_recruitments` | [Link to download Admit Card for the post of Court Assistant (Technical Assistant-cum-Programmer) Examination](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121880.pdf) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sgpgims-project-research-scientist-ii-non-medical-recruitment-2026-3092020) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niper-raebareli-recruitment-2026-project-technical-support-iii-3092022) | - | New | 2026-12-18 13:22:12 UTC |
