@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 04:44:29 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 05:59:29 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-jalandhar-faculty-recruitment-2026-3092184) | - | New | 2026-12-19 05:59:27 UTC |
+| `rojgarresult_latest` | [HTET Admit Card 2026 / Teacher Eligibility Test](https://rojgarresult.com/htet-2026/) | - | Updated (2x) | 2026-12-19 05:59:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aau-recruitment-2026-junior-research-fellow-field-assistant-3092180) | - | New | 2026-12-19 04:44:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sainik-school-amethi-recruitment-2026-tgt-pem-pti-cum-matron-3092177) | - | New | 2026-12-19 04:44:27 UTC |
 | `rojgarresult_latest` | [BPSC AES Assistant Environmental Scientist Interview Schedule 2026 Adv No 88/2025](https://rojgarresult.com/bpsc-aes-2025/) | - | Updated (2x) | 2026-12-19 04:44:27 UTC |
@@ -151,6 +153,4 @@ _Last updated: 2026-12-19 04:44:29 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-assistant-manager-career-development-cell-recruitment-2026-3091968) | - | New | 2026-12-18 10:58:35 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-project-scientist-recruitment-2026-3091956) | - | New | 2026-12-18 10:58:35 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/assam-university-digital-archivist-field-assistant-recruitment-2026-3091970) | - | New | 2026-12-18 10:58:35 UTC |
-| `rojgarresult_latest` | [HTET Admit Card Notice 2026 / Teacher Eligibility Test](https://rojgarresult.com/htet-2026/) | - | Updated (1x) | 2026-12-18 10:58:35 UTC |
 | `rojgarresult_latest` | [RRB Railway Section Controller Result 2026](https://rojgarresult.com/rrb-railway-section-controller-2026/) | - | Updated (1x) | 2026-12-18 10:58:35 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-gorakhpur-recruitment-2026-project-research-scientist-3091940) | - | New | 2026-12-18 10:13:31 UTC |
