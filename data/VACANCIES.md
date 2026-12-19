@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-18 23:28:49 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 03:17:42 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `indgovtjobs_latest` | [NLC India Limited](https://www.indgovtjobs.in/2026/10/nlc-india-limited-executive-recruitment.html) | - | New | 2026-12-19 03:17:40 UTC |
+| `indgovtjobs_latest` | [Eastern Railway](https://www.indgovtjobs.in/2026/12/eastern-railway-apprentice-recruitment.html) | - | New | 2026-12-19 03:17:40 UTC |
+| `indgovtjobs_latest` | [Mazagon Dock Limited](https://www.indgovtjobs.in/2026/12/mdl-apprentice-recruitment.html) | - | New | 2026-12-19 03:17:40 UTC |
+| `indgovtjobs_latest` | [Indian Navy](https://www.indgovtjobs.in/2026/12/indian-navy-102-btech-cadet-entry.html) | - | New | 2026-12-19 03:17:40 UTC |
 | `sarkariresult_latest` | [Indian Navy 10+2 B.Tech Entry July 2027 Online Form 2026 / Last Date : 11/01/2027](https://www.sarkariresult.com/2026/navy-btech-entry-july2027/) | - | New | 2026-12-18 23:28:48 UTC |
 | `sarkariresult_latest` | [HPRCA Clerk LDR Online Form 2026 / Last Date : 15/01/2027](https://www.sarkariresult.com/2026/hprca-clerk-ldr-advt-16-2026/) | - | New | 2026-12-18 23:28:48 UTC |
 | `sarkariresult_latest` | [RLBCAU Jhansi Teaching Post Online Form 2026 / Last Date : 24/12/2026](https://www.sarkariresult.com/2026/rlbcau-jhansi-teaching-post-dec26/) | - | New | 2026-12-18 23:28:48 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-18 23:28:49 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/punjabi-university-senior-fellow-history-recruitment-2026-3091932) | - | New | 2026-12-18 10:13:31 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/civil-hospital-raigad-alibag-recruitment-2026-counsellor-3091938) | - | New | 2026-12-18 10:13:31 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-lakhandur-recruitment-2026-revenue-servant-mahsul-sevak-3091942) | - | New | 2026-12-18 10:13:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpeda-director-recruitment-2026-3091930) | - | New | 2026-12-18 10:13:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cvv-assistant-director-sports-physical-education-recruitment-2026-3091944) | - | New | 2026-12-18 10:13:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cci-consultant-information-technology-recruitment-2026-3091934) | - | New | 2026-12-18 10:13:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dop-gnctd-director-of-prosecution-recruitment-2026-3091936) | - | New | 2026-12-18 10:13:31 UTC |
