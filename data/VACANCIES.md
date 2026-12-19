@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 14:41:26 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 15:15:30 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upums-junior-research-assistant-recruitment-2026-3092344) | - | New | 2026-12-19 15:15:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kv-gachibowli-special-educator-recruitment-2026-3092332) | - | New | 2026-12-19 15:15:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/skrau-young-professional-ii-recruitment-2026-3092340) | - | New | 2026-12-19 15:15:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/thrissur-district-court-recruitment-2026-office-attendant-ameen-3092334) | - | New | 2026-12-19 15:15:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kudumbashree-buds-teacher-recruitment-2026-3092336) | - | New | 2026-12-19 15:15:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kssm-accounting-assistant-we-care-project-recruitment-2026-3092338) | - | New | 2026-12-19 15:15:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gujarat-university-recruitment-2026-teaching-assistant-3092330) | - | New | 2026-12-19 15:15:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bhagalpur-collectorate-recruitment-2026-case-worker-3092342) | - | New | 2026-12-19 15:15:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-associate-civil-engineering-recruitment-2026-3092324) | - | New | 2026-12-19 14:41:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-assistant-earth-sciences-recruitment-2026-3092326) | - | New | 2026-12-19 14:41:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-jrf-electronics-communication-engineering-recruitment-2026-3092328) | - | New | 2026-12-19 14:41:24 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-19 14:41:26 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [Railway RRB NTPC Graduate Level Final Result 2026 / CEN 06/2025](https://rojgarresult.com/railway-rrb-ntpc-graduate-cen-06-2025/) | - | New | 2026-12-18 14:14:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/block-development-officer-matiali-superintendent-recruitment-2026-3092067) | - | New | 2026-12-18 14:14:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-kolkata-para-legal-volunteer-adhikar-mitra-recruitment-2026-3092103) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-kashipur-recruitment-2026-academic-assistant-academic-associate-3092081) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rofpcl-accountant-recruitment-2026-3092075) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rofpcl-chief-executive-officer-ceo-recruitment-2026-3092085) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mssc-security-supervisory-officer-sso-recruitment-2026-3092089) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-chhatrapati-sambhajinagar-revenue-recruitment-2026-3092101) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-ipr-chair-humanities-and-social-sciences-recruitment-2026-3092073) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cmfri-junior-research-fellow-recruitment-2026-3092071) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csr-ti-project-assistant-recruitment-2026-3092079) | - | New | 2026-12-18 14:14:45 UTC |
