@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 08:22:14 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 09:02:46 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Integral Coach Factory ICF Apprentices Result 2026 for 1010 Post](https://rojgarresult.com/icf-apprentices-2026/) | - | New | 2026-12-19 09:02:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-aligarh-peshkar-recruitment-2026-3092258) | - | New | 2026-12-19 09:02:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-project-research-scientist-i-medical-recruitment-2026-3092254) | - | New | 2026-12-19 09:02:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-valsad-recruitment-2026-additional-public-prosecutor-3092262) | - | New | 2026-12-19 09:02:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/andhra-university-dpiit-ipr-chair-professor-recruitment-2026-3092260) | - | New | 2026-12-19 09:02:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ecil-recruitment-2026-general-manager-3092252) | - | New | 2026-12-19 09:02:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ecil-recruitment-2026-deputy-general-manager-senior-manager-3092256) | - | New | 2026-12-19 09:02:44 UTC |
 | `nalco_careers` | [Copyright Policy](https://nalcoindia.com/home/copyright-policy/) | - | New | 2026-12-19 08:22:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cet-adhoc-assistant-professor-recruitment-2026-3092246) | - | New | 2026-12-19 08:22:13 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chikkaballapur-district-court-recruitment-2026-peon-typist-3092242) | - | New | 2026-12-19 08:22:13 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-19 08:22:14 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-senior-resident-hpb-recruitment-2026-3092024) | - | New | 2026-12-18 13:22:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-office-lonar-recruitment-2026-kotwal-mahsul-sevak-3092028) | - | New | 2026-12-18 13:22:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/msacs-counselor-recruitment-2026-3092040) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-aundha-nagnath-revenue-sevak-kotwal-recruitment-2026-3092043) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cife-young-professional-i-yp-i-recruitment-2026-3092047) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cuk-recruitment-2026-resident-caretaker-for-boys-hostel-3092030) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ksec-technical-assistant-recruitment-2026-3092054) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-ayush-committee-east-singhbhum-yoga-recruitment-2026-3092014) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nsic-consultant-law-recovery-recruitment-2026-3092032) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-hindi-translator-consultant-recruitment-2026-3092065) | - | New | 2026-12-18 13:22:12 UTC |
