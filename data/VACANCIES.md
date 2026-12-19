@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 12:44:53 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 13:29:19 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sbi_careers` | [MANAGER (PRODUCT & RESEARCH ANALYST) - LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/sco_26_SELECT+list_MGR+.pdf/b3664467-873a-452e-8ef8-d5aff236f134?t=1797684672666) | - | New | 2026-12-19 13:29:17 UTC |
+| `sbi_careers` | [CHIEF MANAGER (PRODUCT & RESEARCH - FOREX & RUPEE DERIVATIVES) - LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/SCO_26_CMSelectlist.pdf/a344a66c-4b82-d5c7-ecb8-0eb02896fede?t=1797684766509) | - | New | 2026-12-19 13:29:17 UTC |
+| `rojgarresult_latest` | [IPPB Assistant Manager Junior Associate Online Form 2026 for 285 Post](https://rojgarresult.com/ippb-assistant-manager-junior-associate-2026/) | - | New | 2026-12-19 13:29:17 UTC |
+| `rojgarresult_latest` | [UPSRTC Driver Recruitment 2026 Apply Online Form](https://rojgarresult.com/upsrtc-driver-2026/) | - | Updated (1x) | 2026-12-19 13:29:17 UTC |
+| `rojgarresult_latest` | [SIDBI Assistant Manager Admit Card 2026 for 68 Post](https://rojgarresult.com/sidbi-assistant-manager-2026/) | - | Updated (1x) | 2026-12-19 13:29:17 UTC |
+| `rojgarresult_latest` | [RRB Railway Section Controller Score Card 2026](https://rojgarresult.com/rrb-railway-section-controller-2026/) | - | Updated (2x) | 2026-12-19 13:29:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-kashipur-project-associate-recruitment-2026-3092306) | - | New | 2026-12-19 12:44:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-junior-research-fellow-jrf-recruitment-2026-3092297) | - | New | 2026-12-19 12:44:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-jra-computer-science-and-engineering-recruitment-2026-3092299) | - | New | 2026-12-19 12:44:52 UTC |
@@ -55,7 +61,6 @@ _Last updated: 2026-12-19 12:44:53 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bsnl-chief-technology-officer-recruitment-2026-3092226) | - | New | 2026-12-19 07:39:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bihar-bseidc-ae-je-recruitment-2026-3092218) | - | New | 2026-12-19 07:39:18 UTC |
 | `rojgarresult_latest` | [Railway RRB NTPC Graduate Level Admit Card 2026 for 3548 Post](https://rojgarresult.com/railway-rrb-ntpc-graduate-level-06-2026/) | - | Updated (5x) | 2026-12-19 07:39:18 UTC |
-| `rojgarresult_latest` | [UPSRTC Driver Recruitment 2026](https://rojgarresult.com/upsrtc-driver-2026/) | - | New | 2026-12-19 06:48:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-senior-project-assistant-recruitment-2026-3092207) | - | New | 2026-12-19 06:48:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rishikesh-recruitment-2026-project-research-scientist-3092199) | - | New | 2026-12-19 06:48:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jjb-tamil-nadu-social-worker-member-recruitment-2026-3092209) | - | New | 2026-12-19 06:48:43 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-19 12:44:53 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [Indian Air Force Agniveer Vayu Exam Result 2026 / Intake 02/2027](https://rojgarresult.com/indian-air-force-agniveer-vayu-2026/) | - | Updated (1x) | 2026-12-18 14:14:45 UTC |
 | `rojgarresult_latest` | [Indian Air Force Airmen Group Y Medical Assistant Result 2026 / Intake 02/2027](https://rojgarresult.com/iaf-medical-assistant-2026/) | - | Updated (1x) | 2026-12-18 14:14:45 UTC |
 | `rojgarresult_latest` | [DSSSB Various Post Answer Key 2026](https://rojgarresult.com/dsssb-answer-key/) | - | Updated (1x) | 2026-12-18 14:14:45 UTC |
-| `rojgarresult_latest` | [UPSSSC Computer Cadre Mains Admit Card 2026](https://rojgarresult.com/upsssc-computer-cadre-2026/) | - | Updated (3x) | 2026-12-18 14:14:45 UTC |
-| `nalco_careers` | [FAQs (PDF, 241.1 KB)](https://nalcoindia.com/wp-content/uploads/2019/01/FAQ_NALCO_Website.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
-| `nalco_careers` | [MSME Discount for Sale of Chemical Products to MSME Units in the Domestic Market (PDF, 289.5 KB) 13/03/2026 /](https://nalcoindia.com/wp-content/uploads/2026/03/MSME-Discount-for-Sale-of-Chemical-Products-to-MSME-units-in-Domestic-Market-NALCO-Website-F.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
-| `nalco_careers` | [Kind Attention Shareholders: 100 days Campaign “Saksham Niveshak” (PDF, 2.3 MB) 15/04/2026 /](https://nalcoindia.com/wp-content/uploads/2026/04/Letter.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
-| `nalco_careers` | [EOI for Empanelment of Scheduled Commercial Banks for Investment of surplus fund in term deposits (PDF, 98.8 KB) 04/05/2026 /](https://nalcoindia.com/wp-content/uploads/2026/05/EOI-for-Empanelment-of-Scheduled-Commercial-Banks-for-Investment-04-05-26.pdf) | - | Updated (1x) | 2026-12-18 13:22:13 UTC |
