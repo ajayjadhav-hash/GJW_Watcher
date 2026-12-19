@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 17:01:46 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 17:33:12 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [IBPS Clerk XVI Mains Admit Card 2026 for 11403 Post](https://rojgarresult.com/ibps-clerk-xvi-2026/) | - | Updated (1x) | 2026-12-19 17:33:10 UTC |
 | `rojgarresult_latest` | [UPESSC UP PGT Teacher Answer Key 2026 for 2607 Post](https://rojgarresult.com/upessc-up-pgt-teacher-2026/) | - | Updated (2x) | 2026-12-19 17:01:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/abvmu-recruitment-2026-professor-associate-professor-3092346) | - | New | 2026-12-19 15:51:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upums-junior-research-assistant-recruitment-2026-3092344) | - | New | 2026-12-19 15:15:28 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-19 17:01:46 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [UP ECCE Educator Online Form 2026 / Saharanpur, Balrampur, Ballia](https://rojgarresult.com/up-ecce-educator-2026/) | - | Updated (5x) | 2026-12-18 15:03:03 UTC |
 | `rojgarresult_latest` | [MDL Mazagon Dock Apprentice Online Form 2026 for 200 Post](https://rojgarresult.com/mdl-mazagon-dock-apprentice-2026/) | - | New | 2026-12-18 14:14:45 UTC |
 | `rojgarresult_latest` | [SSC MTS Multi Tasking Staff Havaldar Final Result 2026](https://rojgarresult.com/ssc-mts-havaldar-2025/) | - | New | 2026-12-18 14:14:45 UTC |
-| `rojgarresult_latest` | [Railway RRB NTPC Graduate Level Final Result 2026 / CEN 06/2025](https://rojgarresult.com/railway-rrb-ntpc-graduate-cen-06-2025/) | - | New | 2026-12-18 14:14:45 UTC |
