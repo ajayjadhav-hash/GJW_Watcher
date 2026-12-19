@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 10:18:11 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 10:54:47 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhqh-narayanpet-recruitment-2026-doctor-3092284) | - | New | 2026-12-19 10:54:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-berhampur-post-doctoral-research-fellow-recruitment-2026-3092282) | - | New | 2026-12-19 10:54:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ippb-recruitment-2026-apply-online-for-285-assistant-manager-junior-associate-posts-3092278) | - | New | 2026-12-19 10:54:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/calicut-university-dtp-operator-cum-layout-designer-recruitment-2026-3092270) | - | New | 2026-12-19 10:18:10 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mguvv-recruitment-2026-guest-teacher-3092272) | - | New | 2026-12-19 10:18:10 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/degs-e-district-manager-recruitment-2026-3092275) | - | New | 2026-12-19 10:18:10 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-19 10:18:11 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sgpgims-project-research-scientist-ii-non-medical-recruitment-2026-3092020) | - | New | 2026-12-18 13:22:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niper-raebareli-recruitment-2026-project-technical-support-iii-3092022) | - | New | 2026-12-18 13:22:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-basic-education-officer-bahraich-recruitment-2026-academic-3092036) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shree-sachcha-adhyatma-sanskrit-mahavidyalaya-recruitment-2026-3092061) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-junior-research-fellow-jrf-recruitment-2026-3092016) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-recruitment-2026-project-associate-research-associate-3092026) | - | New | 2026-12-18 13:22:12 UTC |
