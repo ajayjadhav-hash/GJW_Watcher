@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 10:54:47 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 11:25:24 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icds-sankoo-anganwadi-helper-recruitment-2026-3092290) | - | New | 2026-12-19 11:25:23 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhqh-narayanpet-recruitment-2026-doctor-3092284) | - | New | 2026-12-19 10:54:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-berhampur-post-doctoral-research-fellow-recruitment-2026-3092282) | - | New | 2026-12-19 10:54:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ippb-recruitment-2026-apply-online-for-285-assistant-manager-junior-associate-posts-3092278) | - | New | 2026-12-19 10:54:45 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-19 10:54:47 UTC | Showing latest 150 entries._
 | `sci_recruitments` | [Link to download Admit Card for the post of Court Assistant (Technical Assistant-cum-Programmer) Examination](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121880.pdf) | - | New | 2026-12-18 13:22:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sgpgims-project-research-scientist-ii-non-medical-recruitment-2026-3092020) | - | New | 2026-12-18 13:22:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niper-raebareli-recruitment-2026-project-technical-support-iii-3092022) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-basic-education-officer-bahraich-recruitment-2026-academic-3092036) | - | New | 2026-12-18 13:22:12 UTC |
