@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 14:05:41 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 14:41:26 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-associate-civil-engineering-recruitment-2026-3092324) | - | New | 2026-12-19 14:41:24 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-assistant-earth-sciences-recruitment-2026-3092326) | - | New | 2026-12-19 14:41:24 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-jrf-electronics-communication-engineering-recruitment-2026-3092328) | - | New | 2026-12-19 14:41:24 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-para-legal-volunteer-recruitment-2026-3092320) | - | New | 2026-12-19 14:41:24 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kv-konni-recruitment-2026-tgt-prt-music-3092322) | - | New | 2026-12-19 14:41:24 UTC |
+| `rojgarresult_latest` | [CTET December 2026 Answer Key](https://rojgarresult.com/ctet-september-2026/) | - | Updated (3x) | 2026-12-19 14:41:24 UTC |
+| `rojgarresult_latest` | [AIBE All India Bar Exam XXII Result 2026](https://rojgarresult.com/aibe-xxii-2026/) | - | Updated (2x) | 2026-12-19 14:41:24 UTC |
 | `rojgarresult_latest` | [Kasturba Gandhi Balika Vidyalaya Sambhal Recruitment 2026](https://rojgarresult.com/kgbv-sambhal-2026/) | - | New | 2026-12-19 14:05:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-senior-resident-un-registered-recruitment-2026-3092318) | - | New | 2026-12-19 14:05:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-hyderabad-receptionist-cum-data-entry-operator-recruitment-2026-3092316) | - | New | 2026-12-19 14:05:40 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-19 14:05:41 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-ipr-chair-humanities-and-social-sciences-recruitment-2026-3092073) | - | New | 2026-12-18 14:14:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cmfri-junior-research-fellow-recruitment-2026-3092071) | - | New | 2026-12-18 14:14:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csr-ti-project-assistant-recruitment-2026-3092079) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kaim-recruitment-2026-technical-assistant-library-attendant-3092083) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gujarat-vidyapith-junior-research-fellow-jrf-recruitment-2026-3092099) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/edc-recruitment-2026-junior-assistant-trainee-3092097) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/anh-recruitment-2026-senior-resident-3092087) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nacin-executive-assistant-tax-assistant-lower-recruitment-2026-3092069) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/a-n-rd-directorate-mission-manager-pias-coordination-recruitment-2026-3092093) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhb-recruitment-2026-general-manager-and-assistant-general-manager-3092077) | - | New | 2026-12-18 14:14:45 UTC |
