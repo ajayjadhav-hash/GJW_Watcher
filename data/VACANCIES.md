@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 13:29:19 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 14:05:41 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Kasturba Gandhi Balika Vidyalaya Sambhal Recruitment 2026](https://rojgarresult.com/kgbv-sambhal-2026/) | - | New | 2026-12-19 14:05:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-senior-resident-un-registered-recruitment-2026-3092318) | - | New | 2026-12-19 14:05:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-hyderabad-receptionist-cum-data-entry-operator-recruitment-2026-3092316) | - | New | 2026-12-19 14:05:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zila-parishad-munger-head-clerk-pradhan-lipik-recruitment-2026-3092314) | - | New | 2026-12-19 14:05:40 UTC |
 | `sbi_careers` | [MANAGER (PRODUCT & RESEARCH ANALYST) - LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/sco_26_SELECT+list_MGR+.pdf/b3664467-873a-452e-8ef8-d5aff236f134?t=1797684672666) | - | New | 2026-12-19 13:29:17 UTC |
 | `sbi_careers` | [CHIEF MANAGER (PRODUCT & RESEARCH - FOREX & RUPEE DERIVATIVES) - LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/SCO_26_CMSelectlist.pdf/a344a66c-4b82-d5c7-ecb8-0eb02896fede?t=1797684766509) | - | New | 2026-12-19 13:29:17 UTC |
 | `rojgarresult_latest` | [IPPB Assistant Manager Junior Associate Online Form 2026 for 285 Post](https://rojgarresult.com/ippb-assistant-manager-junior-associate-2026/) | - | New | 2026-12-19 13:29:17 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-19 13:29:19 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nacin-executive-assistant-tax-assistant-lower-recruitment-2026-3092069) | - | New | 2026-12-18 14:14:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/a-n-rd-directorate-mission-manager-pias-coordination-recruitment-2026-3092093) | - | New | 2026-12-18 14:14:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhb-recruitment-2026-general-manager-and-assistant-general-manager-3092077) | - | New | 2026-12-18 14:14:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dccb-appraiser-recruitment-2026-3092095) | - | New | 2026-12-18 14:14:45 UTC |
-| `rojgarresult_latest` | [Indian Air Force Agniveer Vayu Exam Result 2026 / Intake 02/2027](https://rojgarresult.com/indian-air-force-agniveer-vayu-2026/) | - | Updated (1x) | 2026-12-18 14:14:45 UTC |
-| `rojgarresult_latest` | [Indian Air Force Airmen Group Y Medical Assistant Result 2026 / Intake 02/2027](https://rojgarresult.com/iaf-medical-assistant-2026/) | - | Updated (1x) | 2026-12-18 14:14:45 UTC |
-| `rojgarresult_latest` | [DSSSB Various Post Answer Key 2026](https://rojgarresult.com/dsssb-answer-key/) | - | Updated (1x) | 2026-12-18 14:14:45 UTC |
