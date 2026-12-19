@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-19 09:41:56 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-19 10:18:11 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/calicut-university-dtp-operator-cum-layout-designer-recruitment-2026-3092270) | - | New | 2026-12-19 10:18:10 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mguvv-recruitment-2026-guest-teacher-3092272) | - | New | 2026-12-19 10:18:10 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/degs-e-district-manager-recruitment-2026-3092275) | - | New | 2026-12-19 10:18:10 UTC |
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से प्रशिक्षित स्नातक शिक्षक (विशेष शिक्षक) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121933.pdf) | - | New | 2026-12-19 09:41:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-ngri-principal-project-associate-recruitment-2026-3092264) | - | New | 2026-12-19 09:41:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/alu-jaipur-vice-chancellor-recruitment-2026-3092266) | - | New | 2026-12-19 09:41:55 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-19 09:41:56 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shree-sachcha-adhyatma-sanskrit-mahavidyalaya-recruitment-2026-3092061) | - | New | 2026-12-18 13:22:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-junior-research-fellow-jrf-recruitment-2026-3092016) | - | New | 2026-12-18 13:22:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-recruitment-2026-project-associate-research-associate-3092026) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/one-stop-centre-coimbatore-recruitment-2026-case-worker-security-3092059) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-mohali-project-associate-ii-recruitment-2026-3092018) | - | New | 2026-12-18 13:22:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-teaching-assistant-zoology-recruitment-2026-3092038) | - | New | 2026-12-18 13:22:12 UTC |
