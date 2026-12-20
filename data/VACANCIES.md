@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-20 09:03:18 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-20 09:41:43 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdo-ambajogai-revenue-servant-kotwal-recruitment-2026-3092366) | - | New | 2026-12-20 09:41:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-uttarakhand-recruitment-2026-cardiologist-radiologist-3092362) | - | New | 2026-12-20 09:03:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sainik-school-nalanda-recruitment-2026-udc-band-master-3092364) | - | New | 2026-12-20 09:03:17 UTC |
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से प्राथमिक शिक्षक (विशेष शिक्षक) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122076.pdf) | - | New | 2026-12-20 07:33:41 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-20 09:03:18 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-arunachal-pradesh-associate-professor-recruitment-2026-3092141) | - | New | 2026-12-18 15:42:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sub-divisional-magistrate-office-erandol-police-patil-recruitment-2026-3092145) | - | New | 2026-12-18 15:42:50 UTC |
 | `rojgarresult_latest` | [Delhi AIIMS Junior Resident Online Form 2026 for 220 Post](https://rojgarresult.com/delhi-aiims-junior-resident-2026/) | - | New | 2026-12-18 15:03:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upsrtc-contract-driver-recruitment-2026-3092111) | - | New | 2026-12-18 15:03:03 UTC |
