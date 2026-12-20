@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-20 14:33:54 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-20 16:57:12 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sub-divisional-magistrate-office-pachora-police-patil-recruitment-2026-3092373) | - | New | 2026-12-20 16:57:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vssut-assist-chief-executive-officer-ceo-recruitment-2026-3092371) | - | New | 2026-12-20 14:33:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aps-mathura-cantt-recruitment-2026-udc-ldc-driver-3092368) | - | New | 2026-12-20 10:56:01 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdo-ambajogai-revenue-servant-kotwal-recruitment-2026-3092366) | - | New | 2026-12-20 09:41:42 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-20 14:33:54 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-child-protection-unit-panchkula-support-recruitment-2026-3092147) | - | New | 2026-12-18 15:42:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/prl-project-assistant-recruitment-2026-3092139) | - | New | 2026-12-18 15:42:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/andc-guest-faculty-recruitment-2026-3092143) | - | New | 2026-12-18 15:42:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-arunachal-pradesh-associate-professor-recruitment-2026-3092141) | - | New | 2026-12-18 15:42:50 UTC |
