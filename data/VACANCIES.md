@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-20 05:53:32 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-20 07:33:43 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से प्राथमिक शिक्षक (विशेष शिक्षक) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122076.pdf) | - | New | 2026-12-20 07:33:41 UTC |
+| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (कम्प्युटर विज्ञान) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122017.pdf) | - | New | 2026-12-20 07:33:41 UTC |
+| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से प्रशिक्षित स्नातक शिक्षक (कला शिक्षा/कला) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122022.pdf) | - | New | 2026-12-20 07:33:41 UTC |
+| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से प्रशिक्षित स्नातक शिक्षक (सामाजिक अध्ययन) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122040.pdf) | - | New | 2026-12-20 07:33:41 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pu-project-associate-i-recruitment-2026-3092360) | - | New | 2026-12-20 05:53:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ncpcr-recruitment-2026-young-professional-junior-consultant-3092358) | - | New | 2026-12-20 05:15:01 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vikram-dev-university-ombudsperson-recruitment-2026-3092356) | - | New | 2026-12-19 21:04:20 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-20 05:53:32 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upsrtc-contract-driver-recruitment-2026-3092111) | - | New | 2026-12-18 15:03:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-muzaffarnagar-para-legal-volunteers-recruitment-2026-3092131) | - | New | 2026-12-18 15:03:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dgft-young-professionals-recruitment-2026-3092125) | - | New | 2026-12-18 15:03:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhew-district-mission-coordinator-recruitment-2026-3092105) | - | New | 2026-12-18 15:03:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/scram-recruitment-2026-junior-engineer-project-assistant-3092107) | - | New | 2026-12-18 15:03:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sctimst-project-assistant-recruitment-2026-3092115) | - | New | 2026-12-18 15:03:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cusat-assistant-professor-computer-applications-recruitment-2026-3092121) | - | New | 2026-12-18 15:03:03 UTC |
