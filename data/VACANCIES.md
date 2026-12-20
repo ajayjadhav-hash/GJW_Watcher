@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-20 05:15:03 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-20 05:53:32 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pu-project-associate-i-recruitment-2026-3092360) | - | New | 2026-12-20 05:53:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ncpcr-recruitment-2026-young-professional-junior-consultant-3092358) | - | New | 2026-12-20 05:15:01 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vikram-dev-university-ombudsperson-recruitment-2026-3092356) | - | New | 2026-12-19 21:04:20 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lhmc-recruitment-2026-senior-resident-3092354) | - | New | 2026-12-19 21:04:20 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-20 05:15:03 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/scram-recruitment-2026-junior-engineer-project-assistant-3092107) | - | New | 2026-12-18 15:03:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sctimst-project-assistant-recruitment-2026-3092115) | - | New | 2026-12-18 15:03:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cusat-assistant-professor-computer-applications-recruitment-2026-3092121) | - | New | 2026-12-18 15:03:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-recruitment-2026-professor-assistant-professor-3092129) | - | New | 2026-12-18 15:03:03 UTC |
