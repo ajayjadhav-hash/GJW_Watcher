@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-21 04:52:42 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-21 05:51:10 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [सामग्री संग्रह नीति](https://kvs.gov.in/%e0%a4%b8%e0%a4%be%e0%a4%ae%e0%a4%97%e0%a5%8d%e0%a4%b0%e0%a5%80-%e0%a4%b8%e0%a4%82%e0%a4%97%e0%a5%8d%e0%a4%b0%e0%a4%b9-%e0%a4%a8%e0%a5%80%e0%a4%a4%e0%a4%bf/) | - | New | 2026-12-21 05:51:09 UTC |
+| `kvs_announcements` | [वेबसाइट सुरक्षा योजना](https://kvs.gov.in/%e0%a4%b5%e0%a5%87%e0%a4%ac%e0%a4%b8%e0%a4%be%e0%a4%87%e0%a4%9f-%e0%a4%b8%e0%a5%81%e0%a4%b0%e0%a4%95%e0%a5%8d%e0%a4%b7%e0%a4%be-%e0%a4%af%e0%a5%8b%e0%a4%9c%e0%a4%a8%e0%a4%be/) | - | New | 2026-12-21 05:51:09 UTC |
+| `kvs_announcements` | [सामग्री मॉडरेशन और अनुमोदन नीति (CMAP)](https://kvs.gov.in/%e0%a4%b8%e0%a4%be%e0%a4%ae%e0%a4%97%e0%a5%8d%e0%a4%b0%e0%a5%80-%e0%a4%ae%e0%a5%89%e0%a4%a1%e0%a4%b0%e0%a5%87%e0%a4%b6%e0%a4%a8-%e0%a4%94%e0%a4%b0-%e0%a4%85%e0%a4%a8%e0%a5%81%e0%a4%ae%e0%a5%8b/) | - | New | 2026-12-21 05:51:09 UTC |
+| `rojgarresult_latest` | [Kasturba Gandhi Balika Vidyalaya Jalaun Recruitment 2026](https://rojgarresult.com/kgbv-jalaun-2026/) | - | New | 2026-12-21 05:51:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vjti-mumbai-doctor-recruitment-2026-3092394) | - | New | 2026-12-21 05:51:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-kozhikode-executive-c-a-r-e-recruitment-2026-3092390) | - | New | 2026-12-21 05:51:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/508-army-base-workshop-apprentice-recruitment-2026-3092392) | - | New | 2026-12-21 05:51:09 UTC |
 | `rojgarresult_latest` | [Coconut Development Board Various Post Online Form 2026](https://rojgarresult.com/coconut-various-post-2026/) | - | New | 2026-12-21 04:52:40 UTC |
 | `rojgarresult_latest` | [JKSSB JE Junior Engineer Online Form 2026 for 127 Post](https://rojgarresult.com/jkssb-junior-engineer-2026/) | - | New | 2026-12-21 04:52:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aic-iiim-recruitment-2026-office-assistant-business-manager-3092386) | - | New | 2026-12-21 04:52:39 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-21 04:52:42 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iipa-recruitment-2026-research-assistant-data-analyst-3092171) | - | New | 2026-12-18 20:31:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gims-scientist-c-recruitment-2026-3092167) | - | New | 2026-12-18 19:12:26 UTC |
 | `rojgarresult_latest` | [NTA CMAT Admission 2027 Online Form](https://rojgarresult.com/cmat-2027/) | - | Updated (1x) | 2026-12-18 19:12:26 UTC |
-| `kvs_announcements` | [सीधी भर्ती के अंतर्गत चयनित अभ्यर्थियों द्वारा केंद्रीय विद्यालय / क्षेत्रीय कार्यालय के आवंटन हेतु वरीयता प्रस्तुत करने के संबंध में। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121857.pdf) | - | New | 2026-12-18 18:17:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nsc-delhi-recruitment-2026-trainee-craft-3092165) | - | New | 2026-12-18 18:17:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cbi-suaps-attender-sub-staff-recruitment-2026-3092163) | - | New | 2026-12-18 18:17:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-recruitment-2026-technician-junior-research-fellow-3092161) | - | New | 2026-12-18 17:41:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-recruitment-2026-project-associate-software-engineer-3092159) | - | New | 2026-12-18 17:03:30 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/malda-medical-college-recruitment-2026-data-entry-officer-3092157) | - | New | 2026-12-18 16:25:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-chandrapur-data-entry-operator-recruitment-2026-3092155) | - | New | 2026-12-18 16:25:04 UTC |
