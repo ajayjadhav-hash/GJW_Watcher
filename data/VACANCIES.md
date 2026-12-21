@@ -1,9 +1,29 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-21 08:17:23 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-21 09:27:02 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [SSC Delhi Police Constable Executive Final Result](https://rojgarresult.com/ssc-delhi-police-constable-executive-2025/) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-scientist-fellow-recruitment-2026-3092461) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mact-pilibhit-assistant-accountant-recruitment-2026-3092433) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnmc-amu-recruitment-2026-assistant-professor-senior-resident-3092455) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tgvvp-recruitment-2026-civil-assistant-surgeon-3092449) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tanuvas-recruitment-2026-project-associate-3092437) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/one-stop-centre-nagapattinam-security-ii-recruitment-2026-3092439) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nagapattinam-district-social-welfare-department-recruitment-2026-3092463) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-ils-senior-project-associate-recruitment-2026-3092441) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ouat-recruitment-2026-field-assistant-office-account-assistant-3092453) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ouat-recruitment-2026-computer-assistant-project-assistant-3092457) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-amravati-kotwal-recruitment-2026-3092445) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sub-divisional-officer-office-patoda-recruitment-2026-revenue-sevak-3092447) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdo-office-parli-vaijnath-revenue-servant-kotwal-recruitment-2026-3092451) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-tumsar-recruitment-2026-mahasul-sevak-3092465) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-sangrampur-recruitment-2026-mahsul-sevak-kotwal-3092469) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kerala-high-court-junior-technical-officer-recruitment-2026-3092443) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdau-junior-research-fellow-genetics-and-plant-recruitment-2026-3092467) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-recruitment-2026-project-research-scientist-3092435) | - | New | 2026-12-21 09:27:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igh-recruitment-2026-senior-resident-3092459) | - | New | 2026-12-21 09:27:00 UTC |
 | `rojgarresult_latest` | [HPRCA Assistant Forest Guards Online Form 2026 For 468 Post](https://rojgarresult.com/hprca-assistant-forest-guards-2026/) | - | New | 2026-12-21 08:17:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/team-yadadri-bhuvanagiri-recruitment-2026-3092430) | - | New | 2026-12-21 08:17:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlc-junior-engineer-trainee-recruitment-2027-3092407) | - | New | 2026-12-21 08:17:22 UTC |
@@ -134,23 +154,3 @@ _Last updated: 2026-12-21 08:17:23 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-senior-project-assistant-recruitment-2026-3092207) | - | New | 2026-12-19 06:48:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rishikesh-recruitment-2026-project-research-scientist-3092199) | - | New | 2026-12-19 06:48:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jjb-tamil-nadu-social-worker-member-recruitment-2026-3092209) | - | New | 2026-12-19 06:48:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-balangir-peer-supporter-recruitment-2026-3092197) | - | New | 2026-12-19 06:48:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bmc-sonologist-recruitment-2026-3092193) | - | New | 2026-12-19 06:48:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/maharashtra-cultural-affairs-department-recruitment-2026-apply-online-for-3-assistant-director-group-b-and-more-posts-3092203) | - | New | 2026-12-19 06:48:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-kalamnuri-revenue-sevak-kotwal-recruitment-2026-3092210) | - | New | 2026-12-19 06:48:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niftem-kundli-professional-executive-recruitment-2026-3092201) | - | New | 2026-12-19 06:48:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nsb-secretary-recruitment-2026-3092191) | - | New | 2026-12-19 06:48:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/maids-extern-bds-internship-recruitment-2026-3092195) | - | New | 2026-12-19 06:48:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tehsil-office-chandur-railway-revenue-servant-recruitment-2026-apply-online-3092213) | - | New | 2026-12-19 06:48:43 UTC |
-| `rojgarresult_latest` | [IIM CAT Final Answer Key 2026](https://rojgarresult.com/iim-cat-2026/) | - | Updated (2x) | 2026-12-19 06:48:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-jalandhar-faculty-recruitment-2026-3092184) | - | New | 2026-12-19 05:59:27 UTC |
-| `rojgarresult_latest` | [HTET Admit Card 2026 / Teacher Eligibility Test](https://rojgarresult.com/htet-2026/) | - | Updated (2x) | 2026-12-19 05:59:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aau-recruitment-2026-junior-research-fellow-field-assistant-3092180) | - | New | 2026-12-19 04:44:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sainik-school-amethi-recruitment-2026-tgt-pem-pti-cum-matron-3092177) | - | New | 2026-12-19 04:44:27 UTC |
-| `rojgarresult_latest` | [BPSC AES Assistant Environmental Scientist Interview Schedule 2026 Adv No 88/2025](https://rojgarresult.com/bpsc-aes-2025/) | - | Updated (2x) | 2026-12-19 04:44:27 UTC |
-| `indgovtjobs_latest` | [NLC India Limited](https://www.indgovtjobs.in/2026/10/nlc-india-limited-executive-recruitment.html) | - | New | 2026-12-19 03:17:40 UTC |
-| `indgovtjobs_latest` | [Eastern Railway](https://www.indgovtjobs.in/2026/12/eastern-railway-apprentice-recruitment.html) | - | New | 2026-12-19 03:17:40 UTC |
-| `indgovtjobs_latest` | [Mazagon Dock Limited](https://www.indgovtjobs.in/2026/12/mdl-apprentice-recruitment.html) | - | New | 2026-12-19 03:17:40 UTC |
-| `indgovtjobs_latest` | [Indian Navy](https://www.indgovtjobs.in/2026/12/indian-navy-102-btech-cadet-entry.html) | - | New | 2026-12-19 03:17:40 UTC |
-| `sarkariresult_latest` | [Indian Navy 10+2 B.Tech Entry July 2027 Online Form 2026 / Last Date : 11/01/2027](https://www.sarkariresult.com/2026/navy-btech-entry-july2027/) | - | New | 2026-12-18 23:28:48 UTC |
-| `sarkariresult_latest` | [HPRCA Clerk LDR Online Form 2026 / Last Date : 15/01/2027](https://www.sarkariresult.com/2026/hprca-clerk-ldr-advt-16-2026/) | - | New | 2026-12-18 23:28:48 UTC |
