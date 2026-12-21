@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-21 17:25:29 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-21 19:42:56 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhfws-recruitment-2026-pharmacist-laboratory-technician-3092779) | - | New | 2026-12-21 19:42:54 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhfws-howrah-recruitment-2026-multipurpose-worker-ayush-doctor-3092781) | - | New | 2026-12-21 19:42:54 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/idbi-bank-internal-ombudsman-io-designated-as-chief-recruitment-2026-3092777) | - | New | 2026-12-21 19:42:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bmc-recruitment-2026-medical-officer-paediatrician-3092763) | - | New | 2026-12-21 17:25:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gail-part-time-medical-consultant-recruitment-2026-3092765) | - | New | 2026-12-21 17:25:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-jr-research-fellow-yardi-school-recruitment-2026-3092767) | - | New | 2026-12-21 17:25:27 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-21 17:25:29 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-teaching-assistant-recruitment-2026-walkin-3092528) | - | New | 2026-12-21 10:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/acms-recruitment-2026-assistant-professor-senior-resident-3092480) | - | New | 2026-12-21 10:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-sr-asst-director-asst-director-buyer-management-recruitment-2026-3092494) | - | New | 2026-12-21 10:26:50 UTC |
-| `rojgarresult_latest` | [SSC Delhi Police Constable Executive Final Result](https://rojgarresult.com/ssc-delhi-police-constable-executive-2025/) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-scientist-fellow-recruitment-2026-3092461) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mact-pilibhit-assistant-accountant-recruitment-2026-3092433) | - | New | 2026-12-21 09:27:00 UTC |
