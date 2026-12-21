@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-21 03:53:48 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-21 04:52:42 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Coconut Development Board Various Post Online Form 2026](https://rojgarresult.com/coconut-various-post-2026/) | - | New | 2026-12-21 04:52:40 UTC |
+| `rojgarresult_latest` | [JKSSB JE Junior Engineer Online Form 2026 for 127 Post](https://rojgarresult.com/jkssb-junior-engineer-2026/) | - | New | 2026-12-21 04:52:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aic-iiim-recruitment-2026-office-assistant-business-manager-3092386) | - | New | 2026-12-21 04:52:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pgimer-deputy-director-administration-recruitment-2026-3092388) | - | New | 2026-12-21 04:52:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlc-apprentice-recruitment-2026-3092383) | - | New | 2026-12-21 04:52:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nabard-grade-a-assistant-manager-recruitment-2026-3092379) | - | New | 2026-12-21 04:52:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-crri-young-professional-ii-yp-ii-recruitment-2026-3092375) | - | New | 2026-12-21 03:53:47 UTC |
 | `rojgarresult_latest` | [UPESSC UP TGT Admit Card 2026 for 17735 Post](https://rojgarresult.com/upessc-up-tgt-2026/) | - | Updated (3x) | 2026-12-20 18:35:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sub-divisional-magistrate-office-pachora-police-patil-recruitment-2026-3092373) | - | New | 2026-12-20 16:57:11 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-21 03:53:48 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-recruitment-2026-project-associate-software-engineer-3092159) | - | New | 2026-12-18 17:03:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/malda-medical-college-recruitment-2026-data-entry-officer-3092157) | - | New | 2026-12-18 16:25:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-chandrapur-data-entry-operator-recruitment-2026-3092155) | - | New | 2026-12-18 16:25:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-para-legal-volunteers-recruitment-2026-3092153) | - | New | 2026-12-18 16:25:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/college-of-art-delhi-recruitment-2026-peon-carpenter-attendant-3092151) | - | New | 2026-12-18 16:25:04 UTC |
-| `rojgarresult_latest` | [Coast Guard Navik Yantrik CGEPT Answer Key 2026](https://rojgarresult.com/coast-guard-navik-yantrik-2026/) | - | New | 2026-12-18 15:42:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/abv-iiitm-gwalior-project-assistant-recruitment-2026-3092149) | - | New | 2026-12-18 15:42:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-cimfr-recruitment-2026-project-associate-project-assistant-3092137) | - | New | 2026-12-18 15:42:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-child-protection-unit-panchkula-support-recruitment-2026-3092147) | - | New | 2026-12-18 15:42:50 UTC |
