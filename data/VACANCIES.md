@@ -1,9 +1,18 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-21 06:53:21 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-21 08:17:23 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [HPRCA Assistant Forest Guards Online Form 2026 For 468 Post](https://rojgarresult.com/hprca-assistant-forest-guards-2026/) | - | New | 2026-12-21 08:17:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/team-yadadri-bhuvanagiri-recruitment-2026-3092430) | - | New | 2026-12-21 08:17:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlc-junior-engineer-trainee-recruitment-2027-3092407) | - | New | 2026-12-21 08:17:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-senior-project-assistant-recruitment-2026-apply-online-3092419) | - | New | 2026-12-21 08:17:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhubaneswar-project-technical-support-ii-recruitment-2026-3092426) | - | New | 2026-12-21 08:17:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hp-veterinary-pharmacist-recruitment-2026-27-3092408) | - | New | 2026-12-21 08:17:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niti-aayog-senior-lead-recruitment-2026-27-3092410) | - | New | 2026-12-21 08:17:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/air-force-school-bani-camp-recruitment-2026-tgt-prt-helpers-3092414) | - | New | 2026-12-21 08:17:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-dnh-bio-medical-engineer-recruitment-2026-3092428) | - | New | 2026-12-21 08:17:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pstcl-apprentices-recruitment-2027-3092400) | - | New | 2026-12-21 06:53:19 UTC |
 | `kvs_announcements` | [सामग्री संग्रह नीति](https://kvs.gov.in/%e0%a4%b8%e0%a4%be%e0%a4%ae%e0%a4%97%e0%a5%8d%e0%a4%b0%e0%a5%80-%e0%a4%b8%e0%a4%82%e0%a4%97%e0%a5%8d%e0%a4%b0%e0%a4%b9-%e0%a4%a8%e0%a5%80%e0%a4%a4%e0%a4%bf/) | - | New | 2026-12-21 05:51:09 UTC |
 | `kvs_announcements` | [वेबसाइट सुरक्षा योजना](https://kvs.gov.in/%e0%a4%b5%e0%a5%87%e0%a4%ac%e0%a4%b8%e0%a4%be%e0%a4%87%e0%a4%9f-%e0%a4%b8%e0%a5%81%e0%a4%b0%e0%a4%95%e0%a5%8d%e0%a4%b7%e0%a4%be-%e0%a4%af%e0%a5%8b%e0%a4%9c%e0%a4%a8%e0%a4%be/) | - | New | 2026-12-21 05:51:09 UTC |
@@ -145,12 +154,3 @@ _Last updated: 2026-12-21 06:53:21 UTC | Showing latest 150 entries._
 | `indgovtjobs_latest` | [Indian Navy](https://www.indgovtjobs.in/2026/12/indian-navy-102-btech-cadet-entry.html) | - | New | 2026-12-19 03:17:40 UTC |
 | `sarkariresult_latest` | [Indian Navy 10+2 B.Tech Entry July 2027 Online Form 2026 / Last Date : 11/01/2027](https://www.sarkariresult.com/2026/navy-btech-entry-july2027/) | - | New | 2026-12-18 23:28:48 UTC |
 | `sarkariresult_latest` | [HPRCA Clerk LDR Online Form 2026 / Last Date : 15/01/2027](https://www.sarkariresult.com/2026/hprca-clerk-ldr-advt-16-2026/) | - | New | 2026-12-18 23:28:48 UTC |
-| `sarkariresult_latest` | [RLBCAU Jhansi Teaching Post Online Form 2026 / Last Date : 24/12/2026](https://www.sarkariresult.com/2026/rlbcau-jhansi-teaching-post-dec26/) | - | New | 2026-12-18 23:28:48 UTC |
-| `sarkariresult_latest` | [HPRCA Fireman and Sub Fire Officer Online Form 2026 / Last Date : 15/01/2027](https://www.sarkariresult.com/2026/hprca-fireman-dec26/) | - | New | 2026-12-18 23:28:48 UTC |
-| `sarkariresult_latest` | [Bihar BSEIDC AE / JE Online Form 2026 / Last Date : 31/12/2026](https://www.sarkariresult.com/2026/bihar-bseidc-ae-je-dec26/) | - | New | 2026-12-18 23:28:48 UTC |
-| `sarkariresult_latest` | [CGSSB Sub Engineer Online Form 2026 / Last Date : 08/01/2027](https://www.sarkariresult.com/2026/cgssb-sub-engineer-dec26/) | - | New | 2026-12-18 23:28:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-recruitment-2026-young-professional-ii-young-professional-i-3092175) | - | New | 2026-12-18 23:28:48 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iasri-recruitment-2026-young-professional-it-professional-3092173) | - | New | 2026-12-18 21:12:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iipa-recruitment-2026-office-cum-documentation-assistant-3092169) | - | New | 2026-12-18 20:31:25 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iipa-recruitment-2026-research-assistant-data-analyst-3092171) | - | New | 2026-12-18 20:31:25 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gims-scientist-c-recruitment-2026-3092167) | - | New | 2026-12-18 19:12:26 UTC |
