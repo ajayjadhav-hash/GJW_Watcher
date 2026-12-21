@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-21 05:51:10 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-21 06:53:21 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pstcl-apprentices-recruitment-2027-3092400) | - | New | 2026-12-21 06:53:19 UTC |
 | `kvs_announcements` | [सामग्री संग्रह नीति](https://kvs.gov.in/%e0%a4%b8%e0%a4%be%e0%a4%ae%e0%a4%97%e0%a5%8d%e0%a4%b0%e0%a5%80-%e0%a4%b8%e0%a4%82%e0%a4%97%e0%a5%8d%e0%a4%b0%e0%a4%b9-%e0%a4%a8%e0%a5%80%e0%a4%a4%e0%a4%bf/) | - | New | 2026-12-21 05:51:09 UTC |
 | `kvs_announcements` | [वेबसाइट सुरक्षा योजना](https://kvs.gov.in/%e0%a4%b5%e0%a5%87%e0%a4%ac%e0%a4%b8%e0%a4%be%e0%a4%87%e0%a4%9f-%e0%a4%b8%e0%a5%81%e0%a4%b0%e0%a4%95%e0%a5%8d%e0%a4%b7%e0%a4%be-%e0%a4%af%e0%a5%8b%e0%a4%9c%e0%a4%a8%e0%a4%be/) | - | New | 2026-12-21 05:51:09 UTC |
 | `kvs_announcements` | [सामग्री मॉडरेशन और अनुमोदन नीति (CMAP)](https://kvs.gov.in/%e0%a4%b8%e0%a4%be%e0%a4%ae%e0%a4%97%e0%a5%8d%e0%a4%b0%e0%a5%80-%e0%a4%ae%e0%a5%89%e0%a4%a1%e0%a4%b0%e0%a5%87%e0%a4%b6%e0%a4%a8-%e0%a4%94%e0%a4%b0-%e0%a4%85%e0%a4%a8%e0%a5%81%e0%a4%ae%e0%a5%8b/) | - | New | 2026-12-21 05:51:09 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-21 05:51:10 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iipa-recruitment-2026-office-cum-documentation-assistant-3092169) | - | New | 2026-12-18 20:31:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iipa-recruitment-2026-research-assistant-data-analyst-3092171) | - | New | 2026-12-18 20:31:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gims-scientist-c-recruitment-2026-3092167) | - | New | 2026-12-18 19:12:26 UTC |
-| `rojgarresult_latest` | [NTA CMAT Admission 2027 Online Form](https://rojgarresult.com/cmat-2027/) | - | Updated (1x) | 2026-12-18 19:12:26 UTC |
