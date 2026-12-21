@@ -1,9 +1,23 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-21 13:07:42 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-21 14:10:53 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से प्राथमिक शिक्षक के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122177.pdf) | - | New | 2026-12-21 14:10:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vidyasagar-university-junior-research-fellow-jrf-recruitment-2026-3092693) | - | New | 2026-12-21 14:10:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ukpcb-junior-research-fellow-jrf-recruitment-2026-3092689) | - | New | 2026-12-21 14:10:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drsc-medak-district-road-safety-coordinator-recruitment-2026-3092691) | - | New | 2026-12-21 14:10:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nagapattinam-district-security-ii-recruitment-2026-3092687) | - | New | 2026-12-21 14:10:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgniyd-training-associate-on-contract-recruitment-2026-3092695) | - | New | 2026-12-21 14:10:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dc-imphal-west-security-guard-night-guard-recruitment-2026-3092685) | - | New | 2026-12-21 14:10:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hci-recruitment-2026-manager-junior-sous-chef-3092679) | - | New | 2026-12-21 14:10:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ncpcr-consultant-senior-consultant-recruitment-2026-3092683) | - | New | 2026-12-21 14:10:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-court-madhepura-stenographer-recruitment-2026-3092697) | - | New | 2026-12-21 14:10:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-senior-resident-anaesthesiology-recruitment-2026-3092681) | - | New | 2026-12-21 14:10:52 UTC |
+| `rojgarresult_latest` | [SBI SCO Rajbhasha Adhikari Online Form 2026 Date Extended](https://rojgarresult.com/sbi-sco-rajbhasha-adhikar-2026/) | - | Updated (1x) | 2026-12-21 14:10:52 UTC |
+| `rojgarresult_latest` | [NTA NIFTEE Admission 2027 Exam City Details](https://rojgarresult.com/nta-niftee-admission-2027/) | - | Updated (1x) | 2026-12-21 14:10:52 UTC |
+| `rojgarresult_latest` | [Rajasthan RPSC RAS Pre Result 2026 for 607 Post](https://rojgarresult.com/rajasthan-rpsc-ras-2026/) | - | Updated (3x) | 2026-12-21 14:10:52 UTC |
 | `ibps_recruitments` | [VIEW](https://www.ibps.in/index.php/information-handout-for-online-exam-for-programming-assistant/) | - | New | 2026-12-21 13:07:41 UTC |
 | `ibps_recruitments` | [VIEW](https://www.ibps.in/index.php/information-handout-for-online-exam-for-assistant/) | - | New | 2026-12-21 13:07:41 UTC |
 | `ibps_recruitments` | [VIEW](https://www.ibps.in/index.php/information-handout-for-server-administrator-21dec26/) | - | New | 2026-12-21 13:07:41 UTC |
@@ -140,17 +154,3 @@ _Last updated: 2026-12-21 13:07:42 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-uttarakhand-recruitment-2026-cardiologist-radiologist-3092362) | - | New | 2026-12-20 09:03:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sainik-school-nalanda-recruitment-2026-udc-band-master-3092364) | - | New | 2026-12-20 09:03:17 UTC |
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से प्राथमिक शिक्षक (विशेष शिक्षक) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122076.pdf) | - | New | 2026-12-20 07:33:41 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (कम्प्युटर विज्ञान) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122017.pdf) | - | New | 2026-12-20 07:33:41 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से प्रशिक्षित स्नातक शिक्षक (कला शिक्षा/कला) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122022.pdf) | - | New | 2026-12-20 07:33:41 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से प्रशिक्षित स्नातक शिक्षक (सामाजिक अध्ययन) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122040.pdf) | - | New | 2026-12-20 07:33:41 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pu-project-associate-i-recruitment-2026-3092360) | - | New | 2026-12-20 05:53:30 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ncpcr-recruitment-2026-young-professional-junior-consultant-3092358) | - | New | 2026-12-20 05:15:01 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vikram-dev-university-ombudsperson-recruitment-2026-3092356) | - | New | 2026-12-19 21:04:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lhmc-recruitment-2026-senior-resident-3092354) | - | New | 2026-12-19 21:04:20 UTC |
-| `sarkariresult_latest` | [NIPER Hyderabad Various Post Online Form 2027 / Last Date : 10/01/2027](https://www.sarkariresult.com/2026/niper-hyderabad-various-post-dec26/) | - | New | 2026-12-19 19:25:08 UTC |
-| `sarkariresult_latest` | [IPPB Junior Associate and Assistant Manager Online Form 2026 / Last Date : 10/01/2027](https://www.sarkariresult.com/2026/ippb-ja-am-dec-2026/) | - | New | 2026-12-19 19:25:08 UTC |
-| `sarkariresult_latest` | [508 Army Base Workshop Chheoki Prayagraj Online Form 2026 / Last Date : 27/12/2026](https://www.sarkariresult.com/2026/508-army-base-workshop-2026/) | - | New | 2026-12-19 19:25:08 UTC |
-| `sarkariresult_latest` | [ECIL Executive Various Post Online Form 2026 / Last Date : 08/01/2026](https://www.sarkariresult.com/2026/ecil-advt-no-13-14-2026/) | - | New | 2026-12-19 19:25:08 UTC |
-| `sarkariresult_latest` | [NHPC Apprentice Online Form 2026 / Last Date : 15/12/2026](https://www.sarkariresult.com/2026/nhpc-apprentice-dec-2026/) | - | New | 2026-12-19 19:25:08 UTC |
-| `sarkariresult_latest` | [MDL Mazagon Dock Apprentice Online Form 2026 / Last Date : 06/01/2027](https://www.sarkariresult.com/2026/mdl-mazagon-apprentices-dec26/) | - | New | 2026-12-19 19:25:08 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aic-stpinext-chief-operating-officer-coo-recruitment-2026-3092348) | - | New | 2026-12-19 19:25:08 UTC |
