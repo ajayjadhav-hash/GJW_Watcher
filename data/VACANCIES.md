@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-21 16:38:40 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-21 17:25:29 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bmc-recruitment-2026-medical-officer-paediatrician-3092763) | - | New | 2026-12-21 17:25:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gail-part-time-medical-consultant-recruitment-2026-3092765) | - | New | 2026-12-21 17:25:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-jr-research-fellow-yardi-school-recruitment-2026-3092767) | - | New | 2026-12-21 17:25:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-sr-research-fellow-recruitment-2026-3092769) | - | New | 2026-12-21 17:25:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jmi-recruitment-2026-research-assistants-research-associate-3092773) | - | New | 2026-12-21 17:25:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgi-stenographer-grade-i-recruitment-2026-3092775) | - | New | 2026-12-21 17:25:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-krishna-district-asha-recruitment-2026-3092771) | - | New | 2026-12-21 17:25:27 UTC |
 | `indgovtjobs_latest` | [Gujarat High Court](https://www.indgovtjobs.in/2026/12/gujarat-high-court-stenographer.html) | - | New | 2026-12-21 16:38:39 UTC |
 | `indgovtjobs_latest` | [NABARD](https://www.indgovtjobs.in/2026/12/nabard-assistant-manager-recruitment.html) | - | New | 2026-12-21 16:38:39 UTC |
 | `indgovtjobs_latest` | [State Bank of India](https://www.indgovtjobs.in/2026/12/sbi-dgm-recruitment.html) | - | New | 2026-12-21 16:38:39 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-21 16:38:40 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [SSC Delhi Police Constable Executive Final Result](https://rojgarresult.com/ssc-delhi-police-constable-executive-2025/) | - | New | 2026-12-21 09:27:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-scientist-fellow-recruitment-2026-3092461) | - | New | 2026-12-21 09:27:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mact-pilibhit-assistant-accountant-recruitment-2026-3092433) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnmc-amu-recruitment-2026-assistant-professor-senior-resident-3092455) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tgvvp-recruitment-2026-civil-assistant-surgeon-3092449) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tanuvas-recruitment-2026-project-associate-3092437) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/one-stop-centre-nagapattinam-security-ii-recruitment-2026-3092439) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nagapattinam-district-social-welfare-department-recruitment-2026-3092463) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-ils-senior-project-associate-recruitment-2026-3092441) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ouat-recruitment-2026-field-assistant-office-account-assistant-3092453) | - | New | 2026-12-21 09:27:00 UTC |
