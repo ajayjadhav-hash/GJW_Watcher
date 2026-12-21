@@ -1,9 +1,23 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-21 15:54:49 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-21 16:38:40 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `indgovtjobs_latest` | [Gujarat High Court](https://www.indgovtjobs.in/2026/12/gujarat-high-court-stenographer.html) | - | New | 2026-12-21 16:38:39 UTC |
+| `indgovtjobs_latest` | [NABARD](https://www.indgovtjobs.in/2026/12/nabard-assistant-manager-recruitment.html) | - | New | 2026-12-21 16:38:39 UTC |
+| `indgovtjobs_latest` | [State Bank of India](https://www.indgovtjobs.in/2026/12/sbi-dgm-recruitment.html) | - | New | 2026-12-21 16:38:39 UTC |
+| `indgovtjobs_latest` | [State Bank of India](https://www.indgovtjobs.in/2026/12/sbi-cdba-circle-advisor-recruitment.html) | - | New | 2026-12-21 16:38:39 UTC |
+| `indgovtjobs_latest` | [HEMRL DRDO](https://www.indgovtjobs.in/2026/12/hemrl-drdo-paid-internship.html) | - | New | 2026-12-21 16:38:39 UTC |
+| `indgovtjobs_latest` | [DRDO CABS](https://www.indgovtjobs.in/2026/12/drdo-cabs-jrf-recruitment.html) | - | New | 2026-12-21 16:38:39 UTC |
+| `indgovtjobs_latest` | [NHPC Limited](https://www.indgovtjobs.in/2026/12/nhpc-limited-apprentice-recruitment.html) | - | New | 2026-12-21 16:38:39 UTC |
+| `indgovtjobs_latest` | [NLC India Limited](https://www.indgovtjobs.in/2026/12/nlc-apprentice-recruitment-2027.html) | - | New | 2026-12-21 16:38:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kanniyakumari-district-child-protection-unit-case-recruitment-2026-3092761) | - | New | 2026-12-21 16:38:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/msetcl-recruitment-2026-assistant-engineer-3092753) | - | New | 2026-12-21 16:38:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kfri-project-fellow-recruitment-2026-3092759) | - | New | 2026-12-21 16:38:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhilai-junior-research-fellow-mechanical-recruitment-2026-3092757) | - | New | 2026-12-21 16:38:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-commissioner-office-south-salmara-mankachar-recruitment-2026-3092751) | - | New | 2026-12-21 16:38:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/asbb-computer-programmer-recruitment-2026-3092755) | - | New | 2026-12-21 16:38:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chief-medical-officer-barabanki-recruitment-2026-medical-officer-3092743) | - | New | 2026-12-21 15:54:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tgpsc-technical-recruitment-2026-3092735) | - | New | 2026-12-21 15:54:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nitt-recruitment-2026-junior-research-fellow-project-associate-3092729) | - | New | 2026-12-21 15:54:48 UTC |
@@ -140,17 +154,3 @@ _Last updated: 2026-12-21 15:54:49 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nagapattinam-district-social-welfare-department-recruitment-2026-3092463) | - | New | 2026-12-21 09:27:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-ils-senior-project-associate-recruitment-2026-3092441) | - | New | 2026-12-21 09:27:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ouat-recruitment-2026-field-assistant-office-account-assistant-3092453) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ouat-recruitment-2026-computer-assistant-project-assistant-3092457) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-amravati-kotwal-recruitment-2026-3092445) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sub-divisional-officer-office-patoda-recruitment-2026-revenue-sevak-3092447) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdo-office-parli-vaijnath-revenue-servant-kotwal-recruitment-2026-3092451) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-tumsar-recruitment-2026-mahasul-sevak-3092465) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-sangrampur-recruitment-2026-mahsul-sevak-kotwal-3092469) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kerala-high-court-junior-technical-officer-recruitment-2026-3092443) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdau-junior-research-fellow-genetics-and-plant-recruitment-2026-3092467) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-recruitment-2026-project-research-scientist-3092435) | - | New | 2026-12-21 09:27:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igh-recruitment-2026-senior-resident-3092459) | - | New | 2026-12-21 09:27:00 UTC |
-| `rojgarresult_latest` | [HPRCA Assistant Forest Guards Online Form 2026 For 468 Post](https://rojgarresult.com/hprca-assistant-forest-guards-2026/) | - | New | 2026-12-21 08:17:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/team-yadadri-bhuvanagiri-recruitment-2026-3092430) | - | New | 2026-12-21 08:17:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlc-junior-engineer-trainee-recruitment-2027-3092407) | - | New | 2026-12-21 08:17:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-senior-project-assistant-recruitment-2026-apply-online-3092419) | - | New | 2026-12-21 08:17:22 UTC |
