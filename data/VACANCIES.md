@@ -1,9 +1,23 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-21 14:10:53 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-21 15:03:46 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-supply-office-nainital-recruitment-2026-fair-price-shop-3092701) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iucte-research-assistant-ra-1-recruitment-2026-3092719) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rta-medak-district-road-safety-coordinator-recruitment-2026-3092711) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-sivagangai-recruitment-2026-therapeutic-assistant-3092717) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zilla-parishad-parbhani-part-time-yoga-instructor-recruitment-2026-3092705) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dme-kerala-eeg-technician-recruitment-2026-3092725) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-ranchi-manager-academics-recruitment-2026-3092713) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cnlu-patna-programme-coordinator-continuing-legal-recruitment-2026-3092699) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cnlu-patna-programme-coordinator-lawyers-fellowship-recruitment-2026-3092703) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cnlu-accountant-recruitment-2026-3092707) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cnlu-patna-research-associate-documentation-recruitment-2026-3092715) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cnlu-peon-recruitment-2026-3092723) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/avfu-un-skilled-worker-contractual-recruitment-2026-3092721) | - | New | 2026-12-21 15:03:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rpcau-recruitment-2026-subject-matter-specialist-and-sms-3092709) | - | New | 2026-12-21 15:03:44 UTC |
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से प्राथमिक शिक्षक के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122177.pdf) | - | New | 2026-12-21 14:10:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vidyasagar-university-junior-research-fellow-jrf-recruitment-2026-3092693) | - | New | 2026-12-21 14:10:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ukpcb-junior-research-fellow-jrf-recruitment-2026-3092689) | - | New | 2026-12-21 14:10:52 UTC |
@@ -140,17 +154,3 @@ _Last updated: 2026-12-21 14:10:53 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-kozhikode-executive-c-a-r-e-recruitment-2026-3092390) | - | New | 2026-12-21 05:51:09 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/508-army-base-workshop-apprentice-recruitment-2026-3092392) | - | New | 2026-12-21 05:51:09 UTC |
 | `rojgarresult_latest` | [Coconut Development Board Various Post Online Form 2026](https://rojgarresult.com/coconut-various-post-2026/) | - | New | 2026-12-21 04:52:40 UTC |
-| `rojgarresult_latest` | [JKSSB JE Junior Engineer Online Form 2026 for 127 Post](https://rojgarresult.com/jkssb-junior-engineer-2026/) | - | New | 2026-12-21 04:52:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aic-iiim-recruitment-2026-office-assistant-business-manager-3092386) | - | New | 2026-12-21 04:52:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pgimer-deputy-director-administration-recruitment-2026-3092388) | - | New | 2026-12-21 04:52:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlc-apprentice-recruitment-2026-3092383) | - | New | 2026-12-21 04:52:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nabard-grade-a-assistant-manager-recruitment-2026-3092379) | - | New | 2026-12-21 04:52:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-crri-young-professional-ii-yp-ii-recruitment-2026-3092375) | - | New | 2026-12-21 03:53:47 UTC |
-| `rojgarresult_latest` | [UPESSC UP TGT Admit Card 2026 for 17735 Post](https://rojgarresult.com/upessc-up-tgt-2026/) | - | Updated (3x) | 2026-12-20 18:35:08 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sub-divisional-magistrate-office-pachora-police-patil-recruitment-2026-3092373) | - | New | 2026-12-20 16:57:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vssut-assist-chief-executive-officer-ceo-recruitment-2026-3092371) | - | New | 2026-12-20 14:33:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aps-mathura-cantt-recruitment-2026-udc-ldc-driver-3092368) | - | New | 2026-12-20 10:56:01 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdo-ambajogai-revenue-servant-kotwal-recruitment-2026-3092366) | - | New | 2026-12-20 09:41:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-uttarakhand-recruitment-2026-cardiologist-radiologist-3092362) | - | New | 2026-12-20 09:03:17 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sainik-school-nalanda-recruitment-2026-udc-band-master-3092364) | - | New | 2026-12-20 09:03:17 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से प्राथमिक शिक्षक (विशेष शिक्षक) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122076.pdf) | - | New | 2026-12-20 07:33:41 UTC |
