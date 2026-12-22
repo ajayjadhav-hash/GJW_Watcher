@@ -1,9 +1,22 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-22 09:28:54 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-22 10:23:01 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Canara Bank Apprentice Result 2026 for 3500 Post](https://rojgarresult.com/canara-bank-apprentice-2026/) | - | New | 2026-12-22 10:23:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-recruitment-2026-3093011) | - | New | 2026-12-22 10:22:59 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vvgnli-young-professional-recruitment-2026-3093014) | - | New | 2026-12-22 10:22:59 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnmsc-contract-radiologist-teleradiology-reporting-recruitment-2026-3093007) | - | New | 2026-12-22 10:22:59 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-young-professional-recruitment-2026-3093039) | - | New | 2026-12-22 10:22:59 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/raigad-district-court-full-time-sweeper-recruitment-2026-3093009) | - | New | 2026-12-22 10:22:59 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-calicut-project-fellow-recruitment-2026-3093022) | - | New | 2026-12-22 10:22:59 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kea-recruitment-2026-junior-engineer-electrical-3093024) | - | New | 2026-12-22 10:22:59 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cuh-project-associate-recruitment-2026-3093030) | - | New | 2026-12-22 10:22:59 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-kurukshetra-junior-research-fellow-jrf-recruitment-2026-3093033) | - | New | 2026-12-22 10:22:59 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pngrb-individual-consultant-at-level-iv-recruitment-2026-3093016) | - | New | 2026-12-22 10:22:59 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bel-director-recruitment-2026-apply-online-3093041) | - | New | 2026-12-22 10:22:59 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-and-child-development-department-jashpur-recruitment-2026-3093028) | - | New | 2026-12-22 10:22:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/allahabad-high-court-officer-on-special-duty-recruitment-2026-3092983) | - | New | 2026-12-22 09:28:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ddugu-junior-research-assistant-jra-recruitment-2026-3092989) | - | New | 2026-12-22 09:28:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ddu-gorakhpur-university-project-staff-recruitment-2026-3092991) | - | New | 2026-12-22 09:28:52 UTC |
@@ -141,16 +154,3 @@ _Last updated: 2026-12-22 09:28:54 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rta-medak-district-road-safety-coordinator-recruitment-2026-3092711) | - | New | 2026-12-21 15:03:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-sivagangai-recruitment-2026-therapeutic-assistant-3092717) | - | New | 2026-12-21 15:03:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zilla-parishad-parbhani-part-time-yoga-instructor-recruitment-2026-3092705) | - | New | 2026-12-21 15:03:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dme-kerala-eeg-technician-recruitment-2026-3092725) | - | New | 2026-12-21 15:03:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-ranchi-manager-academics-recruitment-2026-3092713) | - | New | 2026-12-21 15:03:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cnlu-patna-programme-coordinator-continuing-legal-recruitment-2026-3092699) | - | New | 2026-12-21 15:03:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cnlu-patna-programme-coordinator-lawyers-fellowship-recruitment-2026-3092703) | - | New | 2026-12-21 15:03:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cnlu-accountant-recruitment-2026-3092707) | - | New | 2026-12-21 15:03:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cnlu-patna-research-associate-documentation-recruitment-2026-3092715) | - | New | 2026-12-21 15:03:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cnlu-peon-recruitment-2026-3092723) | - | New | 2026-12-21 15:03:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/avfu-un-skilled-worker-contractual-recruitment-2026-3092721) | - | New | 2026-12-21 15:03:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rpcau-recruitment-2026-subject-matter-specialist-and-sms-3092709) | - | New | 2026-12-21 15:03:44 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से प्राथमिक शिक्षक के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122177.pdf) | - | New | 2026-12-21 14:10:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vidyasagar-university-junior-research-fellow-jrf-recruitment-2026-3092693) | - | New | 2026-12-21 14:10:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ukpcb-junior-research-fellow-jrf-recruitment-2026-3092689) | - | New | 2026-12-21 14:10:52 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drsc-medak-district-road-safety-coordinator-recruitment-2026-3092691) | - | New | 2026-12-21 14:10:52 UTC |
