@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-21 21:52:50 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-22 00:32:26 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-recruitment-2026-junior-research-fellow-3092785) | - | New | 2026-12-22 00:32:25 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-field-investigator-recruitment-2026-3092787) | - | New | 2026-12-22 00:32:25 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kea-recruitment-2026-kannada-teacher-english-teacher-3092789) | - | New | 2026-12-22 00:32:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-md-ceo-recruitment-2026-3092783) | - | New | 2026-12-21 21:52:49 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhfws-recruitment-2026-pharmacist-laboratory-technician-3092779) | - | New | 2026-12-21 19:42:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhfws-howrah-recruitment-2026-multipurpose-worker-ayush-doctor-3092781) | - | New | 2026-12-21 19:42:54 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-21 21:52:50 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-delhi-project-technical-support-iii-recruitment-2026-3092526) | - | New | 2026-12-21 10:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-manager-senior-manager-category-management-recruitment-2026-3092530) | - | New | 2026-12-21 10:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/naval-dockyard-visakhapatnam-apprentice-recruitment-2027-3092498) | - | New | 2026-12-21 10:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-teaching-associate-extension-education-recruitment-2026-3092503) | - | New | 2026-12-21 10:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-teaching-assistant-recruitment-2026-walkin-3092528) | - | New | 2026-12-21 10:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/acms-recruitment-2026-assistant-professor-senior-resident-3092480) | - | New | 2026-12-21 10:26:50 UTC |
