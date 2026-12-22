@@ -1,9 +1,24 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-22 11:11:00 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-22 11:56:04 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [श्री दीपक कुमार डबराल के केविसं (मुख्या.) में उपायुक्त के पद पर कार्यभार ग्रहण करने के संबंध में। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122226.pdf) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sit-west-bengal-recruitment-2026-team-lead-sector-expert-3093107) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cel-recruitment-2026-human-resource-intern-3093135) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-cimap-student-internship-recruitment-2026-3093144) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-children-disabled-and-senior-citizens-welfare-recruitment-2026-3093128) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uiic-chief-information-security-officer-ciso-recruitment-2026-3093126) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-project-coordinator-recruitment-2026-3093119) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coa-navgaon-outsource-faculty-introductory-recruitment-2026-3093131) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/council-of-education-kolhapur-chb-teacher-english-recruitment-2026-3093146) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-attendant-hostel-coordination-unit-recruitment-2026-3093114) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-recruitment-2026-senior-consultant-3093116) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vmmc-safdarjung-project-technical-support-iii-recruitment-2026-3093133) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icds-jashpur-recruitment-2026-anganwadi-sahayika-3093105) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icds-project-lodam-recruitment-2026-anganwadi-sahayika-3093109) | - | New | 2026-12-22 11:56:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ddumhsau-public-health-specialist-recruitment-2026-3093112) | - | New | 2026-12-22 11:56:02 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/smp-kolkata-private-secretary-to-chairperson-recruitment-2026-3093059) | - | New | 2026-12-22 11:10:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-research-associate-geology-recruitment-2026-3093074) | - | New | 2026-12-22 11:10:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-court-barabanki-recruitment-2026-apply-offline-for-95-junior-assistant-senior-assistant-and-more-posts-3093083) | - | New | 2026-12-22 11:10:57 UTC |
@@ -139,18 +154,3 @@ _Last updated: 2026-12-22 11:11:00 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhfws-recruitment-2026-pharmacist-laboratory-technician-3092779) | - | New | 2026-12-21 19:42:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhfws-howrah-recruitment-2026-multipurpose-worker-ayush-doctor-3092781) | - | New | 2026-12-21 19:42:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/idbi-bank-internal-ombudsman-io-designated-as-chief-recruitment-2026-3092777) | - | New | 2026-12-21 19:42:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bmc-recruitment-2026-medical-officer-paediatrician-3092763) | - | New | 2026-12-21 17:25:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gail-part-time-medical-consultant-recruitment-2026-3092765) | - | New | 2026-12-21 17:25:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-jr-research-fellow-yardi-school-recruitment-2026-3092767) | - | New | 2026-12-21 17:25:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-sr-research-fellow-recruitment-2026-3092769) | - | New | 2026-12-21 17:25:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jmi-recruitment-2026-research-assistants-research-associate-3092773) | - | New | 2026-12-21 17:25:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgi-stenographer-grade-i-recruitment-2026-3092775) | - | New | 2026-12-21 17:25:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-krishna-district-asha-recruitment-2026-3092771) | - | New | 2026-12-21 17:25:27 UTC |
-| `indgovtjobs_latest` | [Gujarat High Court](https://www.indgovtjobs.in/2026/12/gujarat-high-court-stenographer.html) | - | New | 2026-12-21 16:38:39 UTC |
-| `indgovtjobs_latest` | [NABARD](https://www.indgovtjobs.in/2026/12/nabard-assistant-manager-recruitment.html) | - | New | 2026-12-21 16:38:39 UTC |
-| `indgovtjobs_latest` | [State Bank of India](https://www.indgovtjobs.in/2026/12/sbi-dgm-recruitment.html) | - | New | 2026-12-21 16:38:39 UTC |
-| `indgovtjobs_latest` | [State Bank of India](https://www.indgovtjobs.in/2026/12/sbi-cdba-circle-advisor-recruitment.html) | - | New | 2026-12-21 16:38:39 UTC |
-| `indgovtjobs_latest` | [HEMRL DRDO](https://www.indgovtjobs.in/2026/12/hemrl-drdo-paid-internship.html) | - | New | 2026-12-21 16:38:39 UTC |
-| `indgovtjobs_latest` | [DRDO CABS](https://www.indgovtjobs.in/2026/12/drdo-cabs-jrf-recruitment.html) | - | New | 2026-12-21 16:38:39 UTC |
-| `indgovtjobs_latest` | [NHPC Limited](https://www.indgovtjobs.in/2026/12/nhpc-limited-apprentice-recruitment.html) | - | New | 2026-12-21 16:38:39 UTC |
-| `indgovtjobs_latest` | [NLC India Limited](https://www.indgovtjobs.in/2026/12/nlc-apprentice-recruitment-2027.html) | - | New | 2026-12-21 16:38:39 UTC |
