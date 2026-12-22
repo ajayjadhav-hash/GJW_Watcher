@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-22 00:32:26 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-22 04:29:16 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mahatransco-executive-engineer-transmission-recruitment-2027-3092793) | - | New | 2026-12-22 04:29:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mahatransco-executive-engineer-civil-recruitment-2027-3092795) | - | New | 2026-12-22 04:29:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-patna-senior-resident-non-academic-recruitment-2026-3092798) | - | New | 2026-12-22 04:29:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-recruitment-2026-junior-research-fellow-3092785) | - | New | 2026-12-22 00:32:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mnnit-allahabad-field-investigator-recruitment-2026-3092787) | - | New | 2026-12-22 00:32:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kea-recruitment-2026-kannada-teacher-english-teacher-3092789) | - | New | 2026-12-22 00:32:25 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-22 00:32:26 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-manager-architect-recruitment-2026-3092484) | - | New | 2026-12-21 10:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-senior-manager-chief-manager-cloud-automation-recruitment-2026-3092492) | - | New | 2026-12-21 10:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dot-chairperson-recruitment-2026-3092512) | - | New | 2026-12-21 10:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-delhi-project-technical-support-iii-recruitment-2026-3092526) | - | New | 2026-12-21 10:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-manager-senior-manager-category-management-recruitment-2026-3092530) | - | New | 2026-12-21 10:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/naval-dockyard-visakhapatnam-apprentice-recruitment-2027-3092498) | - | New | 2026-12-21 10:26:50 UTC |
