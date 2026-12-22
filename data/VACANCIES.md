@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-22 17:20:38 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-22 18:03:53 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lbsnaa-administrative-officer-accounts-recruitment-2026-3093307) | - | New | 2026-12-22 18:03:51 UTC |
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से आशुलिपिक (ग्रेड-II) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122163.pdf) | - | New | 2026-12-22 17:20:36 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/university-of-lucknow-subject-experts-of-computer-recruitment-2026-3093295) | - | New | 2026-12-22 17:20:36 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lucknow-university-subject-expert-business-recruitment-2026-3093297) | - | New | 2026-12-22 17:20:36 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-22 17:20:38 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zilla-panchayath-dakshina-kannada-supervisor-of-gram-recruitment-2026-3093183) | - | New | 2026-12-22 12:46:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cu-jammu-field-investigator-fi-recruitment-2026-3093187) | - | New | 2026-12-22 12:46:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/thsti-recruitment-2026-research-assistant-technician-3093172) | - | New | 2026-12-22 12:46:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-project-technical-support-iii-recruitment-2026-3093160) | - | New | 2026-12-22 12:46:14 UTC |
