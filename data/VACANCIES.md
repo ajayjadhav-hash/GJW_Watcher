@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-22 16:28:21 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-22 17:20:38 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से आशुलिपिक (ग्रेड-II) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122163.pdf) | - | New | 2026-12-22 17:20:36 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/university-of-lucknow-subject-experts-of-computer-recruitment-2026-3093295) | - | New | 2026-12-22 17:20:36 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lucknow-university-subject-expert-business-recruitment-2026-3093297) | - | New | 2026-12-22 17:20:36 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lucknow-university-subject-expert-of-history-recruitment-2026-3093299) | - | New | 2026-12-22 17:20:36 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-deputy-project-manager-electrical-recruitment-2026-3093301) | - | New | 2026-12-22 17:20:36 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/au-jodhpur-recruitment-2026-field-assistant-senior-research-fellow-3093305) | - | New | 2026-12-22 17:20:36 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cmfri-young-professional-i-modelling-recruitment-2026-3093303) | - | New | 2026-12-22 17:20:36 UTC |
 | `opsc_odisha` | [Term & Conditions](https://www.opsc.gov.in/Public/OPSC/term_conditions) | - | New | 2026-12-22 16:28:21 UTC |
 | `opsc_odisha` | [View All →](https://www.opsc.gov.in/Public/OPSC/photogallery) | - | New | 2026-12-22 16:28:21 UTC |
 | `opsc_odisha` | [inventory_2 OPSC promotions & disciplinary proceedings](https://www.concurrence.opsc.gov.in/) | - | New | 2026-12-22 16:28:21 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-22 16:28:21 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cu-jammu-field-investigator-fi-recruitment-2026-3093187) | - | New | 2026-12-22 12:46:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/thsti-recruitment-2026-research-assistant-technician-3093172) | - | New | 2026-12-22 12:46:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-project-technical-support-iii-recruitment-2026-3093160) | - | New | 2026-12-22 12:46:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-manager-senior-manager-analytics-recruitment-2026-3093189) | - | New | 2026-12-22 12:46:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/janpad-panchayat-kuakonda-rojgar-sahayak-recruitment-2026-3093185) | - | New | 2026-12-22 12:46:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/capf-assistant-commandant-ldce-recruitment-2026-3093178) | - | New | 2026-12-22 12:46:14 UTC |
-| `kvs_announcements` | [श्री दीपक कुमार डबराल के केविसं (मुख्या.) में उपायुक्त के पद पर कार्यभार ग्रहण करने के संबंध में। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122226.pdf) | - | New | 2026-12-22 11:56:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sit-west-bengal-recruitment-2026-team-lead-sector-expert-3093107) | - | New | 2026-12-22 11:56:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cel-recruitment-2026-human-resource-intern-3093135) | - | New | 2026-12-22 11:56:03 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-cimap-student-internship-recruitment-2026-3093144) | - | New | 2026-12-22 11:56:03 UTC |
