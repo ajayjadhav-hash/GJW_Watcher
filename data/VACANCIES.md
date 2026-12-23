@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 18:09:48 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 19:01:05 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UPSSSC Physical Instructor & Other Post Eligibility Result 2026 for 412 Post](https://rojgarresult.com/upsssc-physical-instructor-2026/) | - | New | 2026-12-23 19:01:04 UTC |
+| `rojgarresult_latest` | [UPSSSC Sports Directorate Eligibility Result 2026 for 108 Post](https://rojgarresult.com/upsssc-sports-directorate-2026/) | - | Updated (1x) | 2026-12-23 19:01:04 UTC |
+| `rojgarresult_latest` | [UP TET Online Form 2026 Teacher Eligibility Test](https://rojgarresult.com/up-tet-feb-2027/) | - | Updated (2x) | 2026-12-23 19:01:04 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upums-recruitment-2026-laboratory-assistant-deo-3093735) | - | New | 2026-12-23 19:01:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rites-recruitment-2026-deputy-general-manager-and-manager-3093733) | - | New | 2026-12-23 19:01:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rites-deputy-general-manager-civil-tunnel-recruitment-2026-3093737) | - | New | 2026-12-23 19:01:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mamc-mru-recruitment-2026-lab-assistant-data-entry-operator-3093729) | - | New | 2026-12-23 18:09:47 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lokpal-media-consultant-recruitment-2026-3093731) | - | New | 2026-12-23 18:09:47 UTC |
 | `opsc_odisha` | [link View Your Marks](https://opscechayan.in/#/auth/view-marks) | - | New | 2026-12-23 17:25:09 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-23 18:09:48 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-fellow-hydro-renewable-energy-recruitment-2026-3093467) | - | New | 2026-12-23 08:37:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pgich-recruitment-2026-dermatologist-general-physician-3093429) | - | New | 2026-12-23 08:37:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-and-district-magistrate-jangaon-recruitment-2026-deo-3093465) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kv-hinjilicut-regional-language-teacher-odia-recruitment-2026-3093442) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/oifms-technical-assistant-patents-recruitment-2026-3093431) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kerala-high-court-technical-person-for-e-sewa-kendra-recruitment-2026-3093462) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dia-rcoe-it-technician-recruitment-2026-3093448) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-dharwad-project-assistant-recruitment-2026-3093451) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lssssb-10-2-level-recruitment-2026-apply-online-for-150-je-supervisor-and-other-posts-3093437) | - | New | 2026-12-23 08:37:43 UTC |
