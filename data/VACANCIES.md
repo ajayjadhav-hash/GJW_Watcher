@@ -1,9 +1,44 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 14:47:56 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 16:30:39 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/152627_ASO_Programme_Notice.pdf) | - | New | 2026-12-23 16:30:39 UTC |
+| `rojgarresult_latest` | [OICL AO Administrative Officer Online Form 2027 for 596 Post](https://rojgarresult.com/oicl-ao-administrative-officer-2027/) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krishnagar-govt-p-t-t-i-recruitment-2026-guest-lecturer-3093699) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmo-etah-recruitment-2026-female-medical-officer-l-m-o-medical-officer-3093685) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dyas-head-coach-swimming-recruitment-2026-3093673) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tvvp-recruitment-2026-medical-specialist-3093677) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/medchal-malkajgiri-district-court-recruitment-2026-3093691) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sessions-judge-hyderabad-prosecuting-officer-recruitment-2026-3093719) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cutn-sports-trainers-gym-instructors-recruitment-2026-3093671) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-kota-para-legal-volunteer-plv-recruitment-2026-3093669) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-amritsar-recruitment-2026-electrician-helper-3093711) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/midc-marketing-officer-recruitment-2026-3093675) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/governor-s-secretariat-mp-recruitment-2026-assistant-3093707) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/fsi-recruitment-2026-carpenter-slipway-worker-3093679) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-mysuru-para-legal-volunteer-plv-recruitment-2026-3093697) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-ramanagara-recruitment-2026-para-legal-volunteer-and-plv-3093705) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-para-legal-volunteers-recruitment-2026-3093709) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-ranchi-registrar-recruitment-2026-3093689) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-jamshedpur-project-intern-computer-science-recruitment-2026-3093703) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-gurugram-para-legal-volunteer-recruitment-2026-3093695) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svsu-deputy-librarian-recruitment-2026-3093717) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-vadodara-recruitment-2026-additional-public-3093681) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dwcd-member-recruitment-2026-3093693) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drat-delhi-assistant-recruitment-2026-3093701) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/becil-customer-care-associates-recruitment-2026-3093713) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mohfw-deputy-director-administration-recruitment-2026-3093721) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-commissioner-hailakandi-recruitment-2026-accountant-3093667) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tezpur-university-junior-research-fellow-molecular-recruitment-2026-3093683) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-sessions-judge-kamrup-m-recruitment-2026-peon-chowkidar-3093687) | - | New | 2026-12-23 16:30:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rvnl-general-manager-electrical-recruitment-2026-3093715) | - | New | 2026-12-23 16:30:37 UTC |
+| `rojgarresult_latest` | [UPSSSC Vidhan Bhavan Rakshak Guard Answer Key 2026 for 170 Post](https://rojgarresult.com/upsssc-vidhan-bhavan-rakshak-2026/) | - | Updated (4x) | 2026-12-23 16:30:37 UTC |
+| `rojgarresult_latest` | [UPSSSC Auditor and Assistant Accountant Answer Key 2026 for 1957 Post](https://rojgarresult.com/upsssc-auditor-and-assistant-accountant-2026/) | - | Updated (4x) | 2026-12-23 16:30:37 UTC |
+| `rojgarresult_latest` | [UPSSSC Computer Cadre Answer Key 2026](https://rojgarresult.com/upsssc-computer-cadre-2026/) | - | Updated (4x) | 2026-12-23 16:30:37 UTC |
+| `rojgarresult_latest` | [UPSSSC Livestock Extension Officer Answer Key 2026 for 1251 Post](https://rojgarresult.com/upsssc-livestock-extension-2026/) | - | Updated (4x) | 2026-12-23 16:30:37 UTC |
+| `rojgarresult_latest` | [UPSSSC Veterinary Pharmacist Answer Key 2026 for 1308 Post](https://rojgarresult.com/upsssc-veterinary-pharmacist-2026/) | - | Updated (4x) | 2026-12-23 16:30:37 UTC |
 | `rojgarresult_latest` | [SSC JHT 2025 Final Result Marks 2026](https://rojgarresult.com/ssc-jht-result/) | - | New | 2026-12-23 14:47:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-senior-research-fellow-srf-recruitment-2026-3093647) | - | New | 2026-12-23 14:47:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhwu-recruitment-2026-head-of-itep-part-time-teacher-3093659) | - | New | 2026-12-23 14:47:55 UTC |
@@ -119,38 +154,3 @@ _Last updated: 2026-12-23 14:47:56 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-assistant-technical-assistant-3093446) | - | New | 2026-12-23 08:37:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-recruitment-2026-young-professional-3093460) | - | New | 2026-12-23 08:37:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/irctc-consultant-recruitment-2026-3093455) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ird-biosee-postdoctoral-researcher-recruitment-2026-3093440) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/biosee-postdoctoral-position-recruitment-2026-3093453) | - | New | 2026-12-23 08:37:43 UTC |
-| `sbi_careers` | [CORRIGENDUM](https://sbi.co.in/documents/77530/57941334/Corrigendum.pdf/62c3df6f-8289-1272-474c-75c18b61b2e3?t=1798007146478) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-kalyani-project-nurse-i-recruitment-2026-apply-online-3093421) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uou-research-assistant-recruitment-2026-3093390) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bathinda-recruitment-2026-project-research-scientist-3093427) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-nirwoh-dietician-recruitment-2026-3093412) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-junior-research-fellow-chemistry-recruitment-2026-3093396) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/klsgaci-recruitment-2026-3093419) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gem-chief-manager-buyer-management-central-ministries-recruitment-2026-3093402) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnu-senior-research-fellow-recruitment-2026-3093407) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/delhi-high-court-retired-officer-official-contract-recruitment-2026-3093425) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igims-patna-senior-resident-recruitment-2026-3093392) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-part-time-physical-director-recruitment-2026-3093394) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mod-director-recruitment-2026-3093410) | - | New | 2026-12-23 07:40:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sainik-school-chittorgarh-pem-pti-cum-matron-female-recruitment-2026-3093423) | - | New | 2026-12-23 07:40:02 UTC |
-| `rojgarresult_latest` | [NABARD Assistant Manager Online Form 2027 for 158 Post](https://rojgarresult.com/nabard-assistant-manager-2027/) | - | New | 2026-12-23 06:20:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhs-jagtial-recruitment-2026-staff-nurse-medical-officer-3093376) | - | New | 2026-12-23 06:20:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/epil-graduate-apprentice-civil-mechanical-electrical-recruitment-2026-3093366) | - | New | 2026-12-23 06:20:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-kolhapur-recruitment-2026-assistant-professor-3093381) | - | New | 2026-12-23 06:20:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-imtech-student-intern-recruitment-2026-3093358) | - | New | 2026-12-23 06:20:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-imtech-project-research-scientist-i-recruitment-2026-3093361) | - | New | 2026-12-23 06:20:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-imtech-project-associate-i-recruitment-2026-3093364) | - | New | 2026-12-23 06:20:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-neist-part-time-doctor-recruitment-2026-3093383) | - | New | 2026-12-23 06:20:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-arunachal-pradesh-recruitment-2026-assistant-professor-3093372) | - | New | 2026-12-23 06:20:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-andhra-pradesh-recruitment-2026-registrar-librarian-3093368) | - | New | 2026-12-23 06:20:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bel-trainee-engineer-i-recruitment-2026-3093378) | - | New | 2026-12-23 06:20:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rampur-raza-library-director-recruitment-2026-3093354) | - | New | 2026-12-23 05:28:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-hyderabad-junior-research-fellow-recruitment-2026-3093356) | - | New | 2026-12-23 05:28:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mfl-recruitment-2027-apply-online-for-dgm-chief-manager-and-more-posts-3093330) | - | New | 2026-12-23 05:28:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bel-recruitment-2026-iti-apprentice-3093340) | - | New | 2026-12-23 05:28:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bel-recruitment-2026-graduate-apprentice-technician-apprentice-3093342) | - | New | 2026-12-23 05:28:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lssssb-graduate-level-recruitment-2026-3093325) | - | New | 2026-12-23 05:28:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dpiit-junior-consultant-consumer-industry-section-recruitment-2026-3093345) | - | New | 2026-12-23 05:28:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-nipgr-project-associate-ii-recruitment-2026-3093347) | - | New | 2026-12-23 05:28:20 UTC |
