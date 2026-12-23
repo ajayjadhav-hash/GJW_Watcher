@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 19:01:05 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 19:49:30 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iacs-internship-recruitment-2026-3093739) | - | New | 2026-12-23 19:49:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-senior-project-associate-recruitment-2026-3093741) | - | New | 2026-12-23 19:49:29 UTC |
 | `rojgarresult_latest` | [UPSSSC Physical Instructor & Other Post Eligibility Result 2026 for 412 Post](https://rojgarresult.com/upsssc-physical-instructor-2026/) | - | New | 2026-12-23 19:01:04 UTC |
 | `rojgarresult_latest` | [UPSSSC Sports Directorate Eligibility Result 2026 for 108 Post](https://rojgarresult.com/upsssc-sports-directorate-2026/) | - | Updated (1x) | 2026-12-23 19:01:04 UTC |
 | `rojgarresult_latest` | [UP TET Online Form 2026 Teacher Eligibility Test](https://rojgarresult.com/up-tet-feb-2027/) | - | Updated (2x) | 2026-12-23 19:01:04 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-23 19:01:05 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [CISF ASI Paramedical Staff Admit Card 2026](https://rojgarresult.com/cisf-paramedical-staff-2026/) | - | Updated (2x) | 2026-12-23 09:32:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/university-of-burdwan-recruitment-2026-pharmacist-civil-engineer-3093433) | - | New | 2026-12-23 08:37:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-fellow-hydro-renewable-energy-recruitment-2026-3093467) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pgich-recruitment-2026-dermatologist-general-physician-3093429) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-and-district-magistrate-jangaon-recruitment-2026-deo-3093465) | - | New | 2026-12-23 08:37:43 UTC |
