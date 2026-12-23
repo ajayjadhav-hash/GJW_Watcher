@@ -1,9 +1,29 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 10:26:08 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 11:15:41 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/152627Scribe2.pdf) | - | New | 2026-12-23 11:15:41 UTC |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/092627_APP_Anskey.pdf) | - | New | 2026-12-23 11:15:41 UTC |
+| `opsc_odisha` | [link View Your Marks](https://opscechayan.in/#/auth/admitcard-by-applicationno) | - | New | 2026-12-23 11:15:41 UTC |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/092425_MO_Cutoff_Anskey.pdf) | - | New | 2026-12-23 11:15:41 UTC |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/152627_ASO_CategoryWiseBreakup_RejectionList.pdf) | - | New | 2026-12-23 11:15:41 UTC |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/062627_AHO_DocVeri_Intv.pdf) | - | New | 2026-12-23 11:15:41 UTC |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/122627_Lect_Phy_Edn_Prog_Written.pdf) | - | New | 2026-12-23 11:15:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pspcl-clerk-recruitment-2026-3093526) | - | New | 2026-12-23 11:15:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpkv-assistant-professor-computer-recruitment-2026-3093517) | - | New | 2026-12-23 11:15:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/doam-recruitment-2026-tourism-marketing-expert-ppp-expert-3093523) | - | New | 2026-12-23 11:15:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tiss-counsellor-recruitment-2026-3093530) | - | New | 2026-12-23 11:15:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/maharashtra-rto-driver-recruitment-2026-3093536) | - | New | 2026-12-23 11:15:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kerala-high-court-recruitment-2026-ai-ml-engineer-3093540) | - | New | 2026-12-23 11:15:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kerala-high-court-carpenter-recruitment-2026-3093544) | - | New | 2026-12-23 11:15:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dowr-rd-gr-member-secretary-recruitment-2026-3093528) | - | New | 2026-12-23 11:15:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-junior-research-fellow-jrf-recruitment-2026-3093542) | - | New | 2026-12-23 11:15:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-young-professional-ii-yp-ii-recruitment-2026-3093547) | - | New | 2026-12-23 11:15:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-guwahati-research-associate-civil-engineering-recruitment-2026-3093532) | - | New | 2026-12-23 11:15:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dfccil-general-manager-op-bd-recruitment-2026-3093534) | - | New | 2026-12-23 11:15:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/diat-recruitment-2026-research-associate-ra-senior-research-fellow-srf-3093521) | - | New | 2026-12-23 11:15:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bdl-recruitment-2026-contract-engineer-gsd-psg-3093501) | - | New | 2026-12-23 10:26:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ikst-postdoctoral-research-fellow-recruitment-2026-3093486) | - | New | 2026-12-23 10:26:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-yadgiri-district-project-manager-dpmu-recruitment-2026-3093488) | - | New | 2026-12-23 10:26:06 UTC |
@@ -134,23 +154,3 @@ _Last updated: 2026-12-23 10:26:08 UTC | Showing latest 150 entries._
 | `opsc_odisha` | [campaign Advertisement Check Advertisement chevron_right](https://www.opsc.gov.in/Public/OPSC/advertisement) | - | New | 2026-12-22 16:28:21 UTC |
 | `opsc_odisha` | [mail Message](https://opsc.gov.in/shri-arun-kumar-sarangi-ips-retd/) | - | New | 2026-12-22 16:28:21 UTC |
 | `opsc_odisha` | [Read More arrow_forward](https://opsc.gov.in/about-opsc/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Apply Online](https://opscechayan.in) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Archives](https://opsc.gov.in/archives/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Video Gallery](https://opsc.gov.in/video_gallery/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Photo Gallery](https://opsc.gov.in/photogallery/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Disclosure](https://opsc.gov.in/disclosure/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Orders](https://opsc.gov.in/orders/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Guidelines](https://opsc.gov.in/guidelines/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Attestation & Bio Data Form](https://opsc.gov.in/attestation_bio_data_form/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Previous Question Papers](https://opsc.gov.in/previous_question_papers/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Transparency & Objectivity](https://opsc.gov.in/transparency_objectivity/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Recruitment Calendar](https://opsc.gov.in/recruitment_calendar/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Syllabus](https://opsc.gov.in/syllabus/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Results](https://opsc.gov.in/results/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Admission Certificate](https://opsc.gov.in/admission_certificate/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Advertisement](https://opsc.gov.in/advertisement/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Compendium of Rules](https://opsc.gov.in/compendium_of_rules/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Annual Reports](https://opsc.gov.in/annual_reports/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [OPSC Manuals](https://opsc.gov.in/opsc_manuals/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Commission & Incumbency Chart](https://opsc.gov.in/commission_incumbency_chart/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Who’s Who](https://opsc.gov.in/whos_who/) | - | New | 2026-12-22 16:28:21 UTC |
