@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 17:25:10 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 18:09:48 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mamc-mru-recruitment-2026-lab-assistant-data-entry-operator-3093729) | - | New | 2026-12-23 18:09:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lokpal-media-consultant-recruitment-2026-3093731) | - | New | 2026-12-23 18:09:47 UTC |
 | `opsc_odisha` | [link View Your Marks](https://opscechayan.in/#/auth/view-marks) | - | New | 2026-12-23 17:25:09 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lucknow-university-junior-research-assistant-physics-recruitment-2026-3093725) | - | New | 2026-12-23 17:25:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhanlaxmi-bank-managing-director-ceo-recruitment-2026-3093723) | - | New | 2026-12-23 17:25:08 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-23 17:25:10 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dia-rcoe-it-technician-recruitment-2026-3093448) | - | New | 2026-12-23 08:37:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-dharwad-project-assistant-recruitment-2026-3093451) | - | New | 2026-12-23 08:37:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lssssb-10-2-level-recruitment-2026-apply-online-for-150-je-supervisor-and-other-posts-3093437) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/department-of-sports-consultant-secretarial-recruitment-2026-3093435) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-delhi-project-research-scientist-i-non-medical-recruitment-2026-3093444) | - | New | 2026-12-23 08:37:43 UTC |
