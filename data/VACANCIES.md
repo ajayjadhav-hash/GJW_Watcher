@@ -1,9 +1,18 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 08:37:44 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 09:32:21 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/salar-jung-museum-cctv-cum-fire-alarm-system-recruitment-2026-3093470) | - | New | 2026-12-23 09:32:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/salar-jung-museum-executive-office-assistant-recruitment-2026-3093472) | - | New | 2026-12-23 09:32:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ou-project-associate-i-b-recruitment-2026-3093478) | - | New | 2026-12-23 09:32:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-forest-office-perambalur-intern-naturalist-recruitment-2026-3093474) | - | New | 2026-12-23 09:32:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-coimbatore-case-worker-recruitment-2026-3093484) | - | New | 2026-12-23 09:32:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-multi-tasking-assistant-recruitment-2026-3093482) | - | New | 2026-12-23 09:32:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kau-assistant-professor-agricultural-statistics-recruitment-2026-3093480) | - | New | 2026-12-23 09:32:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/karnataka-rdpr-member-ombudsperson-appellate-recruitment-2026-3093476) | - | New | 2026-12-23 09:32:19 UTC |
+| `rojgarresult_latest` | [CISF ASI Paramedical Staff Admit Card 2026](https://rojgarresult.com/cisf-paramedical-staff-2026/) | - | Updated (2x) | 2026-12-23 09:32:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/university-of-burdwan-recruitment-2026-pharmacist-civil-engineer-3093433) | - | New | 2026-12-23 08:37:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-fellow-hydro-renewable-energy-recruitment-2026-3093467) | - | New | 2026-12-23 08:37:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pgich-recruitment-2026-dermatologist-general-physician-3093429) | - | New | 2026-12-23 08:37:43 UTC |
@@ -145,12 +154,3 @@ _Last updated: 2026-12-23 08:37:44 UTC | Showing latest 150 entries._
 | `indgovtjobs_latest` | [IDBI Bank](https://www.indgovtjobs.in/2026/12/idbi-bank-internal-ombudsman.html) | - | New | 2026-12-22 16:28:20 UTC |
 | `indgovtjobs_latest` | [NTPC Limited](https://www.indgovtjobs.in/2026/12/ntpc-limited-executive-internal-audit.html) | - | New | 2026-12-22 16:28:20 UTC |
 | `indgovtjobs_latest` | [SECI](https://www.indgovtjobs.in/2026/12/seci-experienced-professionals.html) | - | New | 2026-12-22 16:28:20 UTC |
-| `indgovtjobs_latest` | [ICHR](https://www.indgovtjobs.in/2026/12/ichr-jrf-recruitment.html) | - | New | 2026-12-22 16:28:20 UTC |
-| `indgovtjobs_latest` | [India Seeds](https://www.indgovtjobs.in/2026/12/india-seeds-recruitment.html) | - | New | 2026-12-22 16:28:20 UTC |
-| `sarkariresult_latest` | [APSC Assistant Accounts Officer Online Form 2026 / Last Date : 20/01/2027](https://www.sarkariresult.com/2026/apsc-14-2026/) | - | New | 2026-12-22 16:28:19 UTC |
-| `sarkariresult_latest` | [CRPF Paramedical Staff Online Form 2027 / Last Date : 30/01/2027](https://www.sarkariresult.com/2026/crpf-paramedical-staff-jan27/) | - | New | 2026-12-22 16:28:19 UTC |
-| `sarkariresult_latest` | [HPPSC Various Post Online Form 2026 / Last Date : 18/01/2027](https://www.sarkariresult.com/2026/hppsc-various-post-dec-2026/) | - | New | 2026-12-22 16:28:19 UTC |
-| `sarkariresult_latest` | [IIIT Kota Teaching and Non Teaching Various Post Online Form 2026 / Last Date : 31/12/2026](https://www.sarkariresult.com/2026/iiit-kota-recruitment-dec26/) | - | New | 2026-12-22 16:28:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gsvm-medical-college-senior-project-assistant-recruitment-2026-3093275) | - | New | 2026-12-22 16:28:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cbmr-senior-research-fellow-srf-recruitment-2026-3093277) | - | New | 2026-12-22 16:28:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-baghpat-para-legal-volunteer-recruitment-2026-3093279) | - | New | 2026-12-22 16:28:19 UTC |
