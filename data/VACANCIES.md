@@ -1,9 +1,23 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 11:15:41 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 12:01:09 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nims-project-technical-support-iii-recruitment-2026-3093557) | - | New | 2026-12-23 12:01:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cuddalore-forest-division-nature-conservation-practitioner-recruitment-2026-3093560) | - | New | 2026-12-23 12:01:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/imu-recruitment-2026-apply-online-for-6-faculty-assistant-engineer-and-more-posts-3093562) | - | New | 2026-12-23 12:01:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-junior-operator-computer-recruitment-2026-3093574) | - | New | 2026-12-23 12:01:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-project-technical-support-recruitment-2026-3093555) | - | New | 2026-12-23 12:01:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-technical-support-iii-project-nurse-3093570) | - | New | 2026-12-23 12:01:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mssc-security-supervisory-officer-sso-recruitment-2026-3093551) | - | New | 2026-12-23 12:01:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/civil-hospital-bhandara-recruitment-2026-lab-technician-counsellor-3093572) | - | New | 2026-12-23 12:01:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cuk-guest-faculty-recruitment-2026-3093564) | - | New | 2026-12-23 12:01:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-warder-recruitment-2026-apply-online-for-288-posts-3057018) | - | New | 2026-12-23 12:01:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/govt-iti-leh-guest-faculty-electronic-mechanic-recruitment-2026-3093568) | - | New | 2026-12-23 12:01:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-nbrc-project-research-scientist-ii-non-medical-recruitment-2026-3093553) | - | New | 2026-12-23 12:01:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/canara-bank-recruitment-2026-apply-online-for-2-internal-ombudsman-chief-digital-officer-posts-3093566) | - | New | 2026-12-23 12:01:07 UTC |
+| `rojgarresult_latest` | [SSC Stenographer Result 2026](https://rojgarresult.com/ssc-stenographer-2026/) | - | Updated (1x) | 2026-12-23 12:01:07 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/152627Scribe2.pdf) | - | New | 2026-12-23 11:15:41 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/092627_APP_Anskey.pdf) | - | New | 2026-12-23 11:15:41 UTC |
 | `opsc_odisha` | [link View Your Marks](https://opscechayan.in/#/auth/admitcard-by-applicationno) | - | New | 2026-12-23 11:15:41 UTC |
@@ -140,17 +154,3 @@ _Last updated: 2026-12-23 11:15:41 UTC | Showing latest 150 entries._
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/09/20-Aug-2026-Assistant-Professor-Broad-Speciality-Physical-Medicine-Rehabilitation-Advt.-No.-03-of-2025-26-.pdf) | - | New | 2026-12-22 16:28:21 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/09/20-Aug-2026-Assistant-Professor-Broad-Speciality-Microbiology-Advt.-No.-03-of-2025-26-Recommendation-Notice.pdf) | - | New | 2026-12-22 16:28:21 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/09/20-Aug-2026-Assistant-Professor-Broad-Speciality-Pharmacology-Advt.-No.-03-of-2025-26-Recommendation-Notice.pdf) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/09/20-Aug-2026-Assistant-Professor-Broad-Speciality-Radio-diagnosis-Advt.-No.-03-of-2025-26-Recommendation-Noti.pdf) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/09/20-Aug-2026-Assistant-Professor-Broad-Speciality-Pharmacology-Advt.-No.-03-of-2025-26-Rejection-Notice.pdf) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [View All →](https://www.opsc.gov.in/Public/OPSC/whats_new) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [book_ribbon Guidelines View Guidelines chevron_right](https://www.opsc.gov.in/Public/OPSC/guidelines) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [edit Attestation & Bio Data Form Download Forms chevron_right](https://www.opsc.gov.in/Public/OPSC/download_forms) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [chrome_reader_mode Transparency & Objectivity View Transparency & Objectivity chevron_right](https://www.opsc.gov.in/Public/OPSC/transparency_objectivity) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [book_ribbon Previous Question Papers Download Previous Question Papers chevron_right](https://www.opsc.gov.in/Public/OPSC/previous_question_papers) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [calendar_month Recruitment Calendar View recruitment schedule chevron_right](https://www.opsc.gov.in/Public/OPSC/recruitment_calendar) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [menu_book Syllabus Download exam syllabus chevron_right](https://www.opsc.gov.in/Public/OPSC/syllabus) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [assignment Results View examination results chevron_right](https://www.opsc.gov.in/Public/OPSC/results) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [id_card Admission Certificate Download Your Admission Certificate chevron_right](https://www.opsc.gov.in/Public/OPSC/admission_certificate) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [campaign Advertisement Check Advertisement chevron_right](https://www.opsc.gov.in/Public/OPSC/advertisement) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [mail Message](https://opsc.gov.in/shri-arun-kumar-sarangi-ips-retd/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Read More arrow_forward](https://opsc.gov.in/about-opsc/) | - | New | 2026-12-22 16:28:21 UTC |
