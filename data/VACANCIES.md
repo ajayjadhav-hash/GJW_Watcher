@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-22 22:43:07 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 00:51:34 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uso-prl-junior-research-fellow-jrf-recruitment-2026-3093309) | - | New | 2026-12-23 00:51:32 UTC |
 | `sarkariresult_latest` | [HPRCA Assistant Forest Guards Online Form 2026 / Last Date : 27/01/2026](https://www.sarkariresult.com/2026/hprca-afg-dec-2026/) | - | New | 2026-12-22 22:43:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lbsnaa-administrative-officer-accounts-recruitment-2026-3093307) | - | New | 2026-12-22 18:03:51 UTC |
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से आशुलिपिक (ग्रेड-II) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122163.pdf) | - | New | 2026-12-22 17:20:36 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-22 22:43:07 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ksbb-district-coordinator-kollam-recruitment-2026-3093166) | - | New | 2026-12-22 12:46:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dkzp-supervisor-of-gram-panchayat-library-recruitment-2026-3093175) | - | New | 2026-12-22 12:46:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zilla-panchayath-dakshina-kannada-supervisor-of-gram-recruitment-2026-3093183) | - | New | 2026-12-22 12:46:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cu-jammu-field-investigator-fi-recruitment-2026-3093187) | - | New | 2026-12-22 12:46:14 UTC |
