@@ -1,9 +1,24 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 13:57:28 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 14:47:56 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [SSC JHT 2025 Final Result Marks 2026](https://rojgarresult.com/ssc-jht-result/) | - | New | 2026-12-23 14:47:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-senior-research-fellow-srf-recruitment-2026-3093647) | - | New | 2026-12-23 14:47:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhwu-recruitment-2026-head-of-itep-part-time-teacher-3093659) | - | New | 2026-12-23 14:47:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nalsar-implementation-coordinator-recruitment-2026-3093643) | - | New | 2026-12-23 14:47:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-health-society-cuddalore-medical-consultant-recruitment-2026-3093657) | - | New | 2026-12-23 14:47:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nmpa-deputy-chief-vigilance-officer-recruitment-2026-3093651) | - | New | 2026-12-23 14:47:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-tumakuru-para-legal-volunteers-plvs-recruitment-2026-3093665) | - | New | 2026-12-23 14:47:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cip-ranchi-senior-resident-psychiatry-recruitment-2026-3093653) | - | New | 2026-12-23 14:47:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jsou-recruitment-2026-accountant-registrar-3093655) | - | New | 2026-12-23 14:47:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cip-project-technical-assistant-recruitment-2026-3093661) | - | New | 2026-12-23 14:47:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cip-accountant-equivalent-to-project-technical-recruitment-2026-3093663) | - | New | 2026-12-23 14:47:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hindu-college-assistant-professor-recruitment-2026-3093649) | - | New | 2026-12-23 14:47:55 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-lady-physical-director-recruitment-2026-3093645) | - | New | 2026-12-23 14:47:55 UTC |
+| `rojgarresult_latest` | [UPSSSC Lower PCS 10+2 Exam Date 2026 for 1784 Post](https://rojgarresult.com/upsssc-lower-pcs-inter-2026/) | - | Updated (2x) | 2026-12-23 14:47:55 UTC |
+| `rojgarresult_latest` | [RRB Railway Section Controller CBAT Exam Date 2026](https://rojgarresult.com/rrb-railway-section-controller-2026/) | - | Updated (3x) | 2026-12-23 14:47:55 UTC |
 | `kvs_announcements` | [वरिष्ठ सचिवालय सहायक (SSA) पद हेतु द्वितीय चरण के दस्तावेज़ सत्यापन के लिए चयनित अभ्यर्थियों की सूची एवं सूचना (भर्ती अधिसूचना संख्या 01/2025)। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122393.pdf) | - | New | 2026-12-23 13:57:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ukmssb-x-ray-technician-recruitment-2026-3093613) | - | New | 2026-12-23 13:57:26 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pjtau-senior-research-fellow-srf-recruitment-2026-3093617) | - | New | 2026-12-23 13:57:26 UTC |
@@ -139,18 +154,3 @@ _Last updated: 2026-12-23 13:57:28 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lssssb-graduate-level-recruitment-2026-3093325) | - | New | 2026-12-23 05:28:20 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dpiit-junior-consultant-consumer-industry-section-recruitment-2026-3093345) | - | New | 2026-12-23 05:28:20 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-nipgr-project-associate-ii-recruitment-2026-3093347) | - | New | 2026-12-23 05:28:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-patna-research-assistant-recruitment-2026-apply-offline-3093350) | - | New | 2026-12-23 05:28:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-officer-in-charge-polyclinic-recruitment-2026-3093336) | - | New | 2026-12-23 05:28:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ntpc-assistant-officer-recruitment-2026-3093338) | - | New | 2026-12-23 05:28:20 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से आशुलिपिक (ग्रेड-II) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122350.pdf) | - | New | 2026-12-23 04:31:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcfl-operator-trainee-recruitment-2026-27-3093323) | - | New | 2026-12-23 04:31:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/oicl-ao-recruitment-2026-3093319) | - | New | 2026-12-23 04:31:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-nabi-recruitment-2026-junior-research-fellow-project-associate-3093313) | - | New | 2026-12-23 03:33:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kribhco-recruitment-2026-operator-chief-operator-3093315) | - | New | 2026-12-23 03:33:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kribhco-security-naik-recruitment-2026-3093317) | - | New | 2026-12-23 03:33:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/oil-recruitment-2026-contractual-engineer-ai-ml-3093311) | - | New | 2026-12-23 02:41:49 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/052526OCSExamCentreJayapur.pdf) | - | New | 2026-12-23 01:53:29 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/082627_AAE_Programe.pdf) | - | New | 2026-12-23 01:53:29 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/132627Categorywise.pdf) | - | New | 2026-12-23 01:53:29 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/072627_progrmWrt.pdf) | - | New | 2026-12-23 01:53:29 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/072627_scribe_0001.pdf) | - | New | 2026-12-23 01:53:29 UTC |
