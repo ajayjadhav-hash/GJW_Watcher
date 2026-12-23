@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 01:53:29 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 02:41:51 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/oil-recruitment-2026-contractual-engineer-ai-ml-3093311) | - | New | 2026-12-23 02:41:49 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/052526OCSExamCentreJayapur.pdf) | - | New | 2026-12-23 01:53:29 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/082627_AAE_Programe.pdf) | - | New | 2026-12-23 01:53:29 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/132627Categorywise.pdf) | - | New | 2026-12-23 01:53:29 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-23 01:53:29 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [MPPSC MP ADPO Result 2026](https://rojgarresult.com/mppsc-mp-adpo-2026/) | - | New | 2026-12-22 12:46:14 UTC |
 | `rojgarresult_latest` | [Delhi High Court JJA Judicial Assistant Restorer Mains Result 2026](https://rojgarresult.com/delhi-h-c-jr-judicial-assistant-restorer-2026/) | - | New | 2026-12-22 12:46:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vjti-recruitment-2026-project-associate-project-data-associate-3093170) | - | New | 2026-12-22 12:46:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sbt-davv-visiting-faculty-recruitment-2026-3093181) | - | New | 2026-12-22 12:46:14 UTC |
