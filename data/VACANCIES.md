@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 16:30:39 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 17:25:10 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `opsc_odisha` | [link View Your Marks](https://opscechayan.in/#/auth/view-marks) | - | New | 2026-12-23 17:25:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lucknow-university-junior-research-assistant-physics-recruitment-2026-3093725) | - | New | 2026-12-23 17:25:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhanlaxmi-bank-managing-director-ceo-recruitment-2026-3093723) | - | New | 2026-12-23 17:25:08 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/152627_ASO_Programme_Notice.pdf) | - | New | 2026-12-23 16:30:39 UTC |
 | `rojgarresult_latest` | [OICL AO Administrative Officer Online Form 2027 for 596 Post](https://rojgarresult.com/oicl-ao-administrative-officer-2027/) | - | New | 2026-12-23 16:30:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krishnagar-govt-p-t-t-i-recruitment-2026-guest-lecturer-3093699) | - | New | 2026-12-23 16:30:37 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-23 16:30:39 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lssssb-10-2-level-recruitment-2026-apply-online-for-150-je-supervisor-and-other-posts-3093437) | - | New | 2026-12-23 08:37:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/department-of-sports-consultant-secretarial-recruitment-2026-3093435) | - | New | 2026-12-23 08:37:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-delhi-project-research-scientist-i-non-medical-recruitment-2026-3093444) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-assistant-technical-assistant-3093446) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-recruitment-2026-young-professional-3093460) | - | New | 2026-12-23 08:37:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/irctc-consultant-recruitment-2026-3093455) | - | New | 2026-12-23 08:37:43 UTC |
