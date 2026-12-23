@@ -1,9 +1,22 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 12:57:56 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 13:57:28 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `kvs_announcements` | [वरिष्ठ सचिवालय सहायक (SSA) पद हेतु द्वितीय चरण के दस्तावेज़ सत्यापन के लिए चयनित अभ्यर्थियों की सूची एवं सूचना (भर्ती अधिसूचना संख्या 01/2025)। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122393.pdf) | - | New | 2026-12-23 13:57:27 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ukmssb-x-ray-technician-recruitment-2026-3093613) | - | New | 2026-12-23 13:57:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pjtau-senior-research-fellow-srf-recruitment-2026-3093617) | - | New | 2026-12-23 13:57:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hanumakonda-district-recruitment-2026-apply-offline-for-19-junior-assistant-typist-and-more-posts-3093626) | - | New | 2026-12-23 13:57:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-project-technical-support-iii-recruitment-2026-3093637) | - | New | 2026-12-23 13:57:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsil-office-satara-revenue-sevak-kotwal-recruitment-2026-3093635) | - | New | 2026-12-23 13:57:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sndt-assistant-professor-for-m-a-in-history-recruitment-2026-3093639) | - | New | 2026-12-23 13:57:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhopal-recruitment-2026-deo-research-assistant-staff-nurse-3093633) | - | New | 2026-12-23 13:57:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iti-limited-recruitment-2026-apprentice-3093641) | - | New | 2026-12-23 13:57:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcb-project-research-scientist-i-recruitment-2026-3093624) | - | New | 2026-12-23 13:57:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-project-assistant-i-neev-recruitment-2026-3093622) | - | New | 2026-12-23 13:57:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hindu-college-assistant-professor-recruitment-2026-3093615) | - | New | 2026-12-23 13:57:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/npc-recruitment-2026-senior-professional-account-executive-3093620) | - | New | 2026-12-23 13:57:26 UTC |
 | `opsc_odisha` | [link Submit Objection / Suggestion](https://opscechayan.in/#/auth/objection-details) | - | New | 2026-12-23 12:57:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhu-junior-research-fellow-computer-science-recruitment-2026-3093581) | - | New | 2026-12-23 12:57:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sndtwu-recruitment-2026-assistant-professor-3093594) | - | New | 2026-12-23 12:57:54 UTC |
@@ -141,16 +154,3 @@ _Last updated: 2026-12-23 12:57:56 UTC | Showing latest 150 entries._
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/132627Categorywise.pdf) | - | New | 2026-12-23 01:53:29 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/072627_progrmWrt.pdf) | - | New | 2026-12-23 01:53:29 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/072627_scribe_0001.pdf) | - | New | 2026-12-23 01:53:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uso-prl-junior-research-fellow-jrf-recruitment-2026-3093309) | - | New | 2026-12-23 00:51:32 UTC |
-| `sarkariresult_latest` | [HPRCA Assistant Forest Guards Online Form 2026 / Last Date : 27/01/2026](https://www.sarkariresult.com/2026/hprca-afg-dec-2026/) | - | New | 2026-12-22 22:43:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lbsnaa-administrative-officer-accounts-recruitment-2026-3093307) | - | New | 2026-12-22 18:03:51 UTC |
-| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से आशुलिपिक (ग्रेड-II) के पद हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122163.pdf) | - | New | 2026-12-22 17:20:36 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/university-of-lucknow-subject-experts-of-computer-recruitment-2026-3093295) | - | New | 2026-12-22 17:20:36 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lucknow-university-subject-expert-business-recruitment-2026-3093297) | - | New | 2026-12-22 17:20:36 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lucknow-university-subject-expert-of-history-recruitment-2026-3093299) | - | New | 2026-12-22 17:20:36 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-deputy-project-manager-electrical-recruitment-2026-3093301) | - | New | 2026-12-22 17:20:36 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/au-jodhpur-recruitment-2026-field-assistant-senior-research-fellow-3093305) | - | New | 2026-12-22 17:20:36 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cmfri-young-professional-i-modelling-recruitment-2026-3093303) | - | New | 2026-12-22 17:20:36 UTC |
-| `opsc_odisha` | [Term & Conditions](https://www.opsc.gov.in/Public/OPSC/term_conditions) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [View All →](https://www.opsc.gov.in/Public/OPSC/photogallery) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [inventory_2 OPSC promotions & disciplinary proceedings](https://www.concurrence.opsc.gov.in/) | - | New | 2026-12-22 16:28:21 UTC |
