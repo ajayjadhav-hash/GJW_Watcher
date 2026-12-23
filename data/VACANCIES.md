@@ -1,9 +1,21 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 09:32:21 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 10:26:08 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bdl-recruitment-2026-contract-engineer-gsd-psg-3093501) | - | New | 2026-12-23 10:26:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ikst-postdoctoral-research-fellow-recruitment-2026-3093486) | - | New | 2026-12-23 10:26:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-yadgiri-district-project-manager-dpmu-recruitment-2026-3093488) | - | New | 2026-12-23 10:26:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcb-research-associate-i-recruitment-2026-3093499) | - | New | 2026-12-23 10:26:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcb-project-technical-support-iii-recruitment-2026-3093510) | - | New | 2026-12-23 10:26:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ccrh-senior-research-fellow-homoeopathy-recruitment-2026-3093514) | - | New | 2026-12-23 10:26:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ccrh-recruitment-2026-consultant-senior-research-fellow-3093512) | - | New | 2026-12-23 10:26:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/avfu-un-skilled-worker-recruitment-2026-3093503) | - | New | 2026-12-23 10:26:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-part-time-medical-officer-recruitment-2026-3093495) | - | New | 2026-12-23 10:26:06 UTC |
+| `rojgarresult_latest` | [UPSC EPFO APFC Answer Key 2026](https://rojgarresult.com/upsc-epfo-apfc-2026/) | - | Updated (3x) | 2026-12-23 10:26:06 UTC |
+| `rojgarresult_latest` | [IBPS Clerk XVI Result / Score Card 2026 for 11403 Post](https://rojgarresult.com/ibps-clerk-xvi-2026/) | - | Updated (2x) | 2026-12-23 10:26:06 UTC |
+| `rojgarresult_latest` | [IIM CAT Result 2026 Score Card](https://rojgarresult.com/iim-cat-2026/) | - | Updated (3x) | 2026-12-23 10:26:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/salar-jung-museum-cctv-cum-fire-alarm-system-recruitment-2026-3093470) | - | New | 2026-12-23 09:32:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/salar-jung-museum-executive-office-assistant-recruitment-2026-3093472) | - | New | 2026-12-23 09:32:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ou-project-associate-i-b-recruitment-2026-3093478) | - | New | 2026-12-23 09:32:19 UTC |
@@ -142,15 +154,3 @@ _Last updated: 2026-12-23 09:32:21 UTC | Showing latest 150 entries._
 | `opsc_odisha` | [OPSC Manuals](https://opsc.gov.in/opsc_manuals/) | - | New | 2026-12-22 16:28:21 UTC |
 | `opsc_odisha` | [Commission & Incumbency Chart](https://opsc.gov.in/commission_incumbency_chart/) | - | New | 2026-12-22 16:28:21 UTC |
 | `opsc_odisha` | [Who’s Who](https://opsc.gov.in/whos_who/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Organogram](https://opsc.gov.in/organogram/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [History](https://opsc.gov.in/history/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Role & Functions](https://opsc.gov.in/role_functions/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [Vision & Mission](https://opsc.gov.in/vision_mission/) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [account_circle](https://sgovodisha.in/opsc/securelogin) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [volume_up](https://www.opsc.gov.in/Public/OPSC/screen_reader_access) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [help_outline FAQs](https://www.opsc.gov.in/Public/OPSC/allfaqs) | - | New | 2026-12-22 16:28:21 UTC |
-| `opsc_odisha` | [account_tree Sitemap](https://www.opsc.gov.in/Public/OPSC/sitemap) | - | New | 2026-12-22 16:28:21 UTC |
-| `indgovtjobs_latest` | [AMDA](https://www.indgovtjobs.in/2026/12/amda-recruitment.html) | - | New | 2026-12-22 16:28:20 UTC |
-| `indgovtjobs_latest` | [IDBI Bank](https://www.indgovtjobs.in/2026/12/idbi-bank-internal-ombudsman.html) | - | New | 2026-12-22 16:28:20 UTC |
-| `indgovtjobs_latest` | [NTPC Limited](https://www.indgovtjobs.in/2026/12/ntpc-limited-executive-internal-audit.html) | - | New | 2026-12-22 16:28:20 UTC |
-| `indgovtjobs_latest` | [SECI](https://www.indgovtjobs.in/2026/12/seci-experienced-professionals.html) | - | New | 2026-12-22 16:28:20 UTC |
