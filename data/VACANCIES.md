@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 02:41:51 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 03:33:59 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-nabi-recruitment-2026-junior-research-fellow-project-associate-3093313) | - | New | 2026-12-23 03:33:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kribhco-recruitment-2026-operator-chief-operator-3093315) | - | New | 2026-12-23 03:33:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kribhco-security-naik-recruitment-2026-3093317) | - | New | 2026-12-23 03:33:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/oil-recruitment-2026-contractual-engineer-ai-ml-3093311) | - | New | 2026-12-23 02:41:49 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/052526OCSExamCentreJayapur.pdf) | - | New | 2026-12-23 01:53:29 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/082627_AAE_Programe.pdf) | - | New | 2026-12-23 01:53:29 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-23 02:41:51 UTC | Showing latest 150 entries._
 | `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत KVS में TGT (शारीरिक एवं स्वास्थ्य शिक्षा) तथा NVS में TGT (शारीरिक शिक्षा – महिला एवं पुरुष) पदों हेतु चयन पैनल। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122265.pdf) | - | New | 2026-12-22 12:46:14 UTC |
 | `rojgarresult_latest` | [BPSC 72nd New Exam Date 2026 for 1230 Post](https://rojgarresult.com/bpsc-72nd-2026/) | - | New | 2026-12-22 12:46:14 UTC |
 | `rojgarresult_latest` | [SCI Junior Court Attendant Admit Card 2026 for 130 Post](https://rojgarresult.com/sci-junior-court-attendant-2026/) | - | New | 2026-12-22 12:46:14 UTC |
-| `rojgarresult_latest` | [MPPSC MP ADPO Result 2026](https://rojgarresult.com/mppsc-mp-adpo-2026/) | - | New | 2026-12-22 12:46:14 UTC |
-| `rojgarresult_latest` | [Delhi High Court JJA Judicial Assistant Restorer Mains Result 2026](https://rojgarresult.com/delhi-h-c-jr-judicial-assistant-restorer-2026/) | - | New | 2026-12-22 12:46:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vjti-recruitment-2026-project-associate-project-data-associate-3093170) | - | New | 2026-12-22 12:46:14 UTC |
