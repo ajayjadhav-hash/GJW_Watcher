@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 00:51:34 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-23 01:53:29 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/052526OCSExamCentreJayapur.pdf) | - | New | 2026-12-23 01:53:29 UTC |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/082627_AAE_Programe.pdf) | - | New | 2026-12-23 01:53:29 UTC |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/132627Categorywise.pdf) | - | New | 2026-12-23 01:53:29 UTC |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/072627_progrmWrt.pdf) | - | New | 2026-12-23 01:53:29 UTC |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/072627_scribe_0001.pdf) | - | New | 2026-12-23 01:53:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uso-prl-junior-research-fellow-jrf-recruitment-2026-3093309) | - | New | 2026-12-23 00:51:32 UTC |
 | `sarkariresult_latest` | [HPRCA Assistant Forest Guards Online Form 2026 / Last Date : 27/01/2026](https://www.sarkariresult.com/2026/hprca-afg-dec-2026/) | - | New | 2026-12-22 22:43:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lbsnaa-administrative-officer-accounts-recruitment-2026-3093307) | - | New | 2026-12-22 18:03:51 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-23 00:51:34 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [Delhi High Court JJA Judicial Assistant Restorer Mains Result 2026](https://rojgarresult.com/delhi-h-c-jr-judicial-assistant-restorer-2026/) | - | New | 2026-12-22 12:46:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vjti-recruitment-2026-project-associate-project-data-associate-3093170) | - | New | 2026-12-22 12:46:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sbt-davv-visiting-faculty-recruitment-2026-3093181) | - | New | 2026-12-22 12:46:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-kozhikode-programme-associate-recruitment-2026-3093155) | - | New | 2026-12-22 12:46:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/si-met-assistant-recruitment-2026-3093158) | - | New | 2026-12-22 12:46:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ksbb-district-coordinator-kollam-recruitment-2026-3093166) | - | New | 2026-12-22 12:46:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dkzp-supervisor-of-gram-panchayat-library-recruitment-2026-3093175) | - | New | 2026-12-22 12:46:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zilla-panchayath-dakshina-kannada-supervisor-of-gram-recruitment-2026-3093183) | - | New | 2026-12-22 12:46:14 UTC |
