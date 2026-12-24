@@ -1,9 +1,26 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 05:30:50 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 06:25:19 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sci_recruitments` | [Answer keys of the Objective Type Test and Objective Type Technical Aptitude Test for the post of Court Assistant (Technical Assistant-cum-Programmer) held on 22.12.2026](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122440.pdf) | - | New | 2026-12-24 06:25:18 UTC |
+| `rojgarresult_latest` | [UIIC Assistant Online Form 2027 for 400 Post](https://rojgarresult.com/uiic-assistant-2027/) | - | New | 2026-12-24 06:25:17 UTC |
+| `rojgarresult_latest` | [JTET Answer Key 2026 OMR Sheet / Jharkhand Teacher Eligibility Test](https://rojgarresult.com/jharkhand-teacher-eligibility-test-2026/) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iul-site-engineer-site-manager-recruitment-2026-3093818) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/up-higher-judicial-service-recruitment-2026-3093826) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnjfu-assistant-professor-contractual-recruitment-2026-3093814) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sikkim-university-recruitment-2026-professor-3093797) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-project-research-scientist-i-recruitment-2026-3093824) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-jrf-chemistry-recruitment-2026-3093822) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/duk-junior-ai-developer-recruitment-2026-3093816) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-recruitment-2026-deo-clerk-driver-nursing-assistant-3093830) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bilaspur-senior-resident-recruitment-2026-3093806) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-project-manager-center-for-creative-recruitment-2026-3093828) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ntpc-executive-internal-audit-recruitment-2026-3093799) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hindu-college-assistant-professor-recruitment-2026-3093808) | - | New | 2026-12-24 06:25:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhsrc-sr-graphic-designer-recruitment-2026-3093820) | - | New | 2026-12-24 06:25:17 UTC |
+| `rojgarresult_latest` | [Allahabad High Court Private Secretary Stage II Exam City Details 2026](https://rojgarresult.com/allahabad-high-court-private-secretary-2026/) | - | Updated (2x) | 2026-12-24 06:25:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ni-msme-faculty-associate-recruitment-2026-3093776) | - | New | 2026-12-24 05:30:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/npcil-kalpakkam-recruitment-2026-3093793) | - | New | 2026-12-24 05:30:48 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-dharwad-project-associate-recruitment-2026-3093780) | - | New | 2026-12-24 05:30:48 UTC |
@@ -137,20 +154,3 @@ _Last updated: 2026-12-24 05:30:50 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/civil-hospital-bhandara-recruitment-2026-lab-technician-counsellor-3093572) | - | New | 2026-12-23 12:01:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cuk-guest-faculty-recruitment-2026-3093564) | - | New | 2026-12-23 12:01:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-warder-recruitment-2026-apply-online-for-288-posts-3057018) | - | New | 2026-12-23 12:01:07 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/govt-iti-leh-guest-faculty-electronic-mechanic-recruitment-2026-3093568) | - | New | 2026-12-23 12:01:07 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-nbrc-project-research-scientist-ii-non-medical-recruitment-2026-3093553) | - | New | 2026-12-23 12:01:07 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/canara-bank-recruitment-2026-apply-online-for-2-internal-ombudsman-chief-digital-officer-posts-3093566) | - | New | 2026-12-23 12:01:07 UTC |
-| `rojgarresult_latest` | [SSC Stenographer Result 2026](https://rojgarresult.com/ssc-stenographer-2026/) | - | Updated (1x) | 2026-12-23 12:01:07 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/152627Scribe2.pdf) | - | New | 2026-12-23 11:15:41 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/092627_APP_Anskey.pdf) | - | New | 2026-12-23 11:15:41 UTC |
-| `opsc_odisha` | [link View Your Marks](https://opscechayan.in/#/auth/admitcard-by-applicationno) | - | New | 2026-12-23 11:15:41 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/092425_MO_Cutoff_Anskey.pdf) | - | New | 2026-12-23 11:15:41 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/152627_ASO_CategoryWiseBreakup_RejectionList.pdf) | - | New | 2026-12-23 11:15:41 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/062627_AHO_DocVeri_Intv.pdf) | - | New | 2026-12-23 11:15:41 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/122627_Lect_Phy_Edn_Prog_Written.pdf) | - | New | 2026-12-23 11:15:41 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pspcl-clerk-recruitment-2026-3093526) | - | New | 2026-12-23 11:15:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpkv-assistant-professor-computer-recruitment-2026-3093517) | - | New | 2026-12-23 11:15:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/doam-recruitment-2026-tourism-marketing-expert-ppp-expert-3093523) | - | New | 2026-12-23 11:15:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tiss-counsellor-recruitment-2026-3093530) | - | New | 2026-12-23 11:15:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/maharashtra-rto-driver-recruitment-2026-3093536) | - | New | 2026-12-23 11:15:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kerala-high-court-recruitment-2026-ai-ml-engineer-3093540) | - | New | 2026-12-23 11:15:39 UTC |
