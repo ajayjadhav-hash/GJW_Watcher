@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 20:22:17 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 21:04:25 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wmd-uttarakhand-recruitment-2026-consultant-hydro-geologist-3094204) | - | New | 2026-12-24 21:04:24 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-naya-raipur-project-assistant-accounts-recruitment-2026-3094206) | - | New | 2026-12-24 21:04:23 UTC |
 | `rojgarresult_latest` | [CRPF Paramedical Staff Online Form 2026](https://rojgarresult.com/crpf-para-medical-staff-2027/) | - | Updated (1x) | 2026-12-24 20:22:16 UTC |
 | `rojgarresult_latest` | [UPSC NDA Online Form 2027 for 394 Post](https://rojgarresult.com/upsc-nda-2027/) | - | Updated (2x) | 2026-12-24 20:22:16 UTC |
 | `rojgarresult_latest` | [UPSRTC Bus Conductor Online Form 2027 for 4087 Post](https://rojgarresult.com/upsrtc-bus-conductor-2027/) | - | New | 2026-12-24 19:38:05 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-24 20:22:17 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ndma-duty-officer-recruitment-2026-3093962) | - | New | 2026-12-24 10:34:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nmdc-maintenance-assistant-recruitment-2026-3093947) | - | New | 2026-12-24 10:34:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-project-associate-recruitment-2026-3093930) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cnci-stipendiary-intern-clinical-pharmacist-recruitment-2026-3093942) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-forest-office-chennai-nature-conservation-recruitment-2026-3093924) | - | New | 2026-12-24 09:37:04 UTC |
