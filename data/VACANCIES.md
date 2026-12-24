@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 18:53:47 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 19:38:07 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UPSRTC Bus Conductor Online Form 2027 for 4087 Post](https://rojgarresult.com/upsrtc-bus-conductor-2027/) | - | New | 2026-12-24 19:38:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uok-recruitment-2026-assistant-engineer-assistant-executive-engineer-3094202) | - | New | 2026-12-24 19:38:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-recruitment-2026-ciso-head-large-corporate-relationships-3094198) | - | New | 2026-12-24 19:38:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-recruitment-2026-deputy-chief-financial-officer-3094200) | - | New | 2026-12-24 19:38:05 UTC |
 | `rojgarresult_latest` | [SSC GD Constable PET PST Result 2026 for 25487 Post](https://rojgarresult.com/ssc-gd-constable-2026/) | - | New | 2026-12-24 18:53:46 UTC |
 | `rojgarresult_latest` | [NCL Various Post Result 2026 Score Card for 577 Post](https://rojgarresult.com/ncl-various-post-2026/) | - | Updated (2x) | 2026-12-24 18:53:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/amc-recruitment-2026-deo-laboratory-technician-pts-3094196) | - | New | 2026-12-24 18:53:45 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-24 18:53:47 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-forest-office-chennai-nature-conservation-recruitment-2026-3093924) | - | New | 2026-12-24 09:37:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-tn-recruitment-2026-therapeutic-assistant-multipurpose-worker-3093934) | - | New | 2026-12-24 09:37:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhubaneswar-mtso-accounts-executive-recruitment-2026-3093940) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/belagavi-district-court-typist-copyist-recruitment-2026-3093909) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/belagavi-district-court-process-server-recruitment-2026-3093913) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/belagavi-district-court-stenographer-grade-iii-recruitment-2026-3093916) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gttc-assistant-manager-recruitment-2026-3093926) | - | New | 2026-12-24 09:37:04 UTC |
