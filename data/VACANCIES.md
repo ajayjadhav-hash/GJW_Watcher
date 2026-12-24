@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 16:34:39 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 17:22:59 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-senior-project-manager-physics-recruitment-2026-3094180) | - | New | 2026-12-24 17:22:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vbspu-recruitment-2026-professor-of-practice-3094184) | - | New | 2026-12-24 17:22:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnjfu-farm-manager-contractual-recruitment-2026-3094182) | - | New | 2026-12-24 17:22:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlsiu-student-welfare-officer-recruitment-2026-3094186) | - | New | 2026-12-24 17:22:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-multi-tasking-staff-mts-recruitment-2026-3094176) | - | New | 2026-12-24 17:22:57 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-visakhapatnam-assistant-cook-recruitment-2026-3094178) | - | New | 2026-12-24 17:22:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mtu-recruitment-2026-professor-associate-professor-3094168) | - | New | 2026-12-24 16:34:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ccs-hau-research-assistant-social-science-recruitment-2026-3094170) | - | New | 2026-12-24 16:34:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gujarat-vidyapith-assistant-professor-education-recruitment-2026-3094174) | - | New | 2026-12-24 16:34:37 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-24 16:34:39 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nielit-delhi-recruitment-2026-system-analyst-3093928) | - | New | 2026-12-24 09:37:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sail-bsp-chief-security-officer-cso-recruitment-2026-3093938) | - | New | 2026-12-24 09:37:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rites-recruitment-2026-apply-online-for-2-gm-jgm-posts-3093911) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/eil-recruitment-2026-associate-technician-associate-engineer-3093922) | - | New | 2026-12-24 09:37:04 UTC |
-| `eil_careers` | [Associate Technician Gr I-Z18](https://recruitment.eil.co.in/applicnExpRecruitment/Default.aspx?adv=HRD%2fRECTT.%2fADVT.%2f2026-27%2f13&pcode=Z18&dcode=E2&mexp=1+&testOpt=) | - | New | 2026-12-24 08:43:27 UTC |
-| `eil_careers` | [Associate Technician Gr I-Z18](https://recruitment.eil.co.in/applicnExpRecruitment/Default.aspx?adv=HRD%2fRECTT.%2fADVT.%2f2026-27%2f13&pcode=Z18&dcode=E1&mexp=1+&testOpt=) | - | New | 2026-12-24 08:43:27 UTC |
-| `eil_careers` | [Associate Engineer Gr VII-Z17](https://recruitment.eil.co.in/applicnExpRecruitment/Default.aspx?adv=HRD%2fRECTT.%2fADVT.%2f2026-27%2f13&pcode=Z17&dcode=C&mexp=24&testOpt=) | - | New | 2026-12-24 08:43:27 UTC |
-| `eil_careers` | [Associate Engineer Gr IV-Z15](https://recruitment.eil.co.in/applicnExpRecruitment/Default.aspx?adv=HRD%2fRECTT.%2fADVT.%2f2026-27%2f13&pcode=Z15&dcode=B&mexp=13&testOpt=) | - | New | 2026-12-24 08:43:27 UTC |
-| `eil_careers` | [Associate Engineer Gr III-Z14](https://recruitment.eil.co.in/applicnExpRecruitment/Default.aspx?adv=HRD%2fRECTT.%2fADVT.%2f2026-27%2f13&pcode=Z14&dcode=D&mexp=9+&testOpt=) | - | New | 2026-12-24 08:43:27 UTC |
