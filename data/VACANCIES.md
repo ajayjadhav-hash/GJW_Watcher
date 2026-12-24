@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 17:22:59 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 18:04:54 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/brauss-recruitment-2026-field-workers-computer-operator-3094188) | - | New | 2026-12-24 18:04:53 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpa-hindi-translator-on-contract-recruitment-2026-3094190) | - | New | 2026-12-24 18:04:53 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/triveni-bakri-mahila-producer-company-recruitment-2026-accountant-3094192) | - | New | 2026-12-24 18:04:53 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-commissioner-kamrup-recruitment-2026-cook-counsellor-3094194) | - | New | 2026-12-24 18:04:53 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-senior-project-manager-physics-recruitment-2026-3094180) | - | New | 2026-12-24 17:22:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vbspu-recruitment-2026-professor-of-practice-3094184) | - | New | 2026-12-24 17:22:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnjfu-farm-manager-contractual-recruitment-2026-3094182) | - | New | 2026-12-24 17:22:57 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-24 17:22:59 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gttc-recruitment-2026-principal-pg-assistant-manager-3093936) | - | New | 2026-12-24 09:37:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jau-research-associate-recruitment-2026-3093932) | - | New | 2026-12-24 09:37:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icgeb-research-associate-ra-i-recruitment-2026-3093918) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icgeb-recruitment-2026-project-associate-field-worker-3093920) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nielit-delhi-recruitment-2026-system-analyst-3093928) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sail-bsp-chief-security-officer-cso-recruitment-2026-3093938) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rites-recruitment-2026-apply-online-for-2-gm-jgm-posts-3093911) | - | New | 2026-12-24 09:37:04 UTC |
