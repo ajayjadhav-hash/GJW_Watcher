@@ -1,15 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 00:48:14 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 01:53:40 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sarkariresult_latest` | [IOCL Mathura Refinery Apprentice Online Form 2026 for 59 Post / Last Date : 23/12/2026](https://www.sarkariresult.com/2026/iocl-mathura-apprentice-dec26/) | - | Updated (2x) | 2026-12-24 01:53:39 UTC |
+| `sarkariresult_latest` | [UPTET February 2027 Exam Online Form 2026 / Last Date : 23/12/2026](https://www.sarkariresult.com/2026/uptet-10-2026-feb27exam/) | - | Updated (2x) | 2026-12-24 01:53:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-project-research-scientist-iii-non-medical-recruitment-2026-3093745) | - | New | 2026-12-24 00:48:13 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-delhi-project-technical-support-iii-radiology-recruitment-2026-3093747) | - | New | 2026-12-24 00:48:13 UTC |
 | `sarkariresult_latest` | [NABARD Assistant Manager Online Form 2027](https://www.sarkariresult.com/2026/nabard-assistant-manager-dec-2026/) | - | New | 2026-12-23 23:20:05 UTC |
 | `sarkariresult_latest` | [Oriental Insurance OICL Administrative Officer AO Online Form 2027](https://www.sarkariresult.com/2026/oicl-administrative-officer-dec-2026/) | - | New | 2026-12-23 23:20:05 UTC |
-| `sarkariresult_latest` | [IOCL Mathura Refinery Apprentice Online Form 2026 for 59 Post / Last Date : 07/01/2027](https://www.sarkariresult.com/2026/iocl-mathura-apprentice-dec26/) | - | Updated (1x) | 2026-12-23 23:20:05 UTC |
-| `sarkariresult_latest` | [UPTET February 2027 Exam Online Form 2026 / Last Date : 30/12/2026](https://www.sarkariresult.com/2026/uptet-10-2026-feb27exam/) | - | Updated (1x) | 2026-12-23 23:20:05 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-pune-recruitment-2026-intern-junior-research-fellow-3093743) | - | New | 2026-12-23 21:56:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iacs-internship-recruitment-2026-3093739) | - | New | 2026-12-23 19:49:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-senior-project-associate-recruitment-2026-3093741) | - | New | 2026-12-23 19:49:29 UTC |
