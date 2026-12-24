@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 15:01:39 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 15:51:35 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/theni-forest-division-intern-naturalist-recruitment-2026-3094162) | - | New | 2026-12-24 15:51:34 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-rourkela-recruitment-2026-ad-hoc-faculty-3094154) | - | New | 2026-12-24 15:51:34 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/family-court-damoh-counsellor-recruitment-2026-3094166) | - | New | 2026-12-24 15:51:34 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/swak-data-entry-operator-recruitment-2026-3094158) | - | New | 2026-12-24 15:51:34 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-junior-assistant-3094164) | - | New | 2026-12-24 15:51:34 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bilaspur-assistant-blood-transfusion-officer-recruitment-2026-3094156) | - | New | 2026-12-24 15:51:34 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icsil-recruitment-2026-photographer-assistant-information-officer-aio-3094160) | - | New | 2026-12-24 15:51:34 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ap-mahesh-bank-senior-manager-assistant-general-recruitment-2026-3094152) | - | New | 2026-12-24 15:51:34 UTC |
 | `kvs_announcements` | [शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नवीन प्रवेश के संबंध में। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122418.pdf) | - | New | 2026-12-24 15:01:37 UTC |
 | `rojgarresult_latest` | [Indian Navy SSC Officers Various Post Online Form 2027 for 270 Post](https://rojgarresult.com/indian-navy-ssc-officers-various-2027/) | - | New | 2026-12-24 15:01:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pcim-h-pharmacopoeial-associate-pharmacology-recruitment-2026-3094150) | - | New | 2026-12-24 15:01:37 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-24 15:01:39 UTC | Showing latest 150 entries._
 | `eil_careers` | [Advertisement Details](https://recruitment.eil.co.in/ViewFile.aspx?docname=80.pdf) | - | New | 2026-12-24 08:43:27 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/fsez-assistant-development-commissioner-recruitment-2026-3093888) | - | New | 2026-12-24 08:43:25 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-mulugu-district-recruitment-2026-typist-3093886) | - | New | 2026-12-24 08:43:25 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hanumakonda-district-court-addl-public-prosecutor-recruitment-2026-3093893) | - | New | 2026-12-24 08:43:25 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sppu-resident-superintendent-recruitment-2026-3093905) | - | New | 2026-12-24 08:43:25 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/belagavi-district-court-recruitment-2026-3093884) | - | New | 2026-12-24 08:43:25 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-jhajjar-para-legal-volunteers-plvs-recruitment-2026-3093882) | - | New | 2026-12-24 08:43:25 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kamala-nehru-college-assistant-professor-recruitment-2026-3093890) | - | New | 2026-12-24 08:43:25 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-recruitment-2026-junior-resident-senior-resident-3093895) | - | New | 2026-12-24 08:43:25 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spa-visiting-faculty-recruitment-2026-3093903) | - | New | 2026-12-24 08:43:25 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-guwahati-field-investigator-recruitment-2026-3093899) | - | New | 2026-12-24 08:43:25 UTC |
