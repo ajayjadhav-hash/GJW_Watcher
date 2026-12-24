@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 19:38:07 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 20:22:17 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [CRPF Paramedical Staff Online Form 2026](https://rojgarresult.com/crpf-para-medical-staff-2027/) | - | Updated (1x) | 2026-12-24 20:22:16 UTC |
+| `rojgarresult_latest` | [UPSC NDA Online Form 2027 for 394 Post](https://rojgarresult.com/upsc-nda-2027/) | - | Updated (2x) | 2026-12-24 20:22:16 UTC |
 | `rojgarresult_latest` | [UPSRTC Bus Conductor Online Form 2027 for 4087 Post](https://rojgarresult.com/upsrtc-bus-conductor-2027/) | - | New | 2026-12-24 19:38:05 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uok-recruitment-2026-assistant-engineer-assistant-executive-engineer-3094202) | - | New | 2026-12-24 19:38:05 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-recruitment-2026-ciso-head-large-corporate-relationships-3094198) | - | New | 2026-12-24 19:38:05 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-24 19:38:07 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-kolkata-project-associate-recruitment-2026-3093930) | - | New | 2026-12-24 09:37:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cnci-stipendiary-intern-clinical-pharmacist-recruitment-2026-3093942) | - | New | 2026-12-24 09:37:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-forest-office-chennai-nature-conservation-recruitment-2026-3093924) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-tn-recruitment-2026-therapeutic-assistant-multipurpose-worker-3093934) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhubaneswar-mtso-accounts-executive-recruitment-2026-3093940) | - | New | 2026-12-24 09:37:04 UTC |
