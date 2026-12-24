@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 15:51:35 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 16:34:39 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mtu-recruitment-2026-professor-associate-professor-3094168) | - | New | 2026-12-24 16:34:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ccs-hau-research-assistant-social-science-recruitment-2026-3094170) | - | New | 2026-12-24 16:34:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gujarat-vidyapith-assistant-professor-education-recruitment-2026-3094174) | - | New | 2026-12-24 16:34:37 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhanlaxmi-bank-recruitment-2026-assistant-company-secretary-3094172) | - | New | 2026-12-24 16:34:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/theni-forest-division-intern-naturalist-recruitment-2026-3094162) | - | New | 2026-12-24 15:51:34 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-rourkela-recruitment-2026-ad-hoc-faculty-3094154) | - | New | 2026-12-24 15:51:34 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/family-court-damoh-counsellor-recruitment-2026-3094166) | - | New | 2026-12-24 15:51:34 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-24 15:51:35 UTC | Showing latest 150 entries._
 | `eil_careers` | [Associate Engineer Gr VII-Z17](https://recruitment.eil.co.in/applicnExpRecruitment/Default.aspx?adv=HRD%2fRECTT.%2fADVT.%2f2026-27%2f13&pcode=Z17&dcode=C&mexp=24&testOpt=) | - | New | 2026-12-24 08:43:27 UTC |
 | `eil_careers` | [Associate Engineer Gr IV-Z15](https://recruitment.eil.co.in/applicnExpRecruitment/Default.aspx?adv=HRD%2fRECTT.%2fADVT.%2f2026-27%2f13&pcode=Z15&dcode=B&mexp=13&testOpt=) | - | New | 2026-12-24 08:43:27 UTC |
 | `eil_careers` | [Associate Engineer Gr III-Z14](https://recruitment.eil.co.in/applicnExpRecruitment/Default.aspx?adv=HRD%2fRECTT.%2fADVT.%2f2026-27%2f13&pcode=Z14&dcode=D&mexp=9+&testOpt=) | - | New | 2026-12-24 08:43:27 UTC |
-| `eil_careers` | [Associate Engineer Gr III-Z14](https://recruitment.eil.co.in/applicnExpRecruitment/Default.aspx?adv=HRD%2fRECTT.%2fADVT.%2f2026-27%2f13&pcode=Z14&dcode=A&mexp=9+&testOpt=) | - | New | 2026-12-24 08:43:27 UTC |
-| `eil_careers` | [Advertisement Details](https://recruitment.eil.co.in/ViewFile.aspx?docname=80.pdf) | - | New | 2026-12-24 08:43:27 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/fsez-assistant-development-commissioner-recruitment-2026-3093888) | - | New | 2026-12-24 08:43:25 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-mulugu-district-recruitment-2026-typist-3093886) | - | New | 2026-12-24 08:43:25 UTC |
