@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 21:44:18 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 22:26:18 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-recruitment-2026-assistant-conservator-of-forest-ranger-3094210) | - | New | 2026-12-24 22:26:16 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-state-service-examination-2027-recruitment-2026-3094212) | - | New | 2026-12-24 22:26:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-jammu-junior-research-fellow-jrf-electrical-recruitment-2026-3094208) | - | New | 2026-12-24 21:44:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wmd-uttarakhand-recruitment-2026-consultant-hydro-geologist-3094204) | - | New | 2026-12-24 21:04:24 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-naya-raipur-project-assistant-accounts-recruitment-2026-3094206) | - | New | 2026-12-24 21:04:23 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-24 21:44:18 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rajkot-recruitment-2026-junior-resident-medical-3093944) | - | New | 2026-12-24 10:34:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iasri-recruitment-2026-young-professional-research-associate-3093952) | - | New | 2026-12-24 10:34:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iasri-recruitment-2026-young-professional-research-associate-3093960) | - | New | 2026-12-24 10:34:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ndma-duty-officer-recruitment-2026-3093962) | - | New | 2026-12-24 10:34:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nmdc-maintenance-assistant-recruitment-2026-3093947) | - | New | 2026-12-24 10:34:22 UTC |
