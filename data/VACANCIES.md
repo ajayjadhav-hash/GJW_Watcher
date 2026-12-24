@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 04:33:44 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 05:30:50 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ni-msme-faculty-associate-recruitment-2026-3093776) | - | New | 2026-12-24 05:30:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/npcil-kalpakkam-recruitment-2026-3093793) | - | New | 2026-12-24 05:30:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-dharwad-project-associate-recruitment-2026-3093780) | - | New | 2026-12-24 05:30:48 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rrc-western-railway-apprentice-recruitment-2026-3093774) | - | New | 2026-12-24 05:30:48 UTC |
 | `indgovtjobs_latest` | [NIT Warangal](https://www.indgovtjobs.in/2026/12/nit-warangal-non-faculty-recruitment.html) | - | New | 2026-12-24 04:33:42 UTC |
 | `indgovtjobs_latest` | [Sainik School Amethi](https://www.indgovtjobs.in/2026/12/sainik-school-amethi-recruitment-2027.html) | - | New | 2026-12-24 04:33:42 UTC |
 | `indgovtjobs_latest` | [Sainik School Korukonda](https://www.indgovtjobs.in/2026/12/sainik-school-korukonda-recruitment.html) | - | New | 2026-12-24 04:33:42 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-24 04:33:44 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tiss-counsellor-recruitment-2026-3093530) | - | New | 2026-12-23 11:15:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/maharashtra-rto-driver-recruitment-2026-3093536) | - | New | 2026-12-23 11:15:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kerala-high-court-recruitment-2026-ai-ml-engineer-3093540) | - | New | 2026-12-23 11:15:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kerala-high-court-carpenter-recruitment-2026-3093544) | - | New | 2026-12-23 11:15:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dowr-rd-gr-member-secretary-recruitment-2026-3093528) | - | New | 2026-12-23 11:15:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-junior-research-fellow-jrf-recruitment-2026-3093542) | - | New | 2026-12-23 11:15:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-young-professional-ii-yp-ii-recruitment-2026-3093547) | - | New | 2026-12-23 11:15:39 UTC |
