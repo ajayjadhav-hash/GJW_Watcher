@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-23 23:20:06 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 00:48:14 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-project-research-scientist-iii-non-medical-recruitment-2026-3093745) | - | New | 2026-12-24 00:48:13 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-delhi-project-technical-support-iii-radiology-recruitment-2026-3093747) | - | New | 2026-12-24 00:48:13 UTC |
 | `sarkariresult_latest` | [NABARD Assistant Manager Online Form 2027](https://www.sarkariresult.com/2026/nabard-assistant-manager-dec-2026/) | - | New | 2026-12-23 23:20:05 UTC |
 | `sarkariresult_latest` | [Oriental Insurance OICL Administrative Officer AO Online Form 2027](https://www.sarkariresult.com/2026/oicl-administrative-officer-dec-2026/) | - | New | 2026-12-23 23:20:05 UTC |
 | `sarkariresult_latest` | [IOCL Mathura Refinery Apprentice Online Form 2026 for 59 Post / Last Date : 07/01/2027](https://www.sarkariresult.com/2026/iocl-mathura-apprentice-dec26/) | - | Updated (1x) | 2026-12-23 23:20:05 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-23 23:20:06 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/salar-jung-museum-executive-office-assistant-recruitment-2026-3093472) | - | New | 2026-12-23 09:32:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ou-project-associate-i-b-recruitment-2026-3093478) | - | New | 2026-12-23 09:32:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-forest-office-perambalur-intern-naturalist-recruitment-2026-3093474) | - | New | 2026-12-23 09:32:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-coimbatore-case-worker-recruitment-2026-3093484) | - | New | 2026-12-23 09:32:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-multi-tasking-assistant-recruitment-2026-3093482) | - | New | 2026-12-23 09:32:19 UTC |
