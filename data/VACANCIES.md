@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 18:04:54 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 18:53:47 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [SSC GD Constable PET PST Result 2026 for 25487 Post](https://rojgarresult.com/ssc-gd-constable-2026/) | - | New | 2026-12-24 18:53:46 UTC |
+| `rojgarresult_latest` | [NCL Various Post Result 2026 Score Card for 577 Post](https://rojgarresult.com/ncl-various-post-2026/) | - | Updated (2x) | 2026-12-24 18:53:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/amc-recruitment-2026-deo-laboratory-technician-pts-3094196) | - | New | 2026-12-24 18:53:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/brauss-recruitment-2026-field-workers-computer-operator-3094188) | - | New | 2026-12-24 18:04:53 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpa-hindi-translator-on-contract-recruitment-2026-3094190) | - | New | 2026-12-24 18:04:53 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/triveni-bakri-mahila-producer-company-recruitment-2026-accountant-3094192) | - | New | 2026-12-24 18:04:53 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-24 18:04:54 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/belagavi-district-court-process-server-recruitment-2026-3093913) | - | New | 2026-12-24 09:37:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/belagavi-district-court-stenographer-grade-iii-recruitment-2026-3093916) | - | New | 2026-12-24 09:37:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gttc-assistant-manager-recruitment-2026-3093926) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gttc-recruitment-2026-principal-pg-assistant-manager-3093936) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jau-research-associate-recruitment-2026-3093932) | - | New | 2026-12-24 09:37:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icgeb-research-associate-ra-i-recruitment-2026-3093918) | - | New | 2026-12-24 09:37:04 UTC |
