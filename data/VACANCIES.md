@@ -1,9 +1,29 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-24 11:26:52 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-24 12:11:12 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sbi_careers` | [DEPUTY MANAGER - CYBER SECURITY ANALYST : LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/24122026_SCO_11_Select+List_Cyber+Security+Analyst.pdf/ab106c23-1a8d-77cd-89dd-bb29ac37e0f9?t=1798112895366) | - | New | 2026-12-24 12:11:11 UTC |
+| `sbi_careers` | [DEPUTY MANAGER - IT SECURITY EXPERT : LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/24122026_SCO_11_Select+List_DM+-+IT+Security+Expert.pdf/2de805bb-fa25-3f50-1427-565a94e583f6?t=1798112863907) | - | New | 2026-12-24 12:11:11 UTC |
+| `sbi_careers` | [DEPUTY MANAGER - AI SPECIALISTS : LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/24122026_SCO_11_Select+List_DM+-+AI.pdf/13f2f288-13bb-c087-2974-1e85117b04d6?t=1798112813387) | - | New | 2026-12-24 12:11:11 UTC |
+| `kvs_announcements` | [विज्ञापन संख्या 03/2026 के अंतर्गत प्रतिनियुक्ति के आधार पर स्थानांतरण द्वारा सहायक निदेशक (राजभाषा) के पद भरने के लिये आवेदन की तिथि बढ़ाने की सूचना। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122490-1.pdf) | - | New | 2026-12-24 12:11:11 UTC |
+| `rojgarresult_latest` | [UPSC Principal & Vice Principal Admit Card 2026 for 828 Post](https://rojgarresult.com/upsc-principal-vice-principal-2026/) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-jrf-mechanical-industrial-engineering-recruitment-2026-3094043) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-junior-research-assistant-anaesthesiology-recruitment-2026-3094016) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wcd-sc-mancherial-recruitment-2026-anganwadi-helper-anganwadi-teacher-3094027) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/optcl-chief-general-manager-it-e-10-grade-recruitment-2026-3094029) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zilla-parishad-bhandara-contractual-medical-officer-recruitment-2026-3094018) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dbatu-officer-on-special-duty-recruitment-2026-3094020) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iima-postdoctoral-fellow-misra-centre-for-financial-recruitment-2026-3094024) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgcl-ppcl-general-manager-recruitment-2026-apply-offline-3094031) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ccras-recruitment-2026-apply-offline-for-3-accountant-deputy-director-and-more-posts-3094033) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-attendant-recruitment-2026-3094035) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-project-executive-officer-recruitment-2026-3094037) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-senior-consultant-medical-recruitment-2026-3094039) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-scientist-d-medical-recruitment-2026-3094041) | - | New | 2026-12-24 12:11:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-senior-research-fellow-srf-agricultural-recruitment-2026-3094022) | - | New | 2026-12-24 12:11:11 UTC |
+| `rojgarresult_latest` | [Delhi High Court Personal Assistant Typing Test Result 2026 for 150 Post](https://rojgarresult.com/dhc-personal-assistant-2026/) | - | Updated (1x) | 2026-12-24 12:11:11 UTC |
 | `opsc_odisha` | [link Submit Objection / Suggestion](https://tinyurl.com/OPSCOBJ) | - | New | 2026-12-24 11:26:51 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/072627_AEE_Civil_Anskey.pdf) | - | New | 2026-12-24 11:26:51 UTC |
 | `kvs_announcements` | [विज्ञापन संख्या 03/2026 के तहत प्रतिनियुक्ति के आधार पर स्थानांतरण द्वारा अधिशासी अभियंता पद के लिए साक्षात्कार के लिये चयनित उम्मीदवारों की सूची। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122414.pdf) | - | New | 2026-12-24 11:26:50 UTC |
@@ -134,23 +154,3 @@ _Last updated: 2026-12-24 11:26:52 UTC | Showing latest 150 entries._
 | `indgovtjobs_latest` | [RCFL](https://www.indgovtjobs.in/2026/12/rcfl-operator-chemical-trainee.html) | - | New | 2026-12-24 04:33:42 UTC |
 | `indgovtjobs_latest` | [NTPC Limited](https://www.indgovtjobs.in/2026/12/ntpc-limited-assistant-officer.html) | - | New | 2026-12-24 04:33:42 UTC |
 | `indgovtjobs_latest` | [Madras Fertilizers Limited](https://www.indgovtjobs.in/2026/12/mfl-supervisory-recruitment.html) | - | New | 2026-12-24 04:33:42 UTC |
-| `indgovtjobs_latest` | [Bharat Electronics Limited (BEL)](https://www.indgovtjobs.in/2026/12/bel-trainee-engineer-recruitment-2027.html) | - | New | 2026-12-24 04:33:42 UTC |
-| `indgovtjobs_latest` | [SEBI](https://www.indgovtjobs.in/2026/12/sebi-grade-a-assistant-manager.html) | - | New | 2026-12-24 04:33:42 UTC |
-| `indgovtjobs_latest` | [Oriental Insurance](https://www.indgovtjobs.in/2026/12/oriental-insurance-ao-recruitment.html) | - | New | 2026-12-24 04:33:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ossc-nursing-tutor-recruitment-2026-3093755) | - | New | 2026-12-24 04:33:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-women-and-child-development-office-dharashiv-recruitment-2026-3093751) | - | New | 2026-12-24 04:33:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/msacs-lab-technician-recruitment-2026-3093753) | - | New | 2026-12-24 04:33:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pgims-rohtak-faculty-recruitment-2026-3093758) | - | New | 2026-12-24 04:33:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uiic-assistant-recruitment-2026-3093749) | - | New | 2026-12-24 04:33:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcfl-officer-finance-e1-grade-recruitment-2026-3093767) | - | New | 2026-12-24 04:33:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ossc-assistant-lecturer-and-instructor-recruitment-2026-3093762) | - | New | 2026-12-24 04:33:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-project-research-scientist-iii-non-medical-recruitment-2026-3093745) | - | New | 2026-12-24 00:48:13 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-delhi-project-technical-support-iii-radiology-recruitment-2026-3093747) | - | New | 2026-12-24 00:48:13 UTC |
-| `sarkariresult_latest` | [NABARD Assistant Manager Online Form 2027](https://www.sarkariresult.com/2026/nabard-assistant-manager-dec-2026/) | - | New | 2026-12-23 23:20:05 UTC |
-| `sarkariresult_latest` | [Oriental Insurance OICL Administrative Officer AO Online Form 2027](https://www.sarkariresult.com/2026/oicl-administrative-officer-dec-2026/) | - | New | 2026-12-23 23:20:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-pune-recruitment-2026-intern-junior-research-fellow-3093743) | - | New | 2026-12-23 21:56:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iacs-internship-recruitment-2026-3093739) | - | New | 2026-12-23 19:49:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-senior-project-associate-recruitment-2026-3093741) | - | New | 2026-12-23 19:49:29 UTC |
-| `rojgarresult_latest` | [UPSSSC Physical Instructor & Other Post Eligibility Result 2026 for 412 Post](https://rojgarresult.com/upsssc-physical-instructor-2026/) | - | New | 2026-12-23 19:01:04 UTC |
-| `rojgarresult_latest` | [UPSSSC Sports Directorate Eligibility Result 2026 for 108 Post](https://rojgarresult.com/upsssc-sports-directorate-2026/) | - | Updated (1x) | 2026-12-23 19:01:04 UTC |
-| `rojgarresult_latest` | [UP TET Online Form 2026 Teacher Eligibility Test](https://rojgarresult.com/up-tet-feb-2027/) | - | Updated (2x) | 2026-12-23 19:01:04 UTC |
