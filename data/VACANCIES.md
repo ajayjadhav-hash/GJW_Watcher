@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-25 04:31:01 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-25 07:44:45 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [MPPSC Pre Online Form 2027 for 361 Post](https://rojgarresult.com/mppsc-pre-2027/) | - | New | 2026-12-25 07:44:43 UTC |
+| `rojgarresult_latest` | [MPPSC State Forest Service Online Form 2027](https://rojgarresult.com/mppsc-state-forest-service-2027/) | - | New | 2026-12-25 07:44:43 UTC |
 | `rojgarresult_latest` | [Railway RRB NTPC Under Graduate 10+2 Exam City Details 2026](https://rojgarresult.com/railway-rrb-ntpc-under-graduate-2026/) | - | Updated (3x) | 2026-12-25 04:30:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiitn-project-associate-i-pa-i-recruitment-2026-3094216) | - | New | 2026-12-25 03:28:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-deoghar-recruitment-2026-field-investigator-research-associate-3094214) | - | New | 2026-12-25 01:43:32 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-25 04:31:01 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chengalpattu-district-child-protection-unit-social-recruitment-2026-3093965) | - | New | 2026-12-24 10:34:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pdkv-assistant-professor-of-agricultural-engineering-recruitment-2026-3093954) | - | New | 2026-12-24 10:34:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-project-technical-support-iii-recruitment-2026-3093956) | - | New | 2026-12-24 10:34:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-project-research-scientist-i-non-medical-recruitment-2026-3093958) | - | New | 2026-12-24 10:34:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rars-sz-vellayani-project-assistant-recruitment-2026-3093949) | - | New | 2026-12-24 10:34:22 UTC |
