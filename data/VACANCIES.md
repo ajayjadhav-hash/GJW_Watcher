@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-25 13:31:43 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-25 14:23:33 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-amravati-recruitment-2026-program-manager-medical-officer-3094236) | - | New | 2026-12-25 14:23:31 UTC |
 | `rojgarresult_latest` | [United India UIIC AO Administrative Officers Mains Result 2026](https://rojgarresult.com/uiic-ao-sep-2026/) | - | New | 2026-12-25 13:31:41 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cluj-registrar-recruitment-2026-3094234) | - | New | 2026-12-25 13:31:41 UTC |
 | `indgovtjobs_latest` | [UPSC Advt No. 16/2026](https://www.indgovtjobs.in/2026/12/upsc-advertisement-no-16.html) | - | New | 2026-12-25 12:28:52 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-25 13:31:43 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/acic-push-recruitment-2026-mts-chief-executive-officer-3093990) | - | New | 2026-12-24 11:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pu-guest-faculty-health-and-wellness-recruitment-2026-3094011) | - | New | 2026-12-24 11:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/neigrihms-recruitment-2026-project-research-scientist-3093982) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmh-medical-physicist-recruitment-2026-3093973) | - | New | 2026-12-24 11:26:50 UTC |
