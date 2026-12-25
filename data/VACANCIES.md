@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-25 10:22:48 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-25 11:09:52 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hll-recruitment-2026-pharmacist-assistant-pharmacist-3094232) | - | New | 2026-12-25 11:09:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hyu-secretary-to-the-vice-chancellor-recruitment-2026-3094228) | - | New | 2026-12-25 10:22:47 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hyv-assistant-librarian-recruitment-2026-3094230) | - | New | 2026-12-25 10:22:47 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bilaspur-recruitment-2026-project-research-scientist-3094224) | - | New | 2026-12-25 09:31:30 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-25 10:22:48 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iift-recruitment-2026-computer-programmer-network-manager-3093999) | - | New | 2026-12-24 11:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-trial-coordinator-recruitment-2026-3093971) | - | New | 2026-12-24 11:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niper-guwahati-assistant-professor-recruitment-2026-3093984) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-research-associate-ra-recruitment-2026-3094003) | - | New | 2026-12-24 11:26:50 UTC |
