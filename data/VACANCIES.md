@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-25 08:40:12 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-25 09:31:33 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bilaspur-recruitment-2026-project-research-scientist-3094224) | - | New | 2026-12-25 09:31:30 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/east-godavari-district-court-recruitment-2026-special-judicial-3094226) | - | New | 2026-12-25 09:31:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nusrl-ranchi-recruitment-2026-professor-and-assistant-professor-3094222) | - | New | 2026-12-25 08:40:10 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/deputy-commissioner-office-mandi-recruitment-2026-tehsildar-3094220) | - | New | 2026-12-25 08:40:10 UTC |
 | `rojgarresult_latest` | [MPPSC Pre Online Form 2027 for 361 Post](https://rojgarresult.com/mppsc-pre-2027/) | - | New | 2026-12-25 07:44:43 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-25 08:40:12 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-research-associate-ra-recruitment-2026-3094003) | - | New | 2026-12-24 11:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nmdc-junior-associate-junior-engineer-recruitment-2026-3093980) | - | New | 2026-12-24 11:26:50 UTC |
 | `sarkariresult_latest` | [IOCL Mathura Refinery Apprentice Online Form 2026 for 59 Post / Last Date : 07/01/2027](https://www.sarkariresult.com/2026/iocl-mathura-apprentice-dec26/) | - | Updated (3x) | 2026-12-24 11:26:50 UTC |
-| `sarkariresult_latest` | [UPTET February 2027 Exam Online Form 2026 / Last Date : 30/12/2026](https://www.sarkariresult.com/2026/uptet-10-2026-feb27exam/) | - | Updated (3x) | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chengalpattu-district-child-protection-unit-social-recruitment-2026-3093965) | - | New | 2026-12-24 10:34:22 UTC |
