@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-25 09:31:33 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-25 10:22:48 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hyu-secretary-to-the-vice-chancellor-recruitment-2026-3094228) | - | New | 2026-12-25 10:22:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hyv-assistant-librarian-recruitment-2026-3094230) | - | New | 2026-12-25 10:22:47 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bilaspur-recruitment-2026-project-research-scientist-3094224) | - | New | 2026-12-25 09:31:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/east-godavari-district-court-recruitment-2026-special-judicial-3094226) | - | New | 2026-12-25 09:31:30 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nusrl-ranchi-recruitment-2026-professor-and-assistant-professor-3094222) | - | New | 2026-12-25 08:40:10 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-25 09:31:33 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-trial-coordinator-recruitment-2026-3093971) | - | New | 2026-12-24 11:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niper-guwahati-assistant-professor-recruitment-2026-3093984) | - | New | 2026-12-24 11:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-research-associate-ra-recruitment-2026-3094003) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nmdc-junior-associate-junior-engineer-recruitment-2026-3093980) | - | New | 2026-12-24 11:26:50 UTC |
-| `sarkariresult_latest` | [IOCL Mathura Refinery Apprentice Online Form 2026 for 59 Post / Last Date : 07/01/2027](https://www.sarkariresult.com/2026/iocl-mathura-apprentice-dec26/) | - | Updated (3x) | 2026-12-24 11:26:50 UTC |
