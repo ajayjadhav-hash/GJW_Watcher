@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-25 11:48:57 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-25 12:28:54 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `indgovtjobs_latest` | [UPSC Advt No. 16/2026](https://www.indgovtjobs.in/2026/12/upsc-advertisement-no-16.html) | - | New | 2026-12-25 12:28:52 UTC |
+| `indgovtjobs_latest` | [IIT Delhi](https://www.indgovtjobs.in/2026/12/iit-delhi-non-academic-posts.html) | - | New | 2026-12-25 12:28:52 UTC |
+| `indgovtjobs_latest` | [United India Insurance (UIIC)](https://www.indgovtjobs.in/2026/12/uiic-assistant-recruitment.html) | - | New | 2026-12-25 12:28:52 UTC |
+| `indgovtjobs_latest` | [Western Railway](https://www.indgovtjobs.in/2026/12/western-railway-apprentice-recruitment.html) | - | New | 2026-12-25 12:28:52 UTC |
+| `indgovtjobs_latest` | [Indian Navy](https://www.indgovtjobs.in/2026/12/indian-navy-ssc-officer-recruitment.html) | - | New | 2026-12-25 12:28:52 UTC |
 | `rojgarresult_latest` | [UPESSC UP TGT Answer Key 2026 for 17735 Post](https://rojgarresult.com/upessc-up-tgt-2026/) | - | Updated (4x) | 2026-12-25 11:48:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hll-recruitment-2026-pharmacist-assistant-pharmacist-3094232) | - | New | 2026-12-25 11:09:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hyu-secretary-to-the-vice-chancellor-recruitment-2026-3094228) | - | New | 2026-12-25 10:22:47 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-25 11:48:57 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmh-medical-physicist-recruitment-2026-3093973) | - | New | 2026-12-24 11:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-ad-hoc-consultant-thoracic-oncology-recruitment-2026-3093992) | - | New | 2026-12-24 11:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-junior-research-fellow-daase-recruitment-2026-3093986) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcc-thiruvananthapuram-study-nurse-cum-study-recruitment-2026-3093967) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nau-teaching-assistant-fixed-pay-recruitment-2026-3094009) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/department-of-fisheries-deputy-director-civil-recruitment-2026-3093995) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iift-recruitment-2026-computer-programmer-network-manager-3093999) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-trial-coordinator-recruitment-2026-3093971) | - | New | 2026-12-24 11:26:50 UTC |
