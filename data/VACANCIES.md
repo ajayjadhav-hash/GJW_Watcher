@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-25 07:44:45 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-25 08:40:12 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nusrl-ranchi-recruitment-2026-professor-and-assistant-professor-3094222) | - | New | 2026-12-25 08:40:10 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/deputy-commissioner-office-mandi-recruitment-2026-tehsildar-3094220) | - | New | 2026-12-25 08:40:10 UTC |
 | `rojgarresult_latest` | [MPPSC Pre Online Form 2027 for 361 Post](https://rojgarresult.com/mppsc-pre-2027/) | - | New | 2026-12-25 07:44:43 UTC |
 | `rojgarresult_latest` | [MPPSC State Forest Service Online Form 2027](https://rojgarresult.com/mppsc-state-forest-service-2027/) | - | New | 2026-12-25 07:44:43 UTC |
 | `rojgarresult_latest` | [Railway RRB NTPC Under Graduate 10+2 Exam City Details 2026](https://rojgarresult.com/railway-rrb-ntpc-under-graduate-2026/) | - | Updated (3x) | 2026-12-25 04:30:59 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-25 07:44:45 UTC | Showing latest 150 entries._
 | `sarkariresult_latest` | [IOCL Mathura Refinery Apprentice Online Form 2026 for 59 Post / Last Date : 07/01/2027](https://www.sarkariresult.com/2026/iocl-mathura-apprentice-dec26/) | - | Updated (3x) | 2026-12-24 11:26:50 UTC |
 | `sarkariresult_latest` | [UPTET February 2027 Exam Online Form 2026 / Last Date : 30/12/2026](https://www.sarkariresult.com/2026/uptet-10-2026-feb27exam/) | - | Updated (3x) | 2026-12-24 11:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chengalpattu-district-child-protection-unit-social-recruitment-2026-3093965) | - | New | 2026-12-24 10:34:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pdkv-assistant-professor-of-agricultural-engineering-recruitment-2026-3093954) | - | New | 2026-12-24 10:34:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-project-technical-support-iii-recruitment-2026-3093956) | - | New | 2026-12-24 10:34:22 UTC |
