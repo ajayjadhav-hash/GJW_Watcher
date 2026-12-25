@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-25 20:14:18 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-25 22:12:45 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vamnicom-consultant-recruitment-2026-3094246) | - | New | 2026-12-25 22:12:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-hyderabad-research-associate-recruitment-2026-3094244) | - | New | 2026-12-25 20:14:17 UTC |
 | `ncs_gov_jobs` | [YP Registration](https://www.ncs.gov.in/yp-registration) | - | New | 2026-12-25 18:43:22 UTC |
 | `sarkariresult_latest` | [Indian Navy SSC Officers Various Post January 2028 Batch Online Form 2027 / Last Date : 04/02/2027](https://www.sarkariresult.com/2027/navy-ssc-officer-st28/) | - | New | 2026-12-25 15:52:53 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-25 20:14:18 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-senior-research-fellow-srf-agricultural-recruitment-2026-3094022) | - | New | 2026-12-24 12:11:11 UTC |
 | `rojgarresult_latest` | [Delhi High Court Personal Assistant Typing Test Result 2026 for 150 Post](https://rojgarresult.com/dhc-personal-assistant-2026/) | - | Updated (1x) | 2026-12-24 12:11:11 UTC |
 | `opsc_odisha` | [link Submit Objection / Suggestion](https://tinyurl.com/OPSCOBJ) | - | New | 2026-12-24 11:26:51 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/072627_AEE_Civil_Anskey.pdf) | - | New | 2026-12-24 11:26:51 UTC |
