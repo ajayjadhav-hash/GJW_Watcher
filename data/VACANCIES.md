@@ -1,9 +1,23 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-25 14:23:33 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-25 15:52:54 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sarkariresult_latest` | [Indian Navy SSC Officers Various Post January 2028 Batch Online Form 2027 / Last Date : 04/02/2027](https://www.sarkariresult.com/2027/navy-ssc-officer-st28/) | - | New | 2026-12-25 15:52:53 UTC |
+| `sarkariresult_latest` | [Delhi University DU Non Teaching Post Online Form 2026 / Last Date : 02/01/2027](https://www.sarkariresult.com/2026/du-non-teaching-post-dec-2026/) | - | New | 2026-12-25 15:52:53 UTC |
+| `sarkariresult_latest` | [NDV Naval Dockyard Visakhapatnam Apprentice Online Form 2026](https://www.sarkariresult.com/2026/ndv-apprentice-form-dec-2026/) | - | New | 2026-12-25 15:52:53 UTC |
+| `sarkariresult_latest` | [IIM Sambalpur Various Post Online Form 2026 / Last Date : 11/01/2027](https://www.sarkariresult.com/2026/iim-sambalpur-various-dec-2026/) | - | New | 2026-12-25 15:52:53 UTC |
+| `sarkariresult_latest` | [MPPSC Pre 2027 Online Form / Last Date : 08/01/2027](https://tinyurl.com/4aba8wmb) | - | New | 2026-12-25 15:52:53 UTC |
+| `sarkariresult_latest` | [UPSRTC Bus Conductor Online Form 2027 / Last Date : 08/01/2027](https://www.sarkariresult.com/2027/upsrtc-conductor-all-district/) | - | New | 2026-12-25 15:52:53 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csu-jaipur-consultant-finance-recruitment-2026-3094242) | - | New | 2026-12-25 15:52:53 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ndvsu-consultant-expert-retired-executive-engineer-recruitment-2026-3094238) | - | New | 2026-12-25 15:52:53 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-rml-hospital-recruitment-2026-guest-faculty-3094240) | - | New | 2026-12-25 15:52:53 UTC |
+| `sarkariresult_latest` | [IBPS Specialist Officer SO SPL 16th Vacancy Increase 2026](https://www.sarkariresult.com/2026/ibps-so-16th-june26/) | - | Updated (1x) | 2026-12-25 15:52:53 UTC |
+| `sarkariresult_latest` | [IBPS Probationary Officer PO 16th Vacancy Increase](https://www.sarkariresult.com/2026/ibps-po-xvi-mt-june26/) | - | Updated (1x) | 2026-12-25 15:52:53 UTC |
+| `sarkariresult_latest` | [IBPS Clerk 16th Vacancy Increase 2026](https://www.sarkariresult.com/2026/ibps-clerk-16th-august26/) | - | Updated (1x) | 2026-12-25 15:52:53 UTC |
+| `sarkariresult_latest` | [Bihar Vidhan Sabha Advt No 01/2024 to 04/2024 Online Form Re Open](https://www.sarkariresult.com/bihar/bihar-vidhansabha-01-04-2024/) | - | Updated (1x) | 2026-12-25 15:52:53 UTC |
+| `sarkariresult_latest` | [UP Anganwadi Hathras, Balrampur Online Form 2026](https://www.sarkariresult.com/2026/up-anganwadi-worker/) | - | Updated (1x) | 2026-12-25 15:52:53 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-amravati-recruitment-2026-program-manager-medical-officer-3094236) | - | New | 2026-12-25 14:23:31 UTC |
 | `rojgarresult_latest` | [United India UIIC AO Administrative Officers Mains Result 2026](https://rojgarresult.com/uiic-ao-sep-2026/) | - | New | 2026-12-25 13:31:41 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cluj-registrar-recruitment-2026-3094234) | - | New | 2026-12-25 13:31:41 UTC |
@@ -140,17 +154,3 @@ _Last updated: 2026-12-25 14:23:33 UTC | Showing latest 150 entries._
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/072627_AEE_Civil_Anskey.pdf) | - | New | 2026-12-24 11:26:51 UTC |
 | `kvs_announcements` | [विज्ञापन संख्या 03/2026 के तहत प्रतिनियुक्ति के आधार पर स्थानांतरण द्वारा अधिशासी अभियंता पद के लिए साक्षात्कार के लिये चयनित उम्मीदवारों की सूची। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122414.pdf) | - | New | 2026-12-24 11:26:50 UTC |
 | `kvs_announcements` | [विज्ञापन संख्या 04/2026 के अंतर्गत प्रतिनियुक्ति के आधार पर अधीक्षण अभियंता के पद भरने के लिये आवेदन की तिथि बढ़ाने की सूचना। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122468.pdf) | - | New | 2026-12-24 11:26:50 UTC |
-| `sarkariresult_latest` | [United Insurance UIIC Assistant Online Form 2026](https://www.sarkariresult.com/2026/uiic-assistant-dec26/) | - | New | 2026-12-24 11:26:50 UTC |
-| `sarkariresult_latest` | [Railway RRC WR Mumbai Apprentices Online Form 2027 / Last Date : 23/01/2027](https://www.sarkariresult.com/2026/rrc-wr-apprentices-dec26/) | - | New | 2026-12-24 11:26:50 UTC |
-| `sarkariresult_latest` | [Allahabad High Court UP HJS Online Form 2027 / Last Date : 15/03/2027](https://www.sarkariresult.com/2026/ahc-uphjs-2026/) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iift-corporate-relations-placement-coordinator-recruitment-2026-3094001) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/university-of-allahabad-research-assistant-ra-recruitment-2026-3093977) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/amu-assistant-professor-conservative-dentistry-recruitment-2026-3093997) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-project-technical-support-ii-recruitment-2026-3094005) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-junior-research-assistant-centre-for-advanced-recruitment-2026-3094007) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coimbatore-medical-college-recruitment-2026-laboratory-technician-3093988) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-one-year-fellow-onco-pathology-recruitment-2026-3093969) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbchrc-recruitment-2026-scientific-assistant-scientific-officer-3093975) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/acic-push-recruitment-2026-mts-chief-executive-officer-3093990) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pu-guest-faculty-health-and-wellness-recruitment-2026-3094011) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/neigrihms-recruitment-2026-project-research-scientist-3093982) | - | New | 2026-12-24 11:26:50 UTC |
