@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-25 11:09:52 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-25 11:48:57 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UPESSC UP TGT Answer Key 2026 for 17735 Post](https://rojgarresult.com/upessc-up-tgt-2026/) | - | Updated (4x) | 2026-12-25 11:48:55 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hll-recruitment-2026-pharmacist-assistant-pharmacist-3094232) | - | New | 2026-12-25 11:09:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hyu-secretary-to-the-vice-chancellor-recruitment-2026-3094228) | - | New | 2026-12-25 10:22:47 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hyv-assistant-librarian-recruitment-2026-3094230) | - | New | 2026-12-25 10:22:47 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-25 11:09:52 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/department-of-fisheries-deputy-director-civil-recruitment-2026-3093995) | - | New | 2026-12-24 11:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iift-recruitment-2026-computer-programmer-network-manager-3093999) | - | New | 2026-12-24 11:26:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-trial-coordinator-recruitment-2026-3093971) | - | New | 2026-12-24 11:26:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niper-guwahati-assistant-professor-recruitment-2026-3093984) | - | New | 2026-12-24 11:26:50 UTC |
