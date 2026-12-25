@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-25 01:43:34 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-25 03:28:38 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiitn-project-associate-i-pa-i-recruitment-2026-3094216) | - | New | 2026-12-25 03:28:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-deoghar-recruitment-2026-field-investigator-research-associate-3094214) | - | New | 2026-12-25 01:43:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-recruitment-2026-assistant-conservator-of-forest-ranger-3094210) | - | New | 2026-12-24 22:26:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-state-service-examination-2027-recruitment-2026-3094212) | - | New | 2026-12-24 22:26:16 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-25 01:43:34 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-project-research-scientist-i-non-medical-recruitment-2026-3093958) | - | New | 2026-12-24 10:34:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rars-sz-vellayani-project-assistant-recruitment-2026-3093949) | - | New | 2026-12-24 10:34:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rajkot-recruitment-2026-junior-resident-medical-3093944) | - | New | 2026-12-24 10:34:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iasri-recruitment-2026-young-professional-research-associate-3093952) | - | New | 2026-12-24 10:34:22 UTC |
