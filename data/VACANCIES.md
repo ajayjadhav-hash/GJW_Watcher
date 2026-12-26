@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 11:31:46 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 12:06:19 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csu-jaipur-part-time-teacher-recruitment-2026-3094366) | - | New | 2026-12-26 12:06:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-research-scientist-3094372) | - | New | 2026-12-26 12:06:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-senior-resident-anaesthesiology-critical-care-recruitment-2026-3094369) | - | New | 2026-12-26 12:06:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ndvsu-teaching-associate-contractual-recruitment-2027-3094371) | - | New | 2026-12-26 12:06:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bpsc-research-officer-recruitment-2027-3094368) | - | New | 2026-12-26 12:06:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-junior-research-fellow-civil-engineering-recruitment-2027-3094358) | - | New | 2026-12-26 11:31:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-scientist-electronics-recruitment-2026-3094362) | - | New | 2026-12-26 11:31:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-senior-resident-radiation-oncology-recruitment-2026-3094359) | - | New | 2026-12-26 11:31:44 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-26 11:31:46 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [Andaman Nicobar Mazdoor Online Form 2026 for 64 Post](https://rojgarresult.com/andaman-nicobar-mazdoor-2026/) | - | New | 2026-12-24 14:11:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ecl-driver-trainee-in-category-ii-recruitment-2026-3094110) | - | New | 2026-12-24 14:11:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-court-badaun-special-judicial-magistrate-recruitment-2026-3094130) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-field-assistant-recruitment-2026-3094116) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bfuhs-recruitment-2026-professor-associate-professor-3094122) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-ibsd-recruitment-2026-program-assistant-technical-assistant-3094126) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ibsd-project-scientist-ii-recruitment-2026-3094128) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kbcnmu-recruitment-2026-junior-engineer-research-assistant-3094118) | - | New | 2026-12-24 14:11:18 UTC |
