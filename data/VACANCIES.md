@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 04:21:20 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 05:09:57 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/income-tax-department-stenographer-recruitment-2026-3094259) | - | New | 2026-12-26 05:09:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-neurology-recruitment-2026-project-research-scientist-3094261) | - | New | 2026-12-26 05:09:56 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sameer-scientist-recruitment-2026-27-3094262) | - | New | 2026-12-26 05:09:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-technical-support-iii-project-nurse-ii-3094253) | - | New | 2026-12-26 04:21:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ossc-je-architectural-assistant-recruitment-2027-3094254) | - | New | 2026-12-26 04:21:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/si-met-recruitment-2026-confidential-assistant-to-principal-3094251) | - | New | 2026-12-26 04:21:18 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-26 04:21:20 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iima-postdoctoral-fellow-misra-centre-for-financial-recruitment-2026-3094024) | - | New | 2026-12-24 12:11:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgcl-ppcl-general-manager-recruitment-2026-apply-offline-3094031) | - | New | 2026-12-24 12:11:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ccras-recruitment-2026-apply-offline-for-3-accountant-deputy-director-and-more-posts-3094033) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-attendant-recruitment-2026-3094035) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-project-executive-officer-recruitment-2026-3094037) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-senior-consultant-medical-recruitment-2026-3094039) | - | New | 2026-12-24 12:11:11 UTC |
