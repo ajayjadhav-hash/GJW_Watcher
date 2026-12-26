@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 14:18:40 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 14:57:45 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [BPSC EEOAD Exploration and Excavation Officer Assistant Online Form 2027](https://rojgarresult.com/bpsc-eeoad-2026/) | - | New | 2026-12-26 14:57:43 UTC |
+| `rojgarresult_latest` | [LIC HFL Junior Assistant Online Form 2027](https://rojgarresult.com/lic-hfl-junior-assistant-2027/) | - | New | 2026-12-26 14:57:43 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/srtmun-recruitment-2026-dean-3094391) | - | New | 2026-12-26 14:57:43 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/srtmun-recruitment-2026-dean-assistant-professor-3094393) | - | New | 2026-12-26 14:57:43 UTC |
+| `rojgarresult_latest` | [BPSC DACO District Art and Culture Officer Online Form 2027](https://rojgarresult.com/bpsc-district-art-culture-officer-2026/) | - | Updated (1x) | 2026-12-26 14:57:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dfo-latehar-recruitment-2026-team-leader-rs-gis-expert-3094389) | - | New | 2026-12-26 14:18:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-recruitment-2027-junior-engineer-je-3094385) | - | New | 2026-12-26 13:39:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mdsu-coach-athletics-recruitment-2026-3094387) | - | New | 2026-12-26 13:39:40 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-26 14:18:40 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/family-court-damoh-counsellor-recruitment-2026-3094166) | - | New | 2026-12-24 15:51:34 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/swak-data-entry-operator-recruitment-2026-3094158) | - | New | 2026-12-24 15:51:34 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-junior-assistant-3094164) | - | New | 2026-12-24 15:51:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bilaspur-assistant-blood-transfusion-officer-recruitment-2026-3094156) | - | New | 2026-12-24 15:51:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icsil-recruitment-2026-photographer-assistant-information-officer-aio-3094160) | - | New | 2026-12-24 15:51:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ap-mahesh-bank-senior-manager-assistant-general-recruitment-2026-3094152) | - | New | 2026-12-24 15:51:34 UTC |
-| `kvs_announcements` | [शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नवीन प्रवेश के संबंध में। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122418.pdf) | - | New | 2026-12-24 15:01:37 UTC |
-| `rojgarresult_latest` | [Indian Navy SSC Officers Various Post Online Form 2027 for 270 Post](https://rojgarresult.com/indian-navy-ssc-officers-various-2027/) | - | New | 2026-12-24 15:01:37 UTC |
