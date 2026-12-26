@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 09:45:44 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 10:21:54 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pu-recruitment-2026-office-assistant-project-assistant-3094333) | - | New | 2026-12-26 10:21:53 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-kalyani-project-technical-support-iii-recruitment-2026-3094318) | - | New | 2026-12-26 09:45:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rishikesh-recruitment-2026-project-research-scientist-3094320) | - | New | 2026-12-26 09:45:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-sskm-recruitment-2026-house-staff-3094305) | - | New | 2026-12-26 09:07:22 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-26 09:45:44 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/upsrtc-conductor-recruitment-2026-3094063) | - | New | 2026-12-24 13:11:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-r-b-office-vikarabad-district-road-safety-co-recruitment-2026-3094058) | - | New | 2026-12-24 13:11:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pjtau-teaching-associate-full-time-recruitment-2026-3094074) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmaml-recruitment-2026-assistant-deputy-general-manager-3094053) | - | New | 2026-12-24 13:11:00 UTC |
