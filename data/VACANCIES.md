@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 07:37:04 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 08:23:27 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gmc-nalgonda-recruitment-2026-associate-professor-3094303) | - | New | 2026-12-26 08:23:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-senior-research-fellow-srf-computer-recruitment-2026-3094293) | - | New | 2026-12-26 08:23:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-shivamogga-para-legal-volunteer-recruitment-2026-3094304) | - | New | 2026-12-26 08:23:26 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iust-recruitment-2026-assistant-professor-tutor-3094302) | - | New | 2026-12-26 08:23:26 UTC |
 | `rojgarresult_latest` | [MP Police ASI and Head Constable Computer Final Result 2026](https://rojgarresult.com/mp-police-asi-and-head-constable-computer-2026/) | - | New | 2026-12-26 07:37:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rishikesh-project-technical-support-iii-recruitment-2026-3094284) | - | New | 2026-12-26 07:37:03 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-recruitment-2026-project-research-scientist-3094286) | - | New | 2026-12-26 07:37:03 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-26 07:37:04 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ignca-recruitment-2026-carpenter-archive-attendant-3094045) | - | New | 2026-12-24 13:11:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lady-irwin-college-administrative-officer-recruitment-2026-3094082) | - | New | 2026-12-24 13:11:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sddmasc-recruitment-2026-senior-resident-3094086) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lbsh-senior-resident-recruitment-2026-3094090) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bjrmh-recruitment-2026-senior-resident-3094093) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-silchar-project-associate-i-recruitment-2026-3094051) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ignca-project-assistant-accounts-recruitment-2026-3094061) | - | New | 2026-12-24 13:11:00 UTC |
