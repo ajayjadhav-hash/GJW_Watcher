@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 09:07:23 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 09:45:44 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-kalyani-project-technical-support-iii-recruitment-2026-3094318) | - | New | 2026-12-26 09:45:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rishikesh-recruitment-2026-project-research-scientist-3094320) | - | New | 2026-12-26 09:45:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-sskm-recruitment-2026-house-staff-3094305) | - | New | 2026-12-26 09:07:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/grse-cost-trainee-recruitment-2026-3094307) | - | New | 2026-12-26 09:07:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-post-doctoral-fellowship-development-recruitment-2026-3094309) | - | New | 2026-12-26 09:07:22 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-26 09:07:23 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-r-b-office-vikarabad-district-road-safety-co-recruitment-2026-3094058) | - | New | 2026-12-24 13:11:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pjtau-teaching-associate-full-time-recruitment-2026-3094074) | - | New | 2026-12-24 13:11:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmaml-recruitment-2026-assistant-deputy-general-manager-3094053) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-project-research-scientist-non-medical-recruitment-2026-3094056) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coh-guest-faculty-introductory-mathematics-recruitment-2026-3094072) | - | New | 2026-12-24 13:11:00 UTC |
