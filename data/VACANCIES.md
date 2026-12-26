@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 17:54:52 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 18:29:14 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sarkariresult_latest` | [MPPSC State Forest Service SFS Online Form 2027 / Last Date:08/01/2027](https://www.sarkariresult.com/2027/mppsc-state-forest-service-16-2026/) | - | New | 2026-12-26 18:29:13 UTC |
+| `sarkariresult_latest` | [MPPSC Pre 2027 Online Form / Last Date : 08/01/2027](https://www.sarkariresult.com/2027/mppsc-pre-15-2026/) | - | New | 2026-12-26 18:29:13 UTC |
+| `sarkariresult_latest` | [LIC HFL Junior Assistant Online Form 2027 / Last Date : 10/01/2027](https://www.sarkariresult.com/2026/lic-hfl-junior-assistant-dec26/) | - | New | 2026-12-26 18:29:13 UTC |
+| `sarkariresult_latest` | [Indian Airforce AFCAT 01/2027 Edit / Correction Form / Last Date : 27/12/2026](https://www.sarkariresult.com/2026/airforce-afcat-01-2027/) | - | Updated (2x) | 2026-12-26 18:29:13 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/fdc-recruitment-2026-teacher-3094399) | - | New | 2026-12-26 17:54:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bsnvpg-college-recruitment-2026-assistant-professor-3094401) | - | New | 2026-12-26 17:54:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-recruitment-2026-project-nurse-ii-3094397) | - | New | 2026-12-26 16:45:00 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-26 17:54:52 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlsiu-student-welfare-officer-recruitment-2026-3094186) | - | New | 2026-12-24 17:22:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-multi-tasking-staff-mts-recruitment-2026-3094176) | - | New | 2026-12-24 17:22:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-visakhapatnam-assistant-cook-recruitment-2026-3094178) | - | New | 2026-12-24 17:22:56 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mtu-recruitment-2026-professor-associate-professor-3094168) | - | New | 2026-12-24 16:34:37 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ccs-hau-research-assistant-social-science-recruitment-2026-3094170) | - | New | 2026-12-24 16:34:37 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gujarat-vidyapith-assistant-professor-education-recruitment-2026-3094174) | - | New | 2026-12-24 16:34:37 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhanlaxmi-bank-recruitment-2026-assistant-company-secretary-3094172) | - | New | 2026-12-24 16:34:37 UTC |
