@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 06:29:15 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 07:37:04 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [MP Police ASI and Head Constable Computer Final Result 2026](https://rojgarresult.com/mp-police-asi-and-head-constable-computer-2026/) | - | New | 2026-12-26 07:37:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rishikesh-project-technical-support-iii-recruitment-2026-3094284) | - | New | 2026-12-26 07:37:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-recruitment-2026-project-research-scientist-3094286) | - | New | 2026-12-26 07:37:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-berhampur-technical-operator-recruitment-2026-3094289) | - | New | 2026-12-26 07:37:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/trdcl-clerk-peon-technical-supervisor-recruitment-2026-3094280) | - | New | 2026-12-26 07:37:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/maids-senior-project-associate-recruitment-2026-3094277) | - | New | 2026-12-26 07:37:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ifc-delhi-executive-engineer-civil-surveyor-of-works-recruitment-2026-3094291) | - | New | 2026-12-26 07:37:03 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-patna-recruitment-2026-deo-mts-research-assistant-3094279) | - | New | 2026-12-26 07:37:03 UTC |
 | `rojgarresult_latest` | [Kasturba Gandhi Balika Vidyalaya Deoria Recruitment 2027](https://rojgarresult.com/kgbv-deoria-2027/) | - | New | 2026-12-26 06:29:14 UTC |
 | `indgovtjobs_latest` | [SAMEER](https://www.indgovtjobs.in/2026/12/sameer-scientist-recruitment.html) | - | New | 2026-12-26 06:29:14 UTC |
 | `indgovtjobs_latest` | [CSIR NEIST](https://www.indgovtjobs.in/2026/12/csir-neist-technician-recruitment.html) | - | New | 2026-12-26 06:29:14 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-26 06:29:15 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bjrmh-recruitment-2026-senior-resident-3094093) | - | New | 2026-12-24 13:11:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-silchar-project-associate-i-recruitment-2026-3094051) | - | New | 2026-12-24 13:11:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ignca-project-assistant-accounts-recruitment-2026-3094061) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-lady-physical-director-recruitment-2026-3094068) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/a-n-administration-superintending-engineer-civil-recruitment-2026-3094047) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmrl-recruitment-2026-deputy-general-manager-deputy-manager-3094049) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/indian-navy-ssc-officer-recruitment-2027-3094078) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drdo-consultant-med-cos-recruitment-2026-3094098) | - | New | 2026-12-24 13:11:00 UTC |
-| `sbi_careers` | [DEPUTY MANAGER - CYBER SECURITY ANALYST : LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/24122026_SCO_11_Select+List_Cyber+Security+Analyst.pdf/ab106c23-1a8d-77cd-89dd-bb29ac37e0f9?t=1798112895366) | - | New | 2026-12-24 12:11:11 UTC |
-| `sbi_careers` | [DEPUTY MANAGER - IT SECURITY EXPERT : LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/24122026_SCO_11_Select+List_DM+-+IT+Security+Expert.pdf/2de805bb-fa25-3f50-1427-565a94e583f6?t=1798112863907) | - | New | 2026-12-24 12:11:11 UTC |
-| `sbi_careers` | [DEPUTY MANAGER - AI SPECIALISTS : LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/24122026_SCO_11_Select+List_DM+-+AI.pdf/13f2f288-13bb-c087-2974-1e85117b04d6?t=1798112813387) | - | New | 2026-12-24 12:11:11 UTC |
