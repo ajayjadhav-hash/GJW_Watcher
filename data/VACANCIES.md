@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 05:51:33 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 06:29:15 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Kasturba Gandhi Balika Vidyalaya Deoria Recruitment 2027](https://rojgarresult.com/kgbv-deoria-2027/) | - | New | 2026-12-26 06:29:14 UTC |
+| `indgovtjobs_latest` | [SAMEER](https://www.indgovtjobs.in/2026/12/sameer-scientist-recruitment.html) | - | New | 2026-12-26 06:29:14 UTC |
+| `indgovtjobs_latest` | [CSIR NEIST](https://www.indgovtjobs.in/2026/12/csir-neist-technician-recruitment.html) | - | New | 2026-12-26 06:29:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhubaneswar-project-technical-support-ii-recruitment-2026-3094269) | - | New | 2026-12-26 06:29:13 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-junior-research-fellow-jrf-recruitment-2026-3094271) | - | New | 2026-12-26 06:29:13 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/abvims-recruitment-2026-assistant-professor-3094273) | - | New | 2026-12-26 06:29:13 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dge-ncs-young-professional-recruitment-2026-27-3094275) | - | New | 2026-12-26 06:29:13 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kalakshetra-foundation-assistant-professor-recruitment-2026-3076025) | - | New | 2026-12-26 05:51:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/karur-district-child-protection-unit-legal-recruitment-2026-3094267) | - | New | 2026-12-26 05:51:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-project-technical-support-iii-recruitment-2026-3094265) | - | New | 2026-12-26 05:51:32 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-26 05:51:33 UTC | Showing latest 150 entries._
 | `sbi_careers` | [DEPUTY MANAGER - CYBER SECURITY ANALYST : LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/24122026_SCO_11_Select+List_Cyber+Security+Analyst.pdf/ab106c23-1a8d-77cd-89dd-bb29ac37e0f9?t=1798112895366) | - | New | 2026-12-24 12:11:11 UTC |
 | `sbi_careers` | [DEPUTY MANAGER - IT SECURITY EXPERT : LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/24122026_SCO_11_Select+List_DM+-+IT+Security+Expert.pdf/2de805bb-fa25-3f50-1427-565a94e583f6?t=1798112863907) | - | New | 2026-12-24 12:11:11 UTC |
 | `sbi_careers` | [DEPUTY MANAGER - AI SPECIALISTS : LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/24122026_SCO_11_Select+List_DM+-+AI.pdf/13f2f288-13bb-c087-2974-1e85117b04d6?t=1798112813387) | - | New | 2026-12-24 12:11:11 UTC |
-| `kvs_announcements` | [विज्ञापन संख्या 03/2026 के अंतर्गत प्रतिनियुक्ति के आधार पर स्थानांतरण द्वारा सहायक निदेशक (राजभाषा) के पद भरने के लिये आवेदन की तिथि बढ़ाने की सूचना। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122490-1.pdf) | - | New | 2026-12-24 12:11:11 UTC |
-| `rojgarresult_latest` | [UPSC Principal & Vice Principal Admit Card 2026 for 828 Post](https://rojgarresult.com/upsc-principal-vice-principal-2026/) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-jrf-mechanical-industrial-engineering-recruitment-2026-3094043) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-junior-research-assistant-anaesthesiology-recruitment-2026-3094016) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wcd-sc-mancherial-recruitment-2026-anganwadi-helper-anganwadi-teacher-3094027) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/optcl-chief-general-manager-it-e-10-grade-recruitment-2026-3094029) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zilla-parishad-bhandara-contractual-medical-officer-recruitment-2026-3094018) | - | New | 2026-12-24 12:11:11 UTC |
