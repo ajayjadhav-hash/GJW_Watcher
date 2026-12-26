@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 10:58:50 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 11:31:46 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-junior-research-fellow-civil-engineering-recruitment-2027-3094358) | - | New | 2026-12-26 11:31:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-scientist-electronics-recruitment-2026-3094362) | - | New | 2026-12-26 11:31:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-senior-resident-radiation-oncology-recruitment-2026-3094359) | - | New | 2026-12-26 11:31:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bmc-recruitment-2026-icu-head-registrar-3094364) | - | New | 2026-12-26 11:31:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iisc-assistant-librarian-recruitment-2026-3094360) | - | New | 2026-12-26 11:31:44 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iisc-assistant-registrar-recruitment-2026-3094361) | - | New | 2026-12-26 11:31:44 UTC |
+| `rojgarresult_latest` | [BEL Probationary Engineer Answer Key 2026 for 350 Post](https://rojgarresult.com/bel-probationary-engineer-2026/) | - | Updated (1x) | 2026-12-26 11:31:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbpuat-project-assistant-agronomy-recruitment-2026-3094348) | - | New | 2026-12-26 10:58:49 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-basic-education-officer-deoria-recruitment-2026-peon-3094356) | - | New | 2026-12-26 10:58:49 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aijhm-college-assistant-professor-recruitment-2026-3094357) | - | New | 2026-12-26 10:58:49 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-26 10:58:50 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-ibsd-recruitment-2026-program-assistant-technical-assistant-3094126) | - | New | 2026-12-24 14:11:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ibsd-project-scientist-ii-recruitment-2026-3094128) | - | New | 2026-12-24 14:11:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kbcnmu-recruitment-2026-junior-engineer-research-assistant-3094118) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/calicut-university-driver-cum-office-attendant-light-recruitment-2026-3094106) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gpssb-statistical-assistant-research-assistant-recruitment-2026-3094104) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/npcc-recruitment-2026-junior-engineer-site-engineer-3094108) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmho-bijapur-recruitment-2026-medical-officer-and-rural-health-3094124) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bdkab-assistant-executive-recruitment-2026-3094132) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/homi-bhabha-cancer-hospital-visakhapatnam-recruitment-2026-fire-man-3094112) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/appsc-royalty-inspector-recruitment-2026-3094114) | - | New | 2026-12-24 14:11:18 UTC |
