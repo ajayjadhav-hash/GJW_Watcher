@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 14:57:45 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 15:31:08 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Sahara Refund Portal Online Registration Claim Form 2026](https://rojgarresult.com/sahara-refund-portal/) | - | New | 2026-12-26 15:31:06 UTC |
 | `rojgarresult_latest` | [BPSC EEOAD Exploration and Excavation Officer Assistant Online Form 2027](https://rojgarresult.com/bpsc-eeoad-2026/) | - | New | 2026-12-26 14:57:43 UTC |
 | `rojgarresult_latest` | [LIC HFL Junior Assistant Online Form 2027](https://rojgarresult.com/lic-hfl-junior-assistant-2027/) | - | New | 2026-12-26 14:57:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/srtmun-recruitment-2026-dean-3094391) | - | New | 2026-12-26 14:57:43 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-26 14:57:45 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-rourkela-recruitment-2026-ad-hoc-faculty-3094154) | - | New | 2026-12-24 15:51:34 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/family-court-damoh-counsellor-recruitment-2026-3094166) | - | New | 2026-12-24 15:51:34 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/swak-data-entry-operator-recruitment-2026-3094158) | - | New | 2026-12-24 15:51:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-junior-assistant-3094164) | - | New | 2026-12-24 15:51:34 UTC |
