@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 05:09:57 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 05:51:33 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kalakshetra-foundation-assistant-professor-recruitment-2026-3076025) | - | New | 2026-12-26 05:51:32 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/karur-district-child-protection-unit-legal-recruitment-2026-3094267) | - | New | 2026-12-26 05:51:32 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-project-technical-support-iii-recruitment-2026-3094265) | - | New | 2026-12-26 05:51:32 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/indian-army-ssc-tech-69th-recruitment-2027-3094263) | - | New | 2026-12-26 05:51:32 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/income-tax-department-stenographer-recruitment-2026-3094259) | - | New | 2026-12-26 05:09:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-neurology-recruitment-2026-project-research-scientist-3094261) | - | New | 2026-12-26 05:09:56 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sameer-scientist-recruitment-2026-27-3094262) | - | New | 2026-12-26 05:09:56 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-26 05:09:57 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wcd-sc-mancherial-recruitment-2026-anganwadi-helper-anganwadi-teacher-3094027) | - | New | 2026-12-24 12:11:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/optcl-chief-general-manager-it-e-10-grade-recruitment-2026-3094029) | - | New | 2026-12-24 12:11:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zilla-parishad-bhandara-contractual-medical-officer-recruitment-2026-3094018) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dbatu-officer-on-special-duty-recruitment-2026-3094020) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iima-postdoctoral-fellow-misra-centre-for-financial-recruitment-2026-3094024) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgcl-ppcl-general-manager-recruitment-2026-apply-offline-3094031) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ccras-recruitment-2026-apply-offline-for-3-accountant-deputy-director-and-more-posts-3094033) | - | New | 2026-12-24 12:11:11 UTC |
