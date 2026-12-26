@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 12:06:19 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 12:54:41 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mgu-course-mentor-online-mba-recruitment-2026-3094373) | - | New | 2026-12-26 12:54:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kpesrb-skilled-worker-fitter-recruitment-2026-3094375) | - | New | 2026-12-26 12:54:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kpesrb-deputy-general-manager-marketing-recruitment-2026-3094377) | - | New | 2026-12-26 12:54:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kpesrb-assistant-manager-finance-recruitment-2026-3094379) | - | New | 2026-12-26 12:54:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kpesrb-skilled-worker-draughtsman-mechanical-recruitment-2026-3094381) | - | New | 2026-12-26 12:54:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kpesrb-skilled-worker-fitter-recruitment-2027-3094382) | - | New | 2026-12-26 12:54:39 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cuj-recruitment-2026-assistant-professor-contractual-3094383) | - | New | 2026-12-26 12:54:39 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csu-jaipur-part-time-teacher-recruitment-2026-3094366) | - | New | 2026-12-26 12:06:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-research-scientist-3094372) | - | New | 2026-12-26 12:06:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-senior-resident-anaesthesiology-critical-care-recruitment-2026-3094369) | - | New | 2026-12-26 12:06:17 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-26 12:06:19 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/smile-council-recruitment-2026-incubation-manager-3094144) | - | New | 2026-12-24 15:01:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coep-tech-junior-research-fellow-jrf-recruitment-2026-3094146) | - | New | 2026-12-24 15:01:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cuj-recruitment-2026-assistant-professor-contractual-3094142) | - | New | 2026-12-24 15:01:37 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dsci-housekeeping-staff-safai-karamchari-unskilled-recruitment-2026-3094138) | - | New | 2026-12-24 15:01:37 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/janpad-panchayat-geedam-gram-rojgar-sahayak-recruitment-2026-3094140) | - | New | 2026-12-24 15:01:37 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gauhati-university-teaching-associate-recruitment-2026-3094134) | - | New | 2026-12-24 15:01:37 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-health-society-vellore-recruitment-2026-dispenser-3094148) | - | New | 2026-12-24 15:01:37 UTC |
-| `rojgarresult_latest` | [Andaman Nicobar Mazdoor Online Form 2026 for 64 Post](https://rojgarresult.com/andaman-nicobar-mazdoor-2026/) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ecl-driver-trainee-in-category-ii-recruitment-2026-3094110) | - | New | 2026-12-24 14:11:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-court-badaun-special-judicial-magistrate-recruitment-2026-3094130) | - | New | 2026-12-24 14:11:18 UTC |
