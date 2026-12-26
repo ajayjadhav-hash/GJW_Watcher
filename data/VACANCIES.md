@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 19:55:28 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 20:26:00 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mhc-recruitment-2026-photocopier-operator-junior-transcriptor-3094403) | - | New | 2026-12-26 20:25:58 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svims-recruitment-2026-assistant-professor-3094405) | - | New | 2026-12-26 20:25:58 UTC |
 | `rojgarresult_latest` | [Sahara Refund Portal Registration 2026](https://rojgarresult.com/sahara-refund-portal/) | - | Updated (1x) | 2026-12-26 19:55:26 UTC |
 | `rojgarresult_latest` | [CRPF Para Medical Staff Online Form 2027 for 502 Post](https://rojgarresult.com/crpf-para-medical-staff-2027/) | - | Updated (2x) | 2026-12-26 19:55:26 UTC |
 | `sarkariresult_latest` | [MPPSC State Forest Service SFS Online Form 2027 / Last Date:08/01/2027](https://www.sarkariresult.com/2027/mppsc-state-forest-service-16-2026/) | - | New | 2026-12-26 18:29:13 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-26 19:55:28 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vbspu-recruitment-2026-professor-of-practice-3094184) | - | New | 2026-12-24 17:22:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnjfu-farm-manager-contractual-recruitment-2026-3094182) | - | New | 2026-12-24 17:22:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nlsiu-student-welfare-officer-recruitment-2026-3094186) | - | New | 2026-12-24 17:22:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-multi-tasking-staff-mts-recruitment-2026-3094176) | - | New | 2026-12-24 17:22:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-visakhapatnam-assistant-cook-recruitment-2026-3094178) | - | New | 2026-12-24 17:22:56 UTC |
