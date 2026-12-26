@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 08:23:27 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 09:07:23 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ipgme-r-sskm-recruitment-2026-house-staff-3094305) | - | New | 2026-12-26 09:07:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/grse-cost-trainee-recruitment-2026-3094307) | - | New | 2026-12-26 09:07:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-post-doctoral-fellowship-development-recruitment-2026-3094309) | - | New | 2026-12-26 09:07:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rishikesh-project-technical-support-iii-recruitment-2026-3094311) | - | New | 2026-12-26 09:07:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-jrf-computer-science-engineering-recruitment-2026-3094315) | - | New | 2026-12-26 09:07:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/deputy-commissioner-self-employment-maharajganj-recruitment-2026-3094317) | - | New | 2026-12-26 09:07:22 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bathinda-recruitment-2026-junior-resident-senior-resident-3094313) | - | New | 2026-12-26 09:07:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gmc-nalgonda-recruitment-2026-associate-professor-3094303) | - | New | 2026-12-26 08:23:26 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-senior-research-fellow-srf-computer-recruitment-2026-3094293) | - | New | 2026-12-26 08:23:26 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dlsa-shivamogga-para-legal-volunteer-recruitment-2026-3094304) | - | New | 2026-12-26 08:23:26 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-26 08:23:27 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmaml-recruitment-2026-assistant-deputy-general-manager-3094053) | - | New | 2026-12-24 13:11:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-project-research-scientist-non-medical-recruitment-2026-3094056) | - | New | 2026-12-24 13:11:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/coh-guest-faculty-introductory-mathematics-recruitment-2026-3094072) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-chowkidar-by-appointing-junior-field-lab-helper-recruitment-2026-3094100) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/davv-visiting-faculty-school-of-social-science-recruitment-2026-3094070) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hocl-recruitment-2026-technician-apprentice-graduate-apprentice-3094065) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ghb-recruitment-2026-multi-tasking-staff-group-manager-group-3094076) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ignca-recruitment-2026-carpenter-archive-attendant-3094045) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lady-irwin-college-administrative-officer-recruitment-2026-3094082) | - | New | 2026-12-24 13:11:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sddmasc-recruitment-2026-senior-resident-3094086) | - | New | 2026-12-24 13:11:00 UTC |
