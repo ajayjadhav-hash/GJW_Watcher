@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 16:07:07 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 16:45:01 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-recruitment-2026-project-nurse-ii-3094397) | - | New | 2026-12-26 16:45:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-sub-inspector-sub-inspector-telecommunication-3094395) | - | New | 2026-12-26 16:07:05 UTC |
 | `rojgarresult_latest` | [Sahara Refund Portal Online Registration Claim Form 2026](https://rojgarresult.com/sahara-refund-portal/) | - | New | 2026-12-26 15:31:06 UTC |
 | `rojgarresult_latest` | [BPSC EEOAD Exploration and Excavation Officer Assistant Online Form 2027](https://rojgarresult.com/bpsc-eeoad-2026/) | - | New | 2026-12-26 14:57:43 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-26 16:07:07 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhanlaxmi-bank-recruitment-2026-assistant-company-secretary-3094172) | - | New | 2026-12-24 16:34:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/theni-forest-division-intern-naturalist-recruitment-2026-3094162) | - | New | 2026-12-24 15:51:34 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-rourkela-recruitment-2026-ad-hoc-faculty-3094154) | - | New | 2026-12-24 15:51:34 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/family-court-damoh-counsellor-recruitment-2026-3094166) | - | New | 2026-12-24 15:51:34 UTC |
