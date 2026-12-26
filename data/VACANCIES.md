@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-25 22:12:45 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-26 04:21:20 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-technical-support-iii-project-nurse-ii-3094253) | - | New | 2026-12-26 04:21:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ossc-je-architectural-assistant-recruitment-2027-3094254) | - | New | 2026-12-26 04:21:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/si-met-recruitment-2026-confidential-assistant-to-principal-3094251) | - | New | 2026-12-26 04:21:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-recruitment-2026-junior-engineer-je-3094249) | - | New | 2026-12-26 04:21:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vamnicom-consultant-recruitment-2026-3094246) | - | New | 2026-12-25 22:12:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-hyderabad-research-associate-recruitment-2026-3094244) | - | New | 2026-12-25 20:14:17 UTC |
 | `ncs_gov_jobs` | [YP Registration](https://www.ncs.gov.in/yp-registration) | - | New | 2026-12-25 18:43:22 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-25 22:12:45 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-attendant-recruitment-2026-3094035) | - | New | 2026-12-24 12:11:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-project-executive-officer-recruitment-2026-3094037) | - | New | 2026-12-24 12:11:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-senior-consultant-medical-recruitment-2026-3094039) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-scientist-d-medical-recruitment-2026-3094041) | - | New | 2026-12-24 12:11:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-senior-research-fellow-srf-agricultural-recruitment-2026-3094022) | - | New | 2026-12-24 12:11:11 UTC |
-| `rojgarresult_latest` | [Delhi High Court Personal Assistant Typing Test Result 2026 for 150 Post](https://rojgarresult.com/dhc-personal-assistant-2026/) | - | Updated (1x) | 2026-12-24 12:11:11 UTC |
-| `opsc_odisha` | [link Submit Objection / Suggestion](https://tinyurl.com/OPSCOBJ) | - | New | 2026-12-24 11:26:51 UTC |
