@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-26 21:38:13 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-27 09:16:19 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apcrda-recruitment-2026-principal-planner-senior-planner-3094409) | - | New | 2026-12-27 09:16:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/deshbandhu-college-recruitment-2026-assistant-professor-guest-faculty-3094407) | - | New | 2026-12-26 21:38:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mhc-recruitment-2026-photocopier-operator-junior-transcriptor-3094403) | - | New | 2026-12-26 20:25:58 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svims-recruitment-2026-assistant-professor-3094405) | - | New | 2026-12-26 20:25:58 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-26 21:38:13 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-commissioner-kamrup-recruitment-2026-cook-counsellor-3094194) | - | New | 2026-12-24 18:04:53 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-senior-project-manager-physics-recruitment-2026-3094180) | - | New | 2026-12-24 17:22:57 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vbspu-recruitment-2026-professor-of-practice-3094184) | - | New | 2026-12-24 17:22:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tnjfu-farm-manager-contractual-recruitment-2026-3094182) | - | New | 2026-12-24 17:22:57 UTC |
