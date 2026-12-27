@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-27 09:16:19 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-27 10:35:04 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `indgovtjobs_latest` | [NDTBC Delhi](https://www.indgovtjobs.in/2026/12/ndtbc-recruitment.html) | - | New | 2026-12-27 10:35:02 UTC |
+| `indgovtjobs_latest` | [NIT Arunachal Pradesh](https://www.indgovtjobs.in/2026/12/nit-arunachal-pradesh-faculty.html) | - | New | 2026-12-27 10:35:02 UTC |
+| `indgovtjobs_latest` | [NFSU](https://www.indgovtjobs.in/2026/12/nfsu-technical-recruitment.html) | - | New | 2026-12-27 10:35:02 UTC |
+| `indgovtjobs_latest` | [Tata Memorial Centre (TMC)](https://www.indgovtjobs.in/2026/12/tmc-medical-non-medical-posts.html) | - | New | 2026-12-27 10:35:02 UTC |
+| `indgovtjobs_latest` | [NPCIL](https://www.indgovtjobs.in/2026/12/npcil-recruitment.html) | - | New | 2026-12-27 10:35:02 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apcrda-recruitment-2026-principal-planner-senior-planner-3094409) | - | New | 2026-12-27 09:16:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/deshbandhu-college-recruitment-2026-assistant-professor-guest-faculty-3094407) | - | New | 2026-12-26 21:38:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mhc-recruitment-2026-photocopier-operator-junior-transcriptor-3094403) | - | New | 2026-12-26 20:25:58 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-27 09:16:19 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [NCL Various Post Result 2026 Score Card for 577 Post](https://rojgarresult.com/ncl-various-post-2026/) | - | Updated (2x) | 2026-12-24 18:53:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/amc-recruitment-2026-deo-laboratory-technician-pts-3094196) | - | New | 2026-12-24 18:53:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/brauss-recruitment-2026-field-workers-computer-operator-3094188) | - | New | 2026-12-24 18:04:53 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpa-hindi-translator-on-contract-recruitment-2026-3094190) | - | New | 2026-12-24 18:04:53 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/triveni-bakri-mahila-producer-company-recruitment-2026-accountant-3094192) | - | New | 2026-12-24 18:04:53 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-commissioner-kamrup-recruitment-2026-cook-counsellor-3094194) | - | New | 2026-12-24 18:04:53 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-senior-project-manager-physics-recruitment-2026-3094180) | - | New | 2026-12-24 17:22:57 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vbspu-recruitment-2026-professor-of-practice-3094184) | - | New | 2026-12-24 17:22:57 UTC |
