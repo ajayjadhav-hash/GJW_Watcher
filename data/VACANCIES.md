@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-27 10:35:04 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-27 13:25:08 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-research-recruitment-2026-3094413) | - | New | 2026-12-27 13:25:07 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shri-hublal-adarsh-sanskrit-mahavidyalaya-teacher-recruitment-2026-3094411) | - | New | 2026-12-27 13:25:07 UTC |
+| `rojgarresult_latest` | [NTA UGC NET JRF December 2026 Answer Key](https://rojgarresult.com/nta-ugc-net-jrf-december-2026/) | - | Updated (2x) | 2026-12-27 13:25:07 UTC |
 | `indgovtjobs_latest` | [NDTBC Delhi](https://www.indgovtjobs.in/2026/12/ndtbc-recruitment.html) | - | New | 2026-12-27 10:35:02 UTC |
 | `indgovtjobs_latest` | [NIT Arunachal Pradesh](https://www.indgovtjobs.in/2026/12/nit-arunachal-pradesh-faculty.html) | - | New | 2026-12-27 10:35:02 UTC |
 | `indgovtjobs_latest` | [NFSU](https://www.indgovtjobs.in/2026/12/nfsu-technical-recruitment.html) | - | New | 2026-12-27 10:35:02 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-27 10:35:04 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-recruitment-2026-ciso-head-large-corporate-relationships-3094198) | - | New | 2026-12-24 19:38:05 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-recruitment-2026-deputy-chief-financial-officer-3094200) | - | New | 2026-12-24 19:38:05 UTC |
 | `rojgarresult_latest` | [SSC GD Constable PET PST Result 2026 for 25487 Post](https://rojgarresult.com/ssc-gd-constable-2026/) | - | New | 2026-12-24 18:53:46 UTC |
-| `rojgarresult_latest` | [NCL Various Post Result 2026 Score Card for 577 Post](https://rojgarresult.com/ncl-various-post-2026/) | - | Updated (2x) | 2026-12-24 18:53:46 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/amc-recruitment-2026-deo-laboratory-technician-pts-3094196) | - | New | 2026-12-24 18:53:45 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/brauss-recruitment-2026-field-workers-computer-operator-3094188) | - | New | 2026-12-24 18:04:53 UTC |
