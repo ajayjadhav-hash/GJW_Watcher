@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-27 13:25:08 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-27 14:45:08 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-and-sessions-judge-ludhiana-process-server-recruitment-2026-3094415) | - | New | 2026-12-27 14:45:06 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ludhiana-district-court-recruitment-2026-peon-process-server-3094417) | - | New | 2026-12-27 14:45:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-research-recruitment-2026-3094413) | - | New | 2026-12-27 13:25:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shri-hublal-adarsh-sanskrit-mahavidyalaya-teacher-recruitment-2026-3094411) | - | New | 2026-12-27 13:25:07 UTC |
 | `rojgarresult_latest` | [NTA UGC NET JRF December 2026 Answer Key](https://rojgarresult.com/nta-ugc-net-jrf-december-2026/) | - | Updated (2x) | 2026-12-27 13:25:07 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-27 13:25:08 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [UPSRTC Bus Conductor Online Form 2027 for 4087 Post](https://rojgarresult.com/upsrtc-bus-conductor-2027/) | - | New | 2026-12-24 19:38:05 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uok-recruitment-2026-assistant-engineer-assistant-executive-engineer-3094202) | - | New | 2026-12-24 19:38:05 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-recruitment-2026-ciso-head-large-corporate-relationships-3094198) | - | New | 2026-12-24 19:38:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-recruitment-2026-deputy-chief-financial-officer-3094200) | - | New | 2026-12-24 19:38:05 UTC |
-| `rojgarresult_latest` | [SSC GD Constable PET PST Result 2026 for 25487 Post](https://rojgarresult.com/ssc-gd-constable-2026/) | - | New | 2026-12-24 18:53:46 UTC |
