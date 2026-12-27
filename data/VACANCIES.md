@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-27 14:45:08 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-27 15:19:41 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/qiscet-recruitment-2026-professor-associate-professor-3094419) | - | New | 2026-12-27 15:19:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-and-sessions-judge-ludhiana-process-server-recruitment-2026-3094415) | - | New | 2026-12-27 14:45:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ludhiana-district-court-recruitment-2026-peon-process-server-3094417) | - | New | 2026-12-27 14:45:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-research-recruitment-2026-3094413) | - | New | 2026-12-27 13:25:07 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-27 14:45:08 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [UPSC NDA Online Form 2027 for 394 Post](https://rojgarresult.com/upsc-nda-2027/) | - | Updated (2x) | 2026-12-24 20:22:16 UTC |
 | `rojgarresult_latest` | [UPSRTC Bus Conductor Online Form 2027 for 4087 Post](https://rojgarresult.com/upsrtc-bus-conductor-2027/) | - | New | 2026-12-24 19:38:05 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uok-recruitment-2026-assistant-engineer-assistant-executive-engineer-3094202) | - | New | 2026-12-24 19:38:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bob-recruitment-2026-ciso-head-large-corporate-relationships-3094198) | - | New | 2026-12-24 19:38:05 UTC |
