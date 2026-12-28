@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-28 19:40:23 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-28 21:06:55 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [BSF HC Ministerial and ASI Steno 2024 Result 2026](https://rojgarresult.com/bsf-hc-ministerial-and-asi-steno-2024/) | - | New | 2026-12-28 21:06:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-bio-medical-engineer-recruitment-2026-3094710) | - | New | 2026-12-28 19:40:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-armed-constable-sdrf-3094704) | - | New | 2026-12-28 18:53:14 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-3094706) | - | New | 2026-12-28 18:53:14 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-28 19:40:23 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-and-sessions-judge-ludhiana-process-server-recruitment-2026-3094415) | - | New | 2026-12-27 14:45:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ludhiana-district-court-recruitment-2026-peon-process-server-3094417) | - | New | 2026-12-27 14:45:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-research-recruitment-2026-3094413) | - | New | 2026-12-27 13:25:07 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shri-hublal-adarsh-sanskrit-mahavidyalaya-teacher-recruitment-2026-3094411) | - | New | 2026-12-27 13:25:07 UTC |
