@@ -1,9 +1,19 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-28 05:53:34 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-28 06:56:24 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [RRB Railway Group D Online Form 2027 for 35600 Post](https://rojgarresult.com/rrb-railway-group-d-2027/) | - | New | 2026-12-28 06:56:21 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mahabubabad-district-recruitment-2026-apply-offline-for-8-typist-junior-assistant-and-more-posts-3094478) | - | New | 2026-12-28 06:56:21 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iocl-gujarat-refinery-apprentice-recruitment-2027-3094459) | - | New | 2026-12-28 06:56:21 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/becil-recruitment-2026-mts-medical-lab-technician-3094465) | - | New | 2026-12-28 06:56:21 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pr-ccit-delhi-stenographer-grade-i-recruitment-2026-3094475) | - | New | 2026-12-28 06:56:21 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-consultant-recruitment-2026-apply-online-3094480) | - | New | 2026-12-28 06:56:21 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icds-daman-recruitment-2026-anganwadi-helper-anganwadi-worker-3094473) | - | New | 2026-12-28 06:56:21 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ntpc-associate-recruitment-2027-apply-online-3094469) | - | New | 2026-12-28 06:56:21 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aniidco-consultant-recruitment-2026-3094471) | - | New | 2026-12-28 06:56:21 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nabcons-team-leader-recruitment-2026-3094467) | - | New | 2026-12-28 06:56:21 UTC |
 | `rojgarresult_latest` | [UPESSC UP Head Master Exam City Details 2027 for 1172 Post](https://rojgarresult.com/upessc-up-head-master-2026/) | - | New | 2026-12-28 05:53:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chief-medical-officer-shravasti-recruitment-2026-medical-officer-3083540) | - | New | 2026-12-28 05:53:33 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dmet-odisha-assistant-professor-recruitment-2026-3087043) | - | New | 2026-12-28 05:53:33 UTC |
@@ -144,13 +154,3 @@ _Last updated: 2026-12-28 05:53:34 UTC | Showing latest 150 entries._
 | `sarkariresult_latest` | [UP Anganwadi Hathras, Balrampur Online Form 2026](https://www.sarkariresult.com/2026/up-anganwadi-worker/) | - | Updated (1x) | 2026-12-25 15:52:53 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/zp-amravati-recruitment-2026-program-manager-medical-officer-3094236) | - | New | 2026-12-25 14:23:31 UTC |
 | `rojgarresult_latest` | [United India UIIC AO Administrative Officers Mains Result 2026](https://rojgarresult.com/uiic-ao-sep-2026/) | - | New | 2026-12-25 13:31:41 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cluj-registrar-recruitment-2026-3094234) | - | New | 2026-12-25 13:31:41 UTC |
-| `indgovtjobs_latest` | [UPSC Advt No. 16/2026](https://www.indgovtjobs.in/2026/12/upsc-advertisement-no-16.html) | - | New | 2026-12-25 12:28:52 UTC |
-| `indgovtjobs_latest` | [IIT Delhi](https://www.indgovtjobs.in/2026/12/iit-delhi-non-academic-posts.html) | - | New | 2026-12-25 12:28:52 UTC |
-| `indgovtjobs_latest` | [United India Insurance (UIIC)](https://www.indgovtjobs.in/2026/12/uiic-assistant-recruitment.html) | - | New | 2026-12-25 12:28:52 UTC |
-| `indgovtjobs_latest` | [Western Railway](https://www.indgovtjobs.in/2026/12/western-railway-apprentice-recruitment.html) | - | New | 2026-12-25 12:28:52 UTC |
-| `indgovtjobs_latest` | [Indian Navy](https://www.indgovtjobs.in/2026/12/indian-navy-ssc-officer-recruitment.html) | - | New | 2026-12-25 12:28:52 UTC |
-| `rojgarresult_latest` | [UPESSC UP TGT Answer Key 2026 for 17735 Post](https://rojgarresult.com/upessc-up-tgt-2026/) | - | Updated (4x) | 2026-12-25 11:48:55 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hll-recruitment-2026-pharmacist-assistant-pharmacist-3094232) | - | New | 2026-12-25 11:09:50 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hyu-secretary-to-the-vice-chancellor-recruitment-2026-3094228) | - | New | 2026-12-25 10:22:47 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hyv-assistant-librarian-recruitment-2026-3094230) | - | New | 2026-12-25 10:22:47 UTC |
