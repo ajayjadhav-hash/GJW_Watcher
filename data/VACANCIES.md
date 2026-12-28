@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-28 13:34:44 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-28 14:33:29 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mggau-recruitment-2026-professor-reader-3094658) | - | New | 2026-12-28 14:33:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-isri-junior-research-fellow-recruitment-2026-3094664) | - | New | 2026-12-28 14:33:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/swsm-up-recruitment-2026-assistant-accountant-3094666) | - | New | 2026-12-28 14:33:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pm-abhim-heoc-recruitment-2026-deo-public-health-consultant-3094660) | - | New | 2026-12-28 14:33:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-dahod-recruitment-2026-public-prosecutor-3094668) | - | New | 2026-12-28 14:33:28 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bpbcc-junior-engineer-civil-recruitment-2026-3094662) | - | New | 2026-12-28 14:33:28 UTC |
+| `rojgarresult_latest` | [Rajasthan RVUNL JE Electrical Result 2026 for 2005 Post](https://rojgarresult.com/rvunl-je-ae-ca-2026/) | - | Updated (2x) | 2026-12-28 14:33:28 UTC |
 | `isro_careers` | [Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More](https://www.isro.gov.in/ICRB_Recruitment13.html) | - | Updated (6x) | 2026-12-28 13:34:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nihe-recruitment-2026-junior-research-fellow-technical-assistant-3094630) | - | New | 2026-12-28 13:34:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pdkv-recruitment-2026-zoo-curator-zoo-biologist-3094651) | - | New | 2026-12-28 13:34:42 UTC |
@@ -118,7 +125,6 @@ _Last updated: 2026-12-28 13:34:44 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-tirupati-junior-research-fellow-jrf-recruitment-2026-3094425) | - | New | 2026-12-27 21:32:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/fr-agnel-college-of-arts-commerce-lower-divisional-recruitment-2026-3094421) | - | New | 2026-12-27 19:47:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/punjab-and-haryana-high-court-additional-district-recruitment-2026-3094423) | - | New | 2026-12-27 19:47:18 UTC |
-| `rojgarresult_latest` | [Rajasthan RVUNL JE Result 2026 for 2005 Post](https://rojgarresult.com/rvunl-je-ae-ca-2026/) | - | Updated (1x) | 2026-12-27 17:12:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/qiscet-recruitment-2026-professor-associate-professor-3094419) | - | New | 2026-12-27 15:19:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-and-sessions-judge-ludhiana-process-server-recruitment-2026-3094415) | - | New | 2026-12-27 14:45:06 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ludhiana-district-court-recruitment-2026-peon-process-server-3094417) | - | New | 2026-12-27 14:45:06 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-28 13:34:44 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [LIC HFL Junior Assistant Online Form 2027](https://rojgarresult.com/lic-hfl-junior-assistant-2027/) | - | New | 2026-12-26 14:57:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/srtmun-recruitment-2026-dean-3094391) | - | New | 2026-12-26 14:57:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/srtmun-recruitment-2026-dean-assistant-professor-3094393) | - | New | 2026-12-26 14:57:43 UTC |
-| `rojgarresult_latest` | [BPSC DACO District Art and Culture Officer Online Form 2027](https://rojgarresult.com/bpsc-district-art-culture-officer-2026/) | - | Updated (1x) | 2026-12-26 14:57:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dfo-latehar-recruitment-2026-team-leader-rs-gis-expert-3094389) | - | New | 2026-12-26 14:18:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-recruitment-2027-junior-engineer-je-3094385) | - | New | 2026-12-26 13:39:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mdsu-coach-athletics-recruitment-2026-3094387) | - | New | 2026-12-26 13:39:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icsil-private-secretary-recruitment-2026-3094384) | - | New | 2026-12-26 13:39:40 UTC |
-| `rojgarresult_latest` | [HTET Answer Key 2026 / Teacher Eligibility Test](https://rojgarresult.com/htet-2026/) | - | Updated (3x) | 2026-12-26 13:39:40 UTC |
