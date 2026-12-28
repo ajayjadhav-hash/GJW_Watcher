@@ -1,9 +1,24 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-28 11:26:55 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-28 12:17:48 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `nalco_careers` | [Advertisement (Download PDF)](https://nalcoindia.com/wp-content/uploads/2026/12/Advertisement-No_10260613_Bilingual.pdf) | - | New | 2026-12-28 12:17:48 UTC |
+| `sbi_careers` | [TRADE FINANCE OFFICER IBG (TFO-IBG) MMGS II - LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/sco_15_DM_SELECT+list_28122026.pdf/f34673ba-6e87-1187-d7c8-c9d7588ee57e?t=1798457696701) | - | New | 2026-12-28 12:17:48 UTC |
+| `sbi_careers` | [TRADE FINANCE OFFICER IBG (TFO-IBG) JMGS I - LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/sco_15_AM_SELECT+list_28122026.pdf/1084b981-d405-0a6b-969c-98f6d13e67ae?t=1798457669941) | - | New | 2026-12-28 12:17:48 UTC |
+| `kvs_announcements` | [भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत वरिष्ठ सचिवालय सहायक(SSA) के पद हेतु दस्तावेज़ के द्वितीय चरण के लिए दस्तावेज़ जमा करने की अंतिम तिथि में विस्तार। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122834.pdf) | - | New | 2026-12-28 12:17:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cet-clerk-cum-data-entry-operator-recruitment-2026-3094596) | - | New | 2026-12-28 12:17:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-cpcri-project-assistant-palm-climber-recruitment-2026-3094620) | - | New | 2026-12-28 12:17:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/goa-samagra-shiksha-recruitment-2026-technical-assistant-accountant-3094618) | - | New | 2026-12-28 12:17:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ilbs-project-research-scientist-i-recruitment-2026-3094594) | - | New | 2026-12-28 12:17:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-project-research-scientist-iii-medical-recruitment-2026-3094605) | - | New | 2026-12-28 12:17:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/npc-consultant-recruitment-2026-3094612) | - | New | 2026-12-28 12:17:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-neist-recruitment-2026-technician-technical-group-ii-1-3094607) | - | New | 2026-12-28 12:17:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-mangalagiri-recruitment-2026-deo-lab-technician-pts-3094603) | - | New | 2026-12-28 12:17:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iaf-lower-division-clerk-recruitment-2027-3094609) | - | New | 2026-12-28 12:17:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/fssai-recruitment-2026-apply-offline-for-34-joint-director-senior-manager-and-more-posts-3094622) | - | New | 2026-12-28 12:17:47 UTC |
+| `rojgarresult_latest` | [NTA SHRESTHA (NETS) Admission 2027 Exam City Details](https://rojgarresult.com/nta-shrestha-nets-admission-2027/) | - | Updated (1x) | 2026-12-28 12:17:47 UTC |
 | `kvs_announcements` | [वरिष्ठ सचिवालय सहायक (SSA) पद हेतु द्वितीय चरण के दस्तावेज़ सत्यापन के लिए चयनित अभ्यर्थियों की सूची एवं सूचना (भर्ती अधिसूचना संख्या 01/2025)। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122847.pdf) | - | New | 2026-12-28 11:26:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiitdm-kancheepuram-research-intern-recruitment-2026-3094587) | - | New | 2026-12-28 11:26:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/optcl-recruitment-2027-apply-online-for-229-mt-jmt-jmot-and-more-posts-3094584) | - | New | 2026-12-28 11:26:54 UTC |
@@ -139,18 +154,3 @@ _Last updated: 2026-12-28 11:26:55 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-junior-research-fellow-civil-engineering-recruitment-2027-3094358) | - | New | 2026-12-26 11:31:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-scientist-electronics-recruitment-2026-3094362) | - | New | 2026-12-26 11:31:44 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-senior-resident-radiation-oncology-recruitment-2026-3094359) | - | New | 2026-12-26 11:31:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bmc-recruitment-2026-icu-head-registrar-3094364) | - | New | 2026-12-26 11:31:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iisc-assistant-librarian-recruitment-2026-3094360) | - | New | 2026-12-26 11:31:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iisc-assistant-registrar-recruitment-2026-3094361) | - | New | 2026-12-26 11:31:44 UTC |
-| `rojgarresult_latest` | [BEL Probationary Engineer Answer Key 2026 for 350 Post](https://rojgarresult.com/bel-probationary-engineer-2026/) | - | Updated (1x) | 2026-12-26 11:31:44 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbpuat-project-assistant-agronomy-recruitment-2026-3094348) | - | New | 2026-12-26 10:58:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-basic-education-officer-deoria-recruitment-2026-peon-3094356) | - | New | 2026-12-26 10:58:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aijhm-college-assistant-professor-recruitment-2026-3094357) | - | New | 2026-12-26 10:58:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-goa-estate-engineer-on-temporary-basis-recruitment-2026-3094342) | - | New | 2026-12-26 10:58:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-goa-faculty-physics-recruitment-2026-3094344) | - | New | 2026-12-26 10:58:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-goa-faculty-computer-science-and-engineering-recruitment-2026-3094350) | - | New | 2026-12-26 10:58:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-goa-medical-officer-recruitment-2026-3094352) | - | New | 2026-12-26 10:58:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/andhra-university-recruitment-2026-medical-officer-radiographer-3094346) | - | New | 2026-12-26 10:58:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aps-gopalpur-recruitment-2026-tgt-prt-computer-lab-technician-3094353) | - | New | 2026-12-26 10:58:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lic-hfl-junior-assistant-recruitment-2026-3094354) | - | New | 2026-12-26 10:58:49 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pu-recruitment-2026-office-assistant-project-assistant-3094333) | - | New | 2026-12-26 10:21:53 UTC |
