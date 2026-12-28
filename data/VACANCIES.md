@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-28 15:24:18 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-28 16:18:42 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [Madras High Court Various Post Online Form 2027 for 143 Post](https://rojgarresult.com/madras-high-court-various-post-2027/) | - | New | 2026-12-28 16:18:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-mpmmcc-varanasi-physician-assistant-ab-pmjay-recruitment-2026-3094692) | - | New | 2026-12-28 16:18:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/salem-district-social-worker-recruitment-2026-3094688) | - | New | 2026-12-28 16:18:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhubaneswar-rep-recruitment-2026-mts-junior-engineer-3094686) | - | New | 2026-12-28 16:18:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-research-associate-centre-for-applied-recruitment-2026-3094694) | - | New | 2026-12-28 16:18:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-project-scientist-recruitment-2026-3094696) | - | New | 2026-12-28 16:18:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dme-ap-registrar-recruitment-2026-3094690) | - | New | 2026-12-28 16:18:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhu-varanasi-junior-research-assistant-jra-recruitment-2026-3094674) | - | New | 2026-12-28 15:24:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-court-khurda-recruitment-2026-jr-clerk-senior-typist-3094670) | - | New | 2026-12-28 15:24:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnpa-deputy-chief-vigilance-officer-recruitment-2026-3094678) | - | New | 2026-12-28 15:24:17 UTC |
@@ -147,10 +154,3 @@ _Last updated: 2026-12-28 15:24:18 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apcrda-recruitment-2026-principal-planner-senior-planner-3094409) | - | New | 2026-12-27 09:16:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/deshbandhu-college-recruitment-2026-assistant-professor-guest-faculty-3094407) | - | New | 2026-12-26 21:38:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mhc-recruitment-2026-photocopier-operator-junior-transcriptor-3094403) | - | New | 2026-12-26 20:25:58 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svims-recruitment-2026-assistant-professor-3094405) | - | New | 2026-12-26 20:25:58 UTC |
-| `rojgarresult_latest` | [Sahara Refund Portal Registration 2026](https://rojgarresult.com/sahara-refund-portal/) | - | Updated (1x) | 2026-12-26 19:55:26 UTC |
-| `rojgarresult_latest` | [CRPF Para Medical Staff Online Form 2027 for 502 Post](https://rojgarresult.com/crpf-para-medical-staff-2027/) | - | Updated (2x) | 2026-12-26 19:55:26 UTC |
-| `sarkariresult_latest` | [MPPSC State Forest Service SFS Online Form 2027 / Last Date:08/01/2027](https://www.sarkariresult.com/2027/mppsc-state-forest-service-16-2026/) | - | New | 2026-12-26 18:29:13 UTC |
-| `sarkariresult_latest` | [MPPSC Pre 2027 Online Form / Last Date : 08/01/2027](https://www.sarkariresult.com/2027/mppsc-pre-15-2026/) | - | New | 2026-12-26 18:29:13 UTC |
-| `sarkariresult_latest` | [LIC HFL Junior Assistant Online Form 2027 / Last Date : 10/01/2027](https://www.sarkariresult.com/2026/lic-hfl-junior-assistant-dec26/) | - | New | 2026-12-26 18:29:13 UTC |
-| `sarkariresult_latest` | [Indian Airforce AFCAT 01/2027 Edit / Correction Form / Last Date : 27/12/2026](https://www.sarkariresult.com/2026/airforce-afcat-01-2027/) | - | Updated (2x) | 2026-12-26 18:29:13 UTC |
