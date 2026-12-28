@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-28 18:01:52 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-28 18:53:15 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-armed-constable-sdrf-3094704) | - | New | 2026-12-28 18:53:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-3094706) | - | New | 2026-12-28 18:53:14 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-executive-police-3094708) | - | New | 2026-12-28 18:53:14 UTC |
 | `niacl_recruitment` | [STATE-WISE LIST OF PROVISIONALLY SHORTLISTED CANDIDATES FOR PRE-EMPLOYMENT MEDICAL EXAMINATION - CONTINGENCY LIST 5](https://www.newindia.co.in/portal/readMore/assets/docs/recruitment/ASSISTANT RECRUITMENT EXERCISE - 2024/STATE-WISE LIST OF PROVISIONALLY SHORTLISTED CANDIDATES (CONTINGENCY LIST 5) FOR PRE-EMPLOYMENT MEDICAL EXAMINATION - ASSISTANT RE 2024.pdf) | - | New | 2026-12-28 18:01:51 UTC |
 | `niacl_recruitment` | [INSTRUCTIONS TO CANDIDATES PROVISIONALLY SHORTLISTED FOR PRE-EMPLOYMENT MEDICAL EXAMINATION - CONTINGENCY LIST 5](https://www.newindia.co.in/portal/readMore/assets/docs/recruitment/ASSISTANT RECRUITMENT EXERCISE - 2024/Instructions to candidates for Pre-Employment Medical Examination (Contingency List 5) - Assistant RE 2024.pdf) | - | New | 2026-12-28 18:01:51 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rims-associate-professor-orthopaedics-recruitment-2026-3094702) | - | New | 2026-12-28 18:01:50 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-28 18:01:52 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-research-recruitment-2026-3094413) | - | New | 2026-12-27 13:25:07 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shri-hublal-adarsh-sanskrit-mahavidyalaya-teacher-recruitment-2026-3094411) | - | New | 2026-12-27 13:25:07 UTC |
 | `rojgarresult_latest` | [NTA UGC NET JRF December 2026 Answer Key](https://rojgarresult.com/nta-ugc-net-jrf-december-2026/) | - | Updated (2x) | 2026-12-27 13:25:07 UTC |
-| `indgovtjobs_latest` | [NDTBC Delhi](https://www.indgovtjobs.in/2026/12/ndtbc-recruitment.html) | - | New | 2026-12-27 10:35:02 UTC |
-| `indgovtjobs_latest` | [NIT Arunachal Pradesh](https://www.indgovtjobs.in/2026/12/nit-arunachal-pradesh-faculty.html) | - | New | 2026-12-27 10:35:02 UTC |
-| `indgovtjobs_latest` | [NFSU](https://www.indgovtjobs.in/2026/12/nfsu-technical-recruitment.html) | - | New | 2026-12-27 10:35:02 UTC |
