@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-28 16:18:42 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-28 17:16:19 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kpsc-gazetted-probationer-group-a-and-group-b-recruitment-2026-3094700) | - | New | 2026-12-28 17:16:18 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/asbb-internship-position-biodiversity-recruitment-2026-3094698) | - | New | 2026-12-28 17:16:18 UTC |
 | `rojgarresult_latest` | [Madras High Court Various Post Online Form 2027 for 143 Post](https://rojgarresult.com/madras-high-court-various-post-2027/) | - | New | 2026-12-28 16:18:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-mpmmcc-varanasi-physician-assistant-ab-pmjay-recruitment-2026-3094692) | - | New | 2026-12-28 16:18:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/salem-district-social-worker-recruitment-2026-3094688) | - | New | 2026-12-28 16:18:40 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-28 16:18:42 UTC | Showing latest 150 entries._
 | `indgovtjobs_latest` | [Tata Memorial Centre (TMC)](https://www.indgovtjobs.in/2026/12/tmc-medical-non-medical-posts.html) | - | New | 2026-12-27 10:35:02 UTC |
 | `indgovtjobs_latest` | [NPCIL](https://www.indgovtjobs.in/2026/12/npcil-recruitment.html) | - | New | 2026-12-27 10:35:02 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apcrda-recruitment-2026-principal-planner-senior-planner-3094409) | - | New | 2026-12-27 09:16:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/deshbandhu-college-recruitment-2026-assistant-professor-guest-faculty-3094407) | - | New | 2026-12-26 21:38:12 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mhc-recruitment-2026-photocopier-operator-junior-transcriptor-3094403) | - | New | 2026-12-26 20:25:58 UTC |
