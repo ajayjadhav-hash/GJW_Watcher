@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-28 14:33:29 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-28 15:24:18 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhu-varanasi-junior-research-assistant-jra-recruitment-2026-3094674) | - | New | 2026-12-28 15:24:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-court-khurda-recruitment-2026-jr-clerk-senior-typist-3094670) | - | New | 2026-12-28 15:24:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnpa-deputy-chief-vigilance-officer-recruitment-2026-3094678) | - | New | 2026-12-28 15:24:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpigr-recruitment-2026-steno-typist-assistant-3094676) | - | New | 2026-12-28 15:24:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wdra-consultant-recruitment-2026-3094680) | - | New | 2026-12-28 15:24:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ilbs-recruitment-2026-lab-technician-nurse-3094684) | - | New | 2026-12-28 15:24:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apmdc-assistant-manager-mining-recruitment-2026-3094672) | - | New | 2026-12-28 15:24:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ntr-district-health-society-asha-recruitment-2026-3094682) | - | New | 2026-12-28 15:24:17 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mggau-recruitment-2026-professor-reader-3094658) | - | New | 2026-12-28 14:33:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-isri-junior-research-fellow-recruitment-2026-3094664) | - | New | 2026-12-28 14:33:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/swsm-up-recruitment-2026-assistant-accountant-3094666) | - | New | 2026-12-28 14:33:28 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-28 14:33:29 UTC | Showing latest 150 entries._
 | `sarkariresult_latest` | [MPPSC Pre 2027 Online Form / Last Date : 08/01/2027](https://www.sarkariresult.com/2027/mppsc-pre-15-2026/) | - | New | 2026-12-26 18:29:13 UTC |
 | `sarkariresult_latest` | [LIC HFL Junior Assistant Online Form 2027 / Last Date : 10/01/2027](https://www.sarkariresult.com/2026/lic-hfl-junior-assistant-dec26/) | - | New | 2026-12-26 18:29:13 UTC |
 | `sarkariresult_latest` | [Indian Airforce AFCAT 01/2027 Edit / Correction Form / Last Date : 27/12/2026](https://www.sarkariresult.com/2026/airforce-afcat-01-2027/) | - | Updated (2x) | 2026-12-26 18:29:13 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/fdc-recruitment-2026-teacher-3094399) | - | New | 2026-12-26 17:54:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bsnvpg-college-recruitment-2026-assistant-professor-3094401) | - | New | 2026-12-26 17:54:51 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-recruitment-2026-project-nurse-ii-3094397) | - | New | 2026-12-26 16:45:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-sub-inspector-sub-inspector-telecommunication-3094395) | - | New | 2026-12-26 16:07:05 UTC |
-| `rojgarresult_latest` | [BPSC EEOAD Exploration and Excavation Officer Assistant Online Form 2027](https://rojgarresult.com/bpsc-eeoad-2026/) | - | New | 2026-12-26 14:57:43 UTC |
-| `rojgarresult_latest` | [LIC HFL Junior Assistant Online Form 2027](https://rojgarresult.com/lic-hfl-junior-assistant-2027/) | - | New | 2026-12-26 14:57:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/srtmun-recruitment-2026-dean-3094391) | - | New | 2026-12-26 14:57:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/srtmun-recruitment-2026-dean-assistant-professor-3094393) | - | New | 2026-12-26 14:57:43 UTC |
