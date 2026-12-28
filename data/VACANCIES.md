@@ -1,9 +1,18 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-28 04:54:48 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-28 05:53:34 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UPESSC UP Head Master Exam City Details 2027 for 1172 Post](https://rojgarresult.com/upessc-up-head-master-2026/) | - | New | 2026-12-28 05:53:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chief-medical-officer-shravasti-recruitment-2026-medical-officer-3083540) | - | New | 2026-12-28 05:53:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dmet-odisha-assistant-professor-recruitment-2026-3087043) | - | New | 2026-12-28 05:53:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aud-research-assistant-recruitment-2026-3094438) | - | New | 2026-12-28 05:53:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iifm-field-assistant-recruitment-2026-walkin-3087489) | - | New | 2026-12-28 05:53:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcf-kapurthala-sports-quota-recruitment-2027-3094440) | - | New | 2026-12-28 05:53:33 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rrb-group-d-recruitment-2027-3094452) | - | New | 2026-12-28 05:53:33 UTC |
+| `rojgarresult_latest` | [UPESSC UP Principal Exam City Details 2027 for 1475 Post](https://rojgarresult.com/upessc-up-principal-2026/) | - | Updated (1x) | 2026-12-28 05:53:33 UTC |
+| `rojgarresult_latest` | [Railway RRB Technician Result 2026 for 6557 Post](https://rojgarresult.com/railway-rrb-technician-cen-02-2026/) | - | Updated (1x) | 2026-12-28 05:53:33 UTC |
 | `rbi_opportunities` | [Engagement of Part-Time Medical Consultant (MC) in the Bank on Contract Basis with Fixed Hourly Remuneration, Kolkata](https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5269) | - | New | 2026-12-28 04:54:47 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gurugram-court-recruitment-2027-3094434) | - | New | 2026-12-28 04:54:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nwda-consultant-recruitment-2027-apply-offline-3088267) | - | New | 2026-12-28 04:54:46 UTC |
@@ -145,12 +154,3 @@ _Last updated: 2026-12-28 04:54:48 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hll-recruitment-2026-pharmacist-assistant-pharmacist-3094232) | - | New | 2026-12-25 11:09:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hyu-secretary-to-the-vice-chancellor-recruitment-2026-3094228) | - | New | 2026-12-25 10:22:47 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hyv-assistant-librarian-recruitment-2026-3094230) | - | New | 2026-12-25 10:22:47 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bilaspur-recruitment-2026-project-research-scientist-3094224) | - | New | 2026-12-25 09:31:30 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/east-godavari-district-court-recruitment-2026-special-judicial-3094226) | - | New | 2026-12-25 09:31:30 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nusrl-ranchi-recruitment-2026-professor-and-assistant-professor-3094222) | - | New | 2026-12-25 08:40:10 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/deputy-commissioner-office-mandi-recruitment-2026-tehsildar-3094220) | - | New | 2026-12-25 08:40:10 UTC |
-| `rojgarresult_latest` | [MPPSC Pre Online Form 2027 for 361 Post](https://rojgarresult.com/mppsc-pre-2027/) | - | New | 2026-12-25 07:44:43 UTC |
-| `rojgarresult_latest` | [MPPSC State Forest Service Online Form 2027](https://rojgarresult.com/mppsc-state-forest-service-2027/) | - | New | 2026-12-25 07:44:43 UTC |
-| `rojgarresult_latest` | [Railway RRB NTPC Under Graduate 10+2 Exam City Details 2026](https://rojgarresult.com/railway-rrb-ntpc-under-graduate-2026/) | - | Updated (3x) | 2026-12-25 04:30:59 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiitn-project-associate-i-pa-i-recruitment-2026-3094216) | - | New | 2026-12-25 03:28:37 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-deoghar-recruitment-2026-field-investigator-research-associate-3094214) | - | New | 2026-12-25 01:43:32 UTC |
