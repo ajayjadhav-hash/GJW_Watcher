@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-28 02:47:14 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-28 04:54:48 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rbi_opportunities` | [Engagement of Part-Time Medical Consultant (MC) in the Bank on Contract Basis with Fixed Hourly Remuneration, Kolkata](https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5269) | - | New | 2026-12-28 04:54:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gurugram-court-recruitment-2027-3094434) | - | New | 2026-12-28 04:54:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nwda-consultant-recruitment-2027-apply-offline-3088267) | - | New | 2026-12-28 04:54:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-crri-young-professional-i-yp-i-recruitment-2026-3094427) | - | New | 2026-12-28 02:47:13 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-tirupati-junior-research-fellow-jrf-recruitment-2026-3094425) | - | New | 2026-12-27 21:32:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/fr-agnel-college-of-arts-commerce-lower-divisional-recruitment-2026-3094421) | - | New | 2026-12-27 19:47:18 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-28 02:47:14 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [Railway RRB NTPC Under Graduate 10+2 Exam City Details 2026](https://rojgarresult.com/railway-rrb-ntpc-under-graduate-2026/) | - | Updated (3x) | 2026-12-25 04:30:59 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiitn-project-associate-i-pa-i-recruitment-2026-3094216) | - | New | 2026-12-25 03:28:37 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-deoghar-recruitment-2026-field-investigator-research-associate-3094214) | - | New | 2026-12-25 01:43:32 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-recruitment-2026-assistant-conservator-of-forest-ranger-3094210) | - | New | 2026-12-24 22:26:16 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-state-service-examination-2027-recruitment-2026-3094212) | - | New | 2026-12-24 22:26:16 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-jammu-junior-research-fellow-jrf-electrical-recruitment-2026-3094208) | - | New | 2026-12-24 21:44:16 UTC |
