@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-27 21:32:53 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-28 02:47:14 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-crri-young-professional-i-yp-i-recruitment-2026-3094427) | - | New | 2026-12-28 02:47:13 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-tirupati-junior-research-fellow-jrf-recruitment-2026-3094425) | - | New | 2026-12-27 21:32:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/fr-agnel-college-of-arts-commerce-lower-divisional-recruitment-2026-3094421) | - | New | 2026-12-27 19:47:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/punjab-and-haryana-high-court-additional-district-recruitment-2026-3094423) | - | New | 2026-12-27 19:47:18 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-27 21:32:53 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-recruitment-2026-assistant-conservator-of-forest-ranger-3094210) | - | New | 2026-12-24 22:26:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-state-service-examination-2027-recruitment-2026-3094212) | - | New | 2026-12-24 22:26:16 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-jammu-junior-research-fellow-jrf-electrical-recruitment-2026-3094208) | - | New | 2026-12-24 21:44:16 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wmd-uttarakhand-recruitment-2026-consultant-hydro-geologist-3094204) | - | New | 2026-12-24 21:04:24 UTC |
