@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-28 17:16:19 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-28 18:01:52 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `niacl_recruitment` | [STATE-WISE LIST OF PROVISIONALLY SHORTLISTED CANDIDATES FOR PRE-EMPLOYMENT MEDICAL EXAMINATION - CONTINGENCY LIST 5](https://www.newindia.co.in/portal/readMore/assets/docs/recruitment/ASSISTANT RECRUITMENT EXERCISE - 2024/STATE-WISE LIST OF PROVISIONALLY SHORTLISTED CANDIDATES (CONTINGENCY LIST 5) FOR PRE-EMPLOYMENT MEDICAL EXAMINATION - ASSISTANT RE 2024.pdf) | - | New | 2026-12-28 18:01:51 UTC |
+| `niacl_recruitment` | [INSTRUCTIONS TO CANDIDATES PROVISIONALLY SHORTLISTED FOR PRE-EMPLOYMENT MEDICAL EXAMINATION - CONTINGENCY LIST 5](https://www.newindia.co.in/portal/readMore/assets/docs/recruitment/ASSISTANT RECRUITMENT EXERCISE - 2024/Instructions to candidates for Pre-Employment Medical Examination (Contingency List 5) - Assistant RE 2024.pdf) | - | New | 2026-12-28 18:01:51 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rims-associate-professor-orthopaedics-recruitment-2026-3094702) | - | New | 2026-12-28 18:01:50 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kpsc-gazetted-probationer-group-a-and-group-b-recruitment-2026-3094700) | - | New | 2026-12-28 17:16:18 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/asbb-internship-position-biodiversity-recruitment-2026-3094698) | - | New | 2026-12-28 17:16:18 UTC |
 | `rojgarresult_latest` | [Madras High Court Various Post Online Form 2027 for 143 Post](https://rojgarresult.com/madras-high-court-various-post-2027/) | - | New | 2026-12-28 16:18:40 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-28 17:16:19 UTC | Showing latest 150 entries._
 | `indgovtjobs_latest` | [NDTBC Delhi](https://www.indgovtjobs.in/2026/12/ndtbc-recruitment.html) | - | New | 2026-12-27 10:35:02 UTC |
 | `indgovtjobs_latest` | [NIT Arunachal Pradesh](https://www.indgovtjobs.in/2026/12/nit-arunachal-pradesh-faculty.html) | - | New | 2026-12-27 10:35:02 UTC |
 | `indgovtjobs_latest` | [NFSU](https://www.indgovtjobs.in/2026/12/nfsu-technical-recruitment.html) | - | New | 2026-12-27 10:35:02 UTC |
-| `indgovtjobs_latest` | [Tata Memorial Centre (TMC)](https://www.indgovtjobs.in/2026/12/tmc-medical-non-medical-posts.html) | - | New | 2026-12-27 10:35:02 UTC |
-| `indgovtjobs_latest` | [NPCIL](https://www.indgovtjobs.in/2026/12/npcil-recruitment.html) | - | New | 2026-12-27 10:35:02 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/apcrda-recruitment-2026-principal-planner-senior-planner-3094409) | - | New | 2026-12-27 09:16:18 UTC |
