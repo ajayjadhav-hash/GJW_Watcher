@@ -1,9 +1,21 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-29 10:39:10 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-29 11:32:48 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cci-consultant-finance-marketing-recruitment-2026-3094876) | - | New | 2026-12-29 11:32:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cci-recruitment-2026-kiln-operator-mill-operator-3094878) | - | New | 2026-12-29 11:32:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cci-consultant-mm-recruitment-2026-3094880) | - | New | 2026-12-29 11:32:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/yisu-registrar-recruitment-2026-3094883) | - | New | 2026-12-29 11:32:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cci-consultant-marketing-recruitment-2026-3094890) | - | New | 2026-12-29 11:32:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-recruitment-2026-project-nurse-and-project-technical-3094888) | - | New | 2026-12-29 11:32:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mssidc-recruitment-2026-trainee-trainer-3094895) | - | New | 2026-12-29 11:32:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jncasr-project-associate-recruitment-2026-3094871) | - | New | 2026-12-29 11:32:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lssssb-matriculation-level-recruitment-2026-3094884) | - | New | 2026-12-29 11:32:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-raipur-project-associate-i-recruitment-2026-apply-online-3063751) | - | New | 2026-12-29 11:32:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/igims-senior-resident-gynecological-oncology-recruitment-2026-3094892) | - | New | 2026-12-29 11:32:46 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rites-recruitment-2026-individual-consultant-and-used-water-expert-3094886) | - | New | 2026-12-29 11:32:46 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/smp-kolkata-commander-dredger-despatch-services-recruitment-2026-3094854) | - | New | 2026-12-29 10:39:09 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dgft-young-professional-recruitment-2026-3094856) | - | New | 2026-12-29 10:39:09 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pjtau-kvk-kampasagar-young-professional-i-recruitment-2026-3094864) | - | New | 2026-12-29 10:39:09 UTC |
@@ -142,15 +154,3 @@ _Last updated: 2026-12-29 10:39:10 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiitdm-kancheepuram-research-intern-recruitment-2026-3094587) | - | New | 2026-12-28 11:26:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/optcl-recruitment-2027-apply-online-for-229-mt-jmt-jmot-and-more-posts-3094584) | - | New | 2026-12-28 11:26:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nsu-recruitment-2026-guest-faculty-3094576) | - | New | 2026-12-28 11:26:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niamt-assistant-professor-on-contract-recruitment-2026-3094578) | - | New | 2026-12-28 11:26:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gujarat-university-recruitment-2026-junior-research-fellow-3094574) | - | New | 2026-12-28 11:26:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/spa-new-delhi-content-developer-recruitment-2026-3094572) | - | New | 2026-12-28 11:26:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nalco-recruitment-2026-deputy-manager-3094589) | - | New | 2026-12-28 11:26:54 UTC |
-| `rojgarresult_latest` | [ISRO URSC Technician B, Driver Admit Card 2026](https://rojgarresult.com/isro-ursc-technician-b-driver-2026/) | - | Updated (2x) | 2026-12-28 11:26:54 UTC |
-| `isro_careers` | [Advt No. URSC:04:2026 dated 24.10.2026 - Download Admit card for Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A Read More](https://www.isro.gov.in/URSCRecruitment13.html) | - | Updated (2x) | 2026-12-28 11:26:54 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/Quotation_6911_05122026_OPSC_OPTEXT-1.pdf) | - | New | 2026-12-28 10:33:24 UTC |
-| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/6914-dt-05.12.2026-supply-of-OS.pdf) | - | New | 2026-12-28 10:33:24 UTC |
-| `nalco_careers` | [2. Results](https://nalcoindia.com/career/ViewResult.aspx?Advt_Id=57) | - | New | 2026-12-28 10:33:23 UTC |
-| `nalco_careers` | [1. Notices & Circulars](https://nalcoindia.com/career/ViewNotice.aspx?Advt_Id=57) | - | New | 2026-12-28 10:33:23 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiest-shibpur-librarian-recruitment-2026-3071176) | - | New | 2026-12-28 10:33:21 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-kalyani-recruitment-2026-project-technical-support-3094551) | - | New | 2026-12-28 10:33:21 UTC |
