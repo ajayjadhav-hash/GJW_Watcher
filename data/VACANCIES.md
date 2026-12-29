@@ -1,9 +1,21 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-29 07:59:01 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-29 08:55:42 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `opsc_odisha` | [notifications_active Notifications NEW View Notifications chevron_right](https://www.opsc.gov.in/Public/OPSC/notifications) | - | Updated (1x) | 2026-12-29 08:55:42 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-jrf-polymer-process-engineering-recruitment-2026-3094822) | - | New | 2026-12-29 08:55:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-junior-research-fellow-jrf-recruitment-2026-3094825) | - | New | 2026-12-29 08:55:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-assistant-admin-recruitment-2026-3094827) | - | New | 2026-12-29 08:55:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rlbcau-recruitment-2026-scientist-3094830) | - | New | 2026-12-29 08:55:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/prsc-recruitment-2026-geospatial-assistant-project-assistant-3094813) | - | New | 2026-12-29 08:55:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-office-korpana-recruitment-2026-revenue-servant-kotwal-3094815) | - | New | 2026-12-29 08:55:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-indore-library-apprentice-trainee-recruitment-2026-3094832) | - | New | 2026-12-29 08:55:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jncasr-research-associate-ra-i-recruitment-2026-3094820) | - | New | 2026-12-29 08:55:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iica-recruitment-2026-mts-project-associate-3094807) | - | New | 2026-12-29 08:55:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cabinet-secretariat-staff-car-driver-ordinary-grade-recruitment-2026-3094805) | - | New | 2026-12-29 08:55:40 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aau-scientific-helper-research-functionary-recruitment-2026-3094803) | - | New | 2026-12-29 08:55:40 UTC |
 | `rojgarresult_latest` | [NALCO Executive Online Form 2027](https://rojgarresult.com/nalco-executive-2027/) | - | New | 2026-12-29 07:59:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-junior-field-lab-helper-soil-science-recruitment-2026-3094776) | - | New | 2026-12-29 07:59:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-ibsd-field-assistant-recruitment-2026-3094792) | - | New | 2026-12-29 07:59:00 UTC |
@@ -142,15 +154,3 @@ _Last updated: 2026-12-29 07:59:01 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/charusat-project-research-personnel-jrf-project-recruitment-2026-3094535) | - | New | 2026-12-28 09:38:31 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-employment-office-arwal-attenders-recruitment-2026-3094531) | - | New | 2026-12-28 09:38:31 UTC |
 | `rojgarresult_latest` | [RRB Railway Group D Recruitment 2027 Online Form](https://rojgarresult.com/rrb-railway-group-d-2027/) | - | Updated (1x) | 2026-12-28 09:38:31 UTC |
-| `rojgarresult_latest` | [UP Kamal Yojna Registration 2026 Form](https://rojgarresult.com/up-cm-kamal-yojana/) | - | Updated (2x) | 2026-12-28 09:38:31 UTC |
-| `icmr_jobs` | [Declaration of Result in respect to call for online applications received against advertisement dated 22.04.2026 under Long Term Fellowships Abroad and Short Term Fellowships Abroad during the year 2026-27](https://www.icmr.gov.in/icmrobject/uploads/Results/1798442086_long_shorttermabroadresult2026-27.pdf) | - | New | 2026-12-28 08:27:06 UTC |
-| `sbi_careers` | [FACULTY & MARKETING EXECUTIVE - LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/28122026_SCO_20_Select+list_Marketing+Executive_Faculty.pdf/45b96d2e-b2da-e2dc-4b51-c80e591c8ff1?t=1798441693499) | - | New | 2026-12-28 08:27:06 UTC |
-| `sci_recruitments` | [Answer keys for Objective Type Test (Multiple Choice Questions) for the post of Junior Court Attendant held on 26.12.2026](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122863.pdf) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gsvm-medical-college-faculty-recruitment-2027-3094514) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/idrbt-recruitment-2026-apply-online-for-10-post-doctoral-fellowship-m-tech-fellowship-3094483) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gmc-jagtial-recruitment-2026-professor-associate-professor-3094488) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/shivraj-college-gadhinglaj-principal-recruitment-2026-3094506) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-lab-assistant-recruitment-2026-3094512) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mh-esis-part-time-specialist-dermatologist-recruitment-2026-3094516) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iia-design-and-analysis-engineer-mechanical-recruitment-2026-3094508) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/latehar-forest-division-recruitment-2026-apply-online-for-3-junior-research-fellow-srf-posts-3094491) | - | New | 2026-12-28 08:27:05 UTC |
