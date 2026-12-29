@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-29 19:37:25 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-29 20:23:13 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sarkariresult_latest` | [Railway RRB Group D CEN 10/2026 Online Form 2027 / Last Date : 03/02/2027](https://www.sarkariresult.com/2027/rrb-group-d-cen-10-2026/) | - | New | 2026-12-29 20:23:11 UTC |
+| `sarkariresult_latest` | [UP Firozabad ECCE Educator Online Form 2026 / Last Date : 01/01/2027](https://www.sarkariresult.com/2026/up-firozabad-ecce-educator-dec26/) | - | New | 2026-12-29 20:23:11 UTC |
+| `sarkariresult_latest` | [UP Special Educator Various District Post Online Form 2026 / Last Date : 01/01/2027](https://www.sarkariresult.com/2026/up-special-educator-sep26/) | - | New | 2026-12-29 20:23:11 UTC |
+| `sarkariresult_latest` | [UP Special Educator Various Districts Post Online Form 2026 / Last Date : 31/12/2026](https://www.sarkariresult.com/2026/up-special-educator-dec26/) | - | New | 2026-12-29 20:23:11 UTC |
+| `sarkariresult_latest` | [Madras High Court Various Post Online Form 2027/Last Date:27/01/2027](https://www.sarkariresult.com/2027/madras-hc-various-post-dec/) | - | New | 2026-12-29 20:23:11 UTC |
+| `sarkariresult_latest` | [IOCL Gujarat Refinery Apprentice Online Form 2027 /Last Date:11/01/2027](https://www.sarkariresult.com/2027/iocl-gujarat-apprentice-dec26/) | - | New | 2026-12-29 20:23:11 UTC |
+| `sarkariresult_latest` | [DGE NCS Young Professional Online Form 2027/ Last Date:25/01/2027](https://www.sarkariresult.com/2027/ncs-young-professional-dec-2027/) | - | New | 2026-12-29 20:23:11 UTC |
+| `sarkariresult_latest` | [CGPSC State Service Exam SSE Online Form 2027/Last Date:02/02/2027](https://www.sarkariresult.com/2027/cgpsc-state-service-exam-sse-06-2026/) | - | New | 2026-12-29 20:23:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcm-bhavnagar-monitoring-evaluation-expert-recruitment-2026-3095039) | - | New | 2026-12-29 19:37:23 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jut-ciie-deputy-chief-executive-officer-dy-ceo-recruitment-2026-3095035) | - | New | 2026-12-29 18:32:47 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kea-motor-vehicle-inspector-recruitment-2026-3095037) | - | New | 2026-12-29 18:32:47 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-29 19:37:25 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-ibsd-field-assistant-recruitment-2026-3094792) | - | New | 2026-12-29 07:59:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcf-recruitment-2026-physician-orthopedic-surgeon-3094780) | - | New | 2026-12-29 07:59:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnpa-sr-manager-legal-recruitment-2026-3094794) | - | New | 2026-12-29 07:59:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnpa-recruitment-2026-hindi-typist-executive-assistant-3094796) | - | New | 2026-12-29 07:59:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-project-technical-support-iii-recruitment-2026-3094798) | - | New | 2026-12-29 07:59:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-senior-research-fellow-jrf-recruitment-2026-3094778) | - | New | 2026-12-29 07:59:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kvasu-animal-keeper-recruitment-2026-3094789) | - | New | 2026-12-29 07:59:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hppa-crid-recruitment-2026-3094774) | - | New | 2026-12-29 07:59:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ism-associate-recruitment-2026-apply-online-3094771) | - | New | 2026-12-29 07:59:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mha-staff-car-driver-grade-i-recruitment-2026-3094782) | - | New | 2026-12-29 07:59:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iimc-graduate-apprentice-recruitment-2026-apply-online-3094786) | - | New | 2026-12-29 07:59:00 UTC |
