@@ -1,9 +1,24 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-29 12:22:56 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-29 13:32:47 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `sbi_careers` | [FINAL RESULT](https://sbi.co.in/webfiles/uploads/files_2627/12/SBIPO-RESULT-2026-27-15-COL-FORMAT.pdf) | - | New | 2026-12-29 13:32:46 UTC |
+| `rojgarresult_latest` | [Railway RRB ALP Assistant Loco Pilot Result 2026](https://rojgarresult.com/railway-rrb-alp-2026/) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nios-recruitment-2026-research-assistant-senior-consultant-3094934) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-programme-officer-unnao-anganwadi-helper-recruitment-2026-3094938) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sofed-recruitment-2026-accountant-assistant-resort-manager-3094946) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-mumbai-research-associate-centre-of-excellence-recruitment-2026-3094954) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-recruitment-2026-sic-technical-supervisor-3094957) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiish-recruitment-2026-speech-language-pathologist-and-audiologist-3094959) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/simdega-district-superintendent-recruitment-2026-3094942) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/thsti-project-manager-product-management-recruitment-2026-3094949) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/thsti-recruitment-2026-project-associate-project-associate-i-3094952) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-delhi-recruitment-2026-project-research-scientist-3094932) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rlda-recruitment-2026-general-manager-3094940) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-project-technical-support-i-recruitment-2026-3094944) | - | New | 2026-12-29 13:32:45 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/angrau-teaching-associate-11-months-recruitment-2026-3094936) | - | New | 2026-12-29 13:32:45 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/062627_AHO_Written_Result.pdf) | - | New | 2026-12-29 12:22:56 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/11/032526_APBS_Recommend_EM_.pdf) | - | New | 2026-12-29 12:22:56 UTC |
 | `sbi_careers` | [LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/SCO_03_BMO-RESULT-5+FORMAT_29122026.pdf/86b04d3a-544d-3b64-3b68-8fea066053ad?t=1798541046790) | - | New | 2026-12-29 12:22:55 UTC |
@@ -139,18 +154,3 @@ _Last updated: 2026-12-29 12:22:56 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mggau-recruitment-2026-professor-reader-3094658) | - | New | 2026-12-28 14:33:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-isri-junior-research-fellow-recruitment-2026-3094664) | - | New | 2026-12-28 14:33:28 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/swsm-up-recruitment-2026-assistant-accountant-3094666) | - | New | 2026-12-28 14:33:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pm-abhim-heoc-recruitment-2026-deo-public-health-consultant-3094660) | - | New | 2026-12-28 14:33:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/collector-office-dahod-recruitment-2026-public-prosecutor-3094668) | - | New | 2026-12-28 14:33:28 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bpbcc-junior-engineer-civil-recruitment-2026-3094662) | - | New | 2026-12-28 14:33:28 UTC |
-| `rojgarresult_latest` | [Rajasthan RVUNL JE Electrical Result 2026 for 2005 Post](https://rojgarresult.com/rvunl-je-ae-ca-2026/) | - | Updated (2x) | 2026-12-28 14:33:28 UTC |
-| `isro_careers` | [Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More](https://www.isro.gov.in/ICRB_Recruitment13.html) | - | Updated (6x) | 2026-12-28 13:34:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nihe-recruitment-2026-junior-research-fellow-technical-assistant-3094630) | - | New | 2026-12-28 13:34:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pdkv-recruitment-2026-zoo-curator-zoo-biologist-3094651) | - | New | 2026-12-28 13:34:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pdpm-iiitdm-jabalpur-junior-research-fellow-jrf-recruitment-2026-3094653) | - | New | 2026-12-28 13:34:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-jammu-junior-research-fellow-jrf-electrical-recruitment-2026-3094638) | - | New | 2026-12-28 13:34:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-thsti-recruitment-2026-research-officer-3094632) | - | New | 2026-12-28 13:34:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nbrc-research-associate-i-recruitment-2026-3094649) | - | New | 2026-12-28 13:34:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bisag-n-young-professional-recruitment-2027-3094615) | - | New | 2026-12-28 13:34:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-magistrate-office-banaskantha-district-recruitment-2026-3094634) | - | New | 2026-12-28 13:34:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-junior-research-fellow-jrf-recruitment-2026-3094636) | - | New | 2026-12-28 13:34:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/banaskantha-district-recruitment-2026-public-prosecutor-3094645) | - | New | 2026-12-28 13:34:42 UTC |
