@@ -1,9 +1,16 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-29 16:14:21 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-29 17:04:39 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-recruitment-2026-junior-executive-3095029) | - | New | 2026-12-29 17:04:38 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmh-it-technical-engineer-recruitment-2026-3095025) | - | New | 2026-12-29 17:04:38 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-project-technical-support-ii-recruitment-2026-3095031) | - | New | 2026-12-29 17:04:38 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kudumbashree-alappuzha-service-provider-recruitment-2026-3095027) | - | New | 2026-12-29 17:04:38 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ilbs-project-technical-support-iii-recruitment-2026-3095023) | - | New | 2026-12-29 17:04:38 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/artppg-state-information-commissioner-recruitment-2026-3095021) | - | New | 2026-12-29 17:04:38 UTC |
+| `kvs_announcements` | [शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में प्रवेश सूचना। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122980.pdf) | - | Updated (1x) | 2026-12-29 17:04:38 UTC |
 | `indgovtjobs_latest` | [High Court of Madras](https://www.indgovtjobs.in/2026/12/high-court-of-madras-recruitment-2027.html) | - | New | 2026-12-29 16:14:19 UTC |
 | `indgovtjobs_latest` | [IIFT](https://www.indgovtjobs.in/2026/12/iift-recruitment-2027.html) | - | New | 2026-12-29 16:14:19 UTC |
 | `indgovtjobs_latest` | [IIT Bombay](https://www.indgovtjobs.in/2026/12/iit-bombay-junior-mechanic-recruitment.html) | - | New | 2026-12-29 16:14:19 UTC |
@@ -112,7 +119,6 @@ _Last updated: 2026-12-29 16:14:21 UTC | Showing latest 150 entries._
 | `sbi_careers` | [DGM (RISK AND OPERATIONAL ANALYTICS)/ DGM (DATA ENGINEERING MODEL APPLICATION DEVELOPMENT AND AI OPS) – INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/SCO_30_INT_SCH_DGM.pdf/55ee1710-c506-821e-85e7-8ae24934b0a6?t=1798532825218) | - | New | 2026-12-29 09:47:09 UTC |
 | `kvs_announcements` | [शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नए प्रवेश संबंधी सूचना। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122986.pdf) | - | New | 2026-12-29 09:47:09 UTC |
 | `kvs_announcements` | [Kendriya Vidyalaya Sangathan – Admission Schedule 2027-28. नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122959.pdf) | - | New | 2026-12-29 09:47:09 UTC |
-| `kvs_announcements` | [शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नए प्रवेश संबंधी सूचना। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122980.pdf) | - | New | 2026-12-29 09:47:09 UTC |
 | `kvs_announcements` | [बाल वाटिका विद्यालयों की सूची। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122956.pdf) | - | New | 2026-12-29 09:47:09 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-recruitment-2026-project-associate-01-project-associate-02-3094834) | - | New | 2026-12-29 09:47:09 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-research-associate-architecture-planning-recruitment-2026-3094836) | - | New | 2026-12-29 09:47:09 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-29 16:14:21 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [UP Special Educator Various Districts Post Online Form 2026](https://rojgarresult.com/up-special-educator-various-districts-post-2026/) | - | New | 2026-12-29 06:37:40 UTC |
 | `rojgarresult_latest` | [UPSSSC Junior Assistant Typing Test Result 2026 Adv No 12/2024](https://rojgarresult.com/upsssc-junior-assistant-2024/) | - | New | 2026-12-29 06:37:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sgpgims-project-technical-support-iii-recruitment-2026-3094733) | - | New | 2026-12-29 06:37:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sgpgims-project-research-scientist-ii-non-medical-recruitment-2026-3094735) | - | New | 2026-12-29 06:37:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-isri-senior-research-fellow-recruitment-2026-walk-in-3094761) | - | New | 2026-12-29 06:37:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-isri-young-professional-ii-recruitment-2026-walk-in-3094764) | - | New | 2026-12-29 06:37:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-guest-faculty-recruitment-2026-apply-offline-3094744) | - | New | 2026-12-29 06:37:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpkv-recruitment-2026-apply-offline-for-2-research-associate-assistant-research-associate-posts-3094737) | - | New | 2026-12-29 06:37:39 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bombay-recruitment-2026-apply-online-for-15-junior-mechanic-junior-lab-assistant-posts-3094747) | - | New | 2026-12-29 06:37:39 UTC |
