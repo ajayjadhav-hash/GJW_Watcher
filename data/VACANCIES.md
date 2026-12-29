@@ -1,9 +1,19 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-29 14:26:22 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-29 15:21:31 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/knu-guest-lecturer-law-recruitment-2026-3094997) | - | New | 2026-12-29 15:21:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmo-ghazipur-recruitment-2026-asha-and-urban-asha-3095007) | - | New | 2026-12-29 15:21:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pudukkottai-forest-department-intern-naturalist-recruitment-2026-3095003) | - | New | 2026-12-29 15:21:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mtr-veterinary-doctor-recruitment-2026-3095001) | - | New | 2026-12-29 15:21:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iiss-young-professional-ii-recruitment-2026-3094999) | - | New | 2026-12-29 15:21:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-institute-post-doctoral-fellow-ipdf-recruitment-2026-3095009) | - | New | 2026-12-29 15:21:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gudm-water-supply-and-sewerage-expert-recruitment-2026-3094995) | - | New | 2026-12-29 15:21:29 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-sbi-young-professional-i-recruitment-2026-3095005) | - | New | 2026-12-29 15:21:29 UTC |
+| `rojgarresult_latest` | [BPSC Bihar Teacher TRE 4 Exam Date 2027 for 33320 Post](https://rojgarresult.com/bpsc-bihar-teacher-tre-4-0-2026/) | - | Updated (1x) | 2026-12-29 15:21:29 UTC |
+| `rojgarresult_latest` | [BPSC AEDO Online Form 2026 for 935 Post](https://rojgarresult.com/bpsc-aedo-2026/) | - | Updated (3x) | 2026-12-29 15:21:29 UTC |
 | `kvs_announcements` | [केन्द्रीय विद्यालय संगठन – प्रवेश समय-सारिणी 2027-28. नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122991.pdf) | - | New | 2026-12-29 14:26:20 UTC |
 | `rojgarresult_latest` | [SBI Probationary Officers PO Result 2026](https://rojgarresult.com/sbi-po-2026/) | - | New | 2026-12-29 14:26:20 UTC |
 | `rojgarresult_latest` | [UPSC CDS I OTA Final Result 2026](https://rojgarresult.com/upsc-cds-result/) | - | New | 2026-12-29 14:26:20 UTC |
@@ -24,7 +34,6 @@ _Last updated: 2026-12-29 14:26:22 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cris-project-officer-official-language-recruitment-2026-3094975) | - | New | 2026-12-29 14:26:20 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cgssb-recruitment-2026-constable-excise-constable-3094965) | - | New | 2026-12-29 14:26:20 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dio-recruitment-2026-program-director-program-executive-3094969) | - | New | 2026-12-29 14:26:20 UTC |
-| `rojgarresult_latest` | [BPSC AEDO Exam Date 2027 for 935 Post](https://rojgarresult.com/bpsc-aedo-2026/) | - | Updated (2x) | 2026-12-29 14:26:20 UTC |
 | `sbi_careers` | [FINAL RESULT](https://sbi.co.in/webfiles/uploads/files_2627/12/SBIPO-RESULT-2026-27-15-COL-FORMAT.pdf) | - | New | 2026-12-29 13:32:46 UTC |
 | `rojgarresult_latest` | [Railway RRB ALP Assistant Loco Pilot Result 2026](https://rojgarresult.com/railway-rrb-alp-2026/) | - | New | 2026-12-29 13:32:45 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nios-recruitment-2026-research-assistant-senior-consultant-3094934) | - | New | 2026-12-29 13:32:45 UTC |
@@ -145,12 +154,3 @@ _Last updated: 2026-12-29 14:26:22 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pbcwwb-accounts-officer-recruitment-2026-3094713) | - | New | 2026-12-29 05:10:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/neepco-recruitment-2026-graduate-apprentice-trade-apprentice-3094723) | - | New | 2026-12-29 05:10:04 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdau-senior-research-fellow-recruitment-2026-3094719) | - | New | 2026-12-29 05:10:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdau-agricultural-assistant-recruitment-2026-3094721) | - | New | 2026-12-29 05:10:04 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cza-deputy-inspector-general-recruitment-2026-3094727) | - | New | 2026-12-29 05:10:04 UTC |
-| `rojgarresult_latest` | [BSF HC Ministerial and ASI Steno 2024 Result 2026](https://rojgarresult.com/bsf-hc-ministerial-and-asi-steno-2024/) | - | New | 2026-12-28 21:06:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-bio-medical-engineer-recruitment-2026-3094710) | - | New | 2026-12-28 19:40:22 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-armed-constable-sdrf-3094704) | - | New | 2026-12-28 18:53:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-3094706) | - | New | 2026-12-28 18:53:14 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-executive-police-3094708) | - | New | 2026-12-28 18:53:14 UTC |
-| `niacl_recruitment` | [STATE-WISE LIST OF PROVISIONALLY SHORTLISTED CANDIDATES FOR PRE-EMPLOYMENT MEDICAL EXAMINATION - CONTINGENCY LIST 5](https://www.newindia.co.in/portal/readMore/assets/docs/recruitment/ASSISTANT RECRUITMENT EXERCISE - 2024/STATE-WISE LIST OF PROVISIONALLY SHORTLISTED CANDIDATES (CONTINGENCY LIST 5) FOR PRE-EMPLOYMENT MEDICAL EXAMINATION - ASSISTANT RE 2024.pdf) | - | New | 2026-12-28 18:01:51 UTC |
-| `niacl_recruitment` | [INSTRUCTIONS TO CANDIDATES PROVISIONALLY SHORTLISTED FOR PRE-EMPLOYMENT MEDICAL EXAMINATION - CONTINGENCY LIST 5](https://www.newindia.co.in/portal/readMore/assets/docs/recruitment/ASSISTANT RECRUITMENT EXERCISE - 2024/Instructions to candidates for Pre-Employment Medical Examination (Contingency List 5) - Assistant RE 2024.pdf) | - | New | 2026-12-28 18:01:51 UTC |
