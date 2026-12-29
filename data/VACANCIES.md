@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-29 20:23:13 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-29 22:25:59 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-chief-operations-manager-com-recruitment-2026-3095041) | - | New | 2026-12-29 22:25:58 UTC |
 | `sarkariresult_latest` | [Railway RRB Group D CEN 10/2026 Online Form 2027 / Last Date : 03/02/2027](https://www.sarkariresult.com/2027/rrb-group-d-cen-10-2026/) | - | New | 2026-12-29 20:23:11 UTC |
 | `sarkariresult_latest` | [UP Firozabad ECCE Educator Online Form 2026 / Last Date : 01/01/2027](https://www.sarkariresult.com/2026/up-firozabad-ecce-educator-dec26/) | - | New | 2026-12-29 20:23:11 UTC |
 | `sarkariresult_latest` | [UP Special Educator Various District Post Online Form 2026 / Last Date : 01/01/2027](https://www.sarkariresult.com/2026/up-special-educator-sep26/) | - | New | 2026-12-29 20:23:11 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-29 20:23:13 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-junior-field-lab-helper-soil-science-recruitment-2026-3094776) | - | New | 2026-12-29 07:59:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-ibsd-field-assistant-recruitment-2026-3094792) | - | New | 2026-12-29 07:59:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcf-recruitment-2026-physician-orthopedic-surgeon-3094780) | - | New | 2026-12-29 07:59:00 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnpa-sr-manager-legal-recruitment-2026-3094794) | - | New | 2026-12-29 07:59:00 UTC |
