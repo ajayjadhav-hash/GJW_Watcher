@@ -1,9 +1,23 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-29 08:55:42 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-29 09:47:10 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/142627_SO_CategoryWise_Breakup.pdf) | - | New | 2026-12-29 09:47:10 UTC |
+| `sbi_careers` | [GM & CHIEF AI OFFICER - LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/29122026_SCO_30_GM_Select+list.pdf/28d7a16c-bd0f-07a1-9bc2-9c3567d64c33?t=1798532863291) | - | New | 2026-12-29 09:47:09 UTC |
+| `sbi_careers` | [DGM (RISK AND OPERATIONAL ANALYTICS)/ DGM (DATA ENGINEERING MODEL APPLICATION DEVELOPMENT AND AI OPS) – INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/SCO_30_INT_SCH_DGM.pdf/55ee1710-c506-821e-85e7-8ae24934b0a6?t=1798532825218) | - | New | 2026-12-29 09:47:09 UTC |
+| `kvs_announcements` | [शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नए प्रवेश संबंधी सूचना। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122986.pdf) | - | New | 2026-12-29 09:47:09 UTC |
+| `kvs_announcements` | [Kendriya Vidyalaya Sangathan – Admission Schedule 2027-28. नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122959.pdf) | - | New | 2026-12-29 09:47:09 UTC |
+| `kvs_announcements` | [केन्द्रीय विद्यालय संगठन – प्रवेश दिशानिर्देश 2027-28.](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122968.pdf) | - | New | 2026-12-29 09:47:09 UTC |
+| `kvs_announcements` | [शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नए प्रवेश संबंधी सूचना। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122980.pdf) | - | New | 2026-12-29 09:47:09 UTC |
+| `kvs_announcements` | [बाल वाटिका विद्यालयों की सूची। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122956.pdf) | - | New | 2026-12-29 09:47:09 UTC |
+| `kvs_announcements` | [शैक्षणिक सत्र 2027–28 हेतु केंद्रीय विद्यालय संगठन के प्रवेश दिशानिर्देशों पर अक्सर पूछे जाने वाले प्रश्न (FAQs)](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122961.pdf) | - | New | 2026-12-29 09:47:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-recruitment-2026-project-associate-01-project-associate-02-3094834) | - | New | 2026-12-29 09:47:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-research-associate-architecture-planning-recruitment-2026-3094836) | - | New | 2026-12-29 09:47:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hvpnl-accountant-recruitment-2026-3094838) | - | New | 2026-12-29 09:47:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ap-mahesh-bank-recruitment-2026-branch-manager-3094840) | - | New | 2026-12-29 09:47:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ap-mahesh-bank-marketing-officer-recruitment-2026-3094842) | - | New | 2026-12-29 09:47:09 UTC |
 | `opsc_odisha` | [notifications_active Notifications NEW View Notifications chevron_right](https://www.opsc.gov.in/Public/OPSC/notifications) | - | Updated (1x) | 2026-12-29 08:55:42 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-jrf-polymer-process-engineering-recruitment-2026-3094822) | - | New | 2026-12-29 08:55:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-junior-research-fellow-jrf-recruitment-2026-3094825) | - | New | 2026-12-29 08:55:40 UTC |
@@ -140,17 +154,3 @@ _Last updated: 2026-12-29 08:55:42 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-ciari-young-professional-ii-recruitment-2026-apply-online-3094549) | - | New | 2026-12-28 10:33:21 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/echs-ayurveda-doctors-recruitment-2026-3094562) | - | New | 2026-12-28 10:33:21 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-sr-project-assistant-research-recruitment-2026-3094523) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-research-associate-ra-research-recruitment-2026-3094525) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-sr-project-engineer-research-recruitment-2026-3094527) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sub-divisional-officer-kalimpong-sadar-accredited-recruitment-2026-3094537) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-children-disabled-and-senior-citizens-welfare-recruitment-2026-3094519) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rca-young-professional-i-yp-i-recruitment-2026-3094545) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-nirwoh-project-research-scientist-ii-medical-recruitment-2026-3094521) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jntbgri-recruitment-2026-technical-assistant-research-associate-3094543) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iia-design-and-analysis-engineer-electronics-recruitment-2026-3094529) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bilaspur-recruitment-2026-deo-laboratory-technician-3094539) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-and-sessions-judge-gurugram-recruitment-2026-peon-additional-3094541) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/charusat-recruitment-2026-project-associates-3094533) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/charusat-project-research-personnel-jrf-project-recruitment-2026-3094535) | - | New | 2026-12-28 09:38:31 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-employment-office-arwal-attenders-recruitment-2026-3094531) | - | New | 2026-12-28 09:38:31 UTC |
-| `rojgarresult_latest` | [RRB Railway Group D Recruitment 2027 Online Form](https://rojgarresult.com/rrb-railway-group-d-2027/) | - | Updated (1x) | 2026-12-28 09:38:31 UTC |
