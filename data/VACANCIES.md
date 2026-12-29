@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-29 17:51:13 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-29 18:32:49 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jut-ciie-deputy-chief-executive-officer-dy-ceo-recruitment-2026-3095035) | - | New | 2026-12-29 18:32:47 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kea-motor-vehicle-inspector-recruitment-2026-3095037) | - | New | 2026-12-29 18:32:47 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kvk-kumher-technology-agent-recruitment-2026-3095033) | - | New | 2026-12-29 17:51:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-recruitment-2026-junior-executive-3095029) | - | New | 2026-12-29 17:04:38 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmh-it-technical-engineer-recruitment-2026-3095025) | - | New | 2026-12-29 17:04:38 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2026-12-29 17:51:13 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mha-staff-car-driver-grade-i-recruitment-2026-3094782) | - | New | 2026-12-29 07:59:00 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iimc-graduate-apprentice-recruitment-2026-apply-online-3094786) | - | New | 2026-12-29 07:59:00 UTC |
 | `rojgarresult_latest` | [UP Madhyamic Special Educator Online Form 2027](https://rojgarresult.com/up-madhyamic-special-educator-2027/) | - | New | 2026-12-29 06:37:40 UTC |
-| `rojgarresult_latest` | [UP Special Educator Various Districts Post Online Form 2026](https://rojgarresult.com/up-special-educator-various-districts-post-2026/) | - | New | 2026-12-29 06:37:40 UTC |
-| `rojgarresult_latest` | [UPSSSC Junior Assistant Typing Test Result 2026 Adv No 12/2024](https://rojgarresult.com/upsssc-junior-assistant-2024/) | - | New | 2026-12-29 06:37:40 UTC |
