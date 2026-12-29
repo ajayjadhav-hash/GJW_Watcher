@@ -1,9 +1,22 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-29 06:37:41 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-29 07:59:01 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [NALCO Executive Online Form 2027](https://rojgarresult.com/nalco-executive-2027/) | - | New | 2026-12-29 07:59:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pau-junior-field-lab-helper-soil-science-recruitment-2026-3094776) | - | New | 2026-12-29 07:59:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-ibsd-field-assistant-recruitment-2026-3094792) | - | New | 2026-12-29 07:59:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcf-recruitment-2026-physician-orthopedic-surgeon-3094780) | - | New | 2026-12-29 07:59:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnpa-sr-manager-legal-recruitment-2026-3094794) | - | New | 2026-12-29 07:59:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jnpa-recruitment-2026-hindi-typist-executive-assistant-3094796) | - | New | 2026-12-29 07:59:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/actrec-project-technical-support-iii-recruitment-2026-3094798) | - | New | 2026-12-29 07:59:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-indore-senior-research-fellow-jrf-recruitment-2026-3094778) | - | New | 2026-12-29 07:59:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kvasu-animal-keeper-recruitment-2026-3094789) | - | New | 2026-12-29 07:59:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hppa-crid-recruitment-2026-3094774) | - | New | 2026-12-29 07:59:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ism-associate-recruitment-2026-apply-online-3094771) | - | New | 2026-12-29 07:59:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mha-staff-car-driver-grade-i-recruitment-2026-3094782) | - | New | 2026-12-29 07:59:00 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iimc-graduate-apprentice-recruitment-2026-apply-online-3094786) | - | New | 2026-12-29 07:59:00 UTC |
 | `rojgarresult_latest` | [UP Madhyamic Special Educator Online Form 2027](https://rojgarresult.com/up-madhyamic-special-educator-2027/) | - | New | 2026-12-29 06:37:40 UTC |
 | `rojgarresult_latest` | [UP Special Educator Various Districts Post Online Form 2026](https://rojgarresult.com/up-special-educator-various-districts-post-2026/) | - | New | 2026-12-29 06:37:40 UTC |
 | `rojgarresult_latest` | [UPSSSC Junior Assistant Typing Test Result 2026 Adv No 12/2024](https://rojgarresult.com/upsssc-junior-assistant-2024/) | - | New | 2026-12-29 06:37:40 UTC |
@@ -141,16 +154,3 @@ _Last updated: 2026-12-29 06:37:41 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mh-esis-part-time-specialist-dermatologist-recruitment-2026-3094516) | - | New | 2026-12-28 08:27:05 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iia-design-and-analysis-engineer-mechanical-recruitment-2026-3094508) | - | New | 2026-12-28 08:27:05 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/latehar-forest-division-recruitment-2026-apply-online-for-3-junior-research-fellow-srf-posts-3094491) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ignca-consultant-senior-engineer-recruitment-2026-3094485) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ndtbc-recruitment-2026-chest-physician-statistician-3094501) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ndma-assistant-advisor-recruitment-2026-apply-offline-3094503) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-bhilai-recruitment-2026-junior-research-fellow-research-associate-3094510) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/drda-saran-computer-operator-recruitment-2026-apply-offline-3094497) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kurnool-district-recruitment-2026-apply-offline-for-45-anganwadi-helper-anganwadi-worker-posts-3094493) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiits-visiting-faculty-recruitment-2026-3094495) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aps-bathinda-recruitment-2026-apply-offline-for-udc-ldc-and-more-posts-3094499) | - | New | 2026-12-28 08:27:05 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mahabubabad-district-recruitment-2026-apply-offline-for-8-typist-junior-assistant-and-more-posts-3094478) | - | New | 2026-12-28 06:56:21 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iocl-gujarat-refinery-apprentice-recruitment-2027-3094459) | - | New | 2026-12-28 06:56:21 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/becil-recruitment-2026-mts-medical-lab-technician-3094465) | - | New | 2026-12-28 06:56:21 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pr-ccit-delhi-stenographer-grade-i-recruitment-2026-3094475) | - | New | 2026-12-28 06:56:21 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-consultant-recruitment-2026-apply-online-3094480) | - | New | 2026-12-28 06:56:21 UTC |
