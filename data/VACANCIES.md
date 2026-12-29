@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-28 21:06:55 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-29 05:10:05 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pbcwwb-accounts-officer-recruitment-2026-3094713) | - | New | 2026-12-29 05:10:04 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/neepco-recruitment-2026-graduate-apprentice-trade-apprentice-3094723) | - | New | 2026-12-29 05:10:04 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdau-senior-research-fellow-recruitment-2026-3094719) | - | New | 2026-12-29 05:10:04 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sdau-agricultural-assistant-recruitment-2026-3094721) | - | New | 2026-12-29 05:10:04 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cza-deputy-inspector-general-recruitment-2026-3094727) | - | New | 2026-12-29 05:10:04 UTC |
 | `rojgarresult_latest` | [BSF HC Ministerial and ASI Steno 2024 Result 2026](https://rojgarresult.com/bsf-hc-ministerial-and-asi-steno-2024/) | - | New | 2026-12-28 21:06:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-nagpur-bio-medical-engineer-recruitment-2026-3094710) | - | New | 2026-12-28 19:40:22 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-armed-constable-sdrf-3094704) | - | New | 2026-12-28 18:53:14 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-28 21:06:55 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-crri-young-professional-i-yp-i-recruitment-2026-3094427) | - | New | 2026-12-28 02:47:13 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-tirupati-junior-research-fellow-jrf-recruitment-2026-3094425) | - | New | 2026-12-27 21:32:52 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/fr-agnel-college-of-arts-commerce-lower-divisional-recruitment-2026-3094421) | - | New | 2026-12-27 19:47:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/punjab-and-haryana-high-court-additional-district-recruitment-2026-3094423) | - | New | 2026-12-27 19:47:18 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/qiscet-recruitment-2026-professor-associate-professor-3094419) | - | New | 2026-12-27 15:19:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-and-sessions-judge-ludhiana-process-server-recruitment-2026-3094415) | - | New | 2026-12-27 14:45:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ludhiana-district-court-recruitment-2026-peon-process-server-3094417) | - | New | 2026-12-27 14:45:06 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-research-recruitment-2026-3094413) | - | New | 2026-12-27 13:25:07 UTC |
