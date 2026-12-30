@@ -1,9 +1,22 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-30 05:30:12 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-30 06:23:53 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [CGPSC State Service Exam SSE Online Form 2027 for 143 Post](https://rojgarresult.com/cgpsc-state-service-exam-sse-2027/) | - | New | 2026-12-30 06:23:52 UTC |
+| `rojgarresult_latest` | [DGE NCS Young Professional Online Form 2027 for 140 Post](https://rojgarresult.com/dge-ncs-young-professional-2027/) | - | New | 2026-12-30 06:23:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aps-prayagraj-teaching-and-non-teaching-recruitment-2026-27-3095087) | - | New | 2026-12-30 06:23:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-social-welfare-office-theni-recruitment-2026-gender-3095086) | - | New | 2026-12-30 06:23:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-collector-theni-recruitment-2026-gender-specialist-3095089) | - | New | 2026-12-30 06:23:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-jodhpur-project-research-scientist-i-medical-recruitment-2026-3095081) | - | New | 2026-12-30 06:23:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-assistant-professor-recruitment-2027-3095073) | - | New | 2026-12-30 06:23:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-project-research-scientist-i-medical-recruitment-2026-3095075) | - | New | 2026-12-30 06:23:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-cftri-project-associate-i-pat-i-recruitment-2026-3095077) | - | New | 2026-12-30 06:23:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/goa-university-research-assistant-recruitment-2026-3095091) | - | New | 2026-12-30 06:23:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cci-recruitment-2026-consultant-3095070) | - | New | 2026-12-30 06:23:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-delhi-recruitment-2027-assistant-professor-grade-i-ii-3095083) | - | New | 2026-12-30 06:23:52 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/southern-railway-recruitment-2026-senior-resident-3095068) | - | New | 2026-12-30 06:23:52 UTC |
 | `cdac_careers` | [Report the Problem](https://www.cdac.in/inc_files/application_warning.aspx) | - | New | 2026-12-30 05:30:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pstcl-recruitment-2026-27-apply-online-for-637-assa-je-and-ldc-posts-3095066) | - | New | 2026-12-30 05:30:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-pdkv-recruitment-2026-laboratory-attendant-beldar-3095057) | - | New | 2026-12-30 05:30:11 UTC |
@@ -141,16 +154,3 @@ _Last updated: 2026-12-30 05:30:12 UTC | Showing latest 150 entries._
 | `sbi_careers` | [GM & CHIEF AI OFFICER - LIST OF CANDIDATES PROVISIONALLY SELECTED](https://sbi.co.in/documents/77530/57941334/29122026_SCO_30_GM_Select+list.pdf/28d7a16c-bd0f-07a1-9bc2-9c3567d64c33?t=1798532863291) | - | New | 2026-12-29 09:47:09 UTC |
 | `sbi_careers` | [DGM (RISK AND OPERATIONAL ANALYTICS)/ DGM (DATA ENGINEERING MODEL APPLICATION DEVELOPMENT AND AI OPS) – INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/SCO_30_INT_SCH_DGM.pdf/55ee1710-c506-821e-85e7-8ae24934b0a6?t=1798532825218) | - | New | 2026-12-29 09:47:09 UTC |
 | `kvs_announcements` | [शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नए प्रवेश संबंधी सूचना। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122986.pdf) | - | New | 2026-12-29 09:47:09 UTC |
-| `kvs_announcements` | [Kendriya Vidyalaya Sangathan – Admission Schedule 2027-28. नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122959.pdf) | - | New | 2026-12-29 09:47:09 UTC |
-| `kvs_announcements` | [बाल वाटिका विद्यालयों की सूची। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122956.pdf) | - | New | 2026-12-29 09:47:09 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-recruitment-2026-project-associate-01-project-associate-02-3094834) | - | New | 2026-12-29 09:47:09 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-research-associate-architecture-planning-recruitment-2026-3094836) | - | New | 2026-12-29 09:47:09 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hvpnl-accountant-recruitment-2026-3094838) | - | New | 2026-12-29 09:47:09 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ap-mahesh-bank-recruitment-2026-branch-manager-3094840) | - | New | 2026-12-29 09:47:09 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ap-mahesh-bank-marketing-officer-recruitment-2026-3094842) | - | New | 2026-12-29 09:47:09 UTC |
-| `opsc_odisha` | [notifications_active Notifications NEW View Notifications chevron_right](https://www.opsc.gov.in/Public/OPSC/notifications) | - | Updated (1x) | 2026-12-29 08:55:42 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-jrf-polymer-process-engineering-recruitment-2026-3094822) | - | New | 2026-12-29 08:55:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-junior-research-fellow-jrf-recruitment-2026-3094825) | - | New | 2026-12-29 08:55:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-assistant-admin-recruitment-2026-3094827) | - | New | 2026-12-29 08:55:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rlbcau-recruitment-2026-scientist-3094830) | - | New | 2026-12-29 08:55:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/prsc-recruitment-2026-geospatial-assistant-project-assistant-3094813) | - | New | 2026-12-29 08:55:40 UTC |
