@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-30 17:18:20 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-30 18:02:45 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhidcl-recruitment-2026-senior-expert-and-expert-3095422) | - | New | 2026-12-30 18:02:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lucknow-university-research-assistant-ra-recruitment-2026-3095408) | - | New | 2026-12-30 17:18:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-assistant-registrar-recruitment-2026-3095406) | - | New | 2026-12-30 17:18:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-recruitment-2026-assistant-engineer-3095414) | - | New | 2026-12-30 17:18:19 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-30 17:18:20 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-guwahati-assistant-project-engineer-civil-recruitment-2026-3095169) | - | New | 2026-12-30 08:40:43 UTC |
 | `rojgarresult_latest` | [MP NHM Staff Nurse Admit Card 2026 for 301 Post](https://rojgarresult.com/mp-nhm-staff-nurse-2026/) | - | New | 2026-12-30 07:43:20 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmoh-murshidabad-recruitment-2026-apply-online-for-131-pharmacist-medical-officer-and-more-posts-3095111) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-recruitment-2026-project-associate-01-project-associate-02-3095127) | - | New | 2026-12-30 07:43:20 UTC |
