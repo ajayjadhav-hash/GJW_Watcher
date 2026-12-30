@@ -1,9 +1,21 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-30 11:54:06 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-30 12:38:05 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hcsl-chief-executive-officer-recruitment-2026-3095292) | - | New | 2026-12-30 12:38:02 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-rishikesh-recruitment-2026-tutor-demonstrator-3095294) | - | New | 2026-12-30 12:38:02 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mtu-vice-chancellor-recruitment-2026-3095307) | - | New | 2026-12-30 12:38:02 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/manit-junior-research-fellow-recruitment-2026-apply-online-3074999) | - | New | 2026-12-30 12:38:02 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hppwd-multi-task-worker-lok-nirman-recruitment-2026-3095288) | - | New | 2026-12-30 12:38:02 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-gandhinagar-project-associate-i-recruitment-2026-3095290) | - | New | 2026-12-30 12:38:02 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/svnit-recruitment-2026-apply-online-for-6-junior-research-fellow-research-associate-and-more-posts-3095298) | - | New | 2026-12-30 12:38:02 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/npc-recruitment-2026-senior-consultant-3095309) | - | New | 2026-12-30 12:38:02 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icfre-rfri-recruitment-2026-walkin-for-3-project-assistant-junior-project-fellow-posts-3095296) | - | New | 2026-12-30 12:38:02 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cris-project-officer-recruitment-2026-3095303) | - | New | 2026-12-30 12:38:02 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cda-guwahati-manager-cum-cashier-of-wet-canteen-recruitment-2026-3095300) | - | New | 2026-12-30 12:38:02 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dsssb-advt-07-2026-recruitment-2026-3095305) | - | New | 2026-12-30 12:38:02 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-programme-officer-shamli-recruitment-2026-anganwadi-helper-3095273) | - | New | 2026-12-30 11:54:05 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/up-anganwadi-barabanki-anganwadi-sahayika-recruitment-2026-3095275) | - | New | 2026-12-30 11:54:05 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-project-assistants-recruitment-2026-3095279) | - | New | 2026-12-30 11:54:05 UTC |
@@ -142,15 +154,3 @@ _Last updated: 2026-12-30 11:54:06 UTC | Showing latest 150 entries._
 | `indgovtjobs_latest` | [NALCO](https://www.indgovtjobs.in/2026/12/nalco-executive-recruitment.html) | - | New | 2026-12-29 16:14:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-kota-medical-officer-on-contract-recruitment-2026-3095017) | - | New | 2026-12-29 16:14:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-technical-support-and-dietician-3095015) | - | New | 2026-12-29 16:14:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nagaland-university-project-associate-i-pa-i-recruitment-2026-3095019) | - | New | 2026-12-29 16:14:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sjhifm-recruitment-2026-interns-research-assistant-3095011) | - | New | 2026-12-29 16:14:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sjhifm-district-field-associates-recruitment-2026-3095013) | - | New | 2026-12-29 16:14:19 UTC |
-| `indgovtjobs_latest` | [Oriental Insurance (OICL)](https://www.indgovtjobs.in/2026/12/oriental-insurance-ao-recruitment.html) | - | Updated (1x) | 2026-12-29 16:14:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/knu-guest-lecturer-law-recruitment-2026-3094997) | - | New | 2026-12-29 15:21:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmo-ghazipur-recruitment-2026-asha-and-urban-asha-3095007) | - | New | 2026-12-29 15:21:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pudukkottai-forest-department-intern-naturalist-recruitment-2026-3095003) | - | New | 2026-12-29 15:21:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mtr-veterinary-doctor-recruitment-2026-3095001) | - | New | 2026-12-29 15:21:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iiss-young-professional-ii-recruitment-2026-3094999) | - | New | 2026-12-29 15:21:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-institute-post-doctoral-fellow-ipdf-recruitment-2026-3095009) | - | New | 2026-12-29 15:21:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gudm-water-supply-and-sewerage-expert-recruitment-2026-3094995) | - | New | 2026-12-29 15:21:29 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-sbi-young-professional-i-recruitment-2026-3095005) | - | New | 2026-12-29 15:21:29 UTC |
