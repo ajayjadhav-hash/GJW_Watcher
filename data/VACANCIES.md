@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-30 08:40:44 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-30 09:33:10 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhfws-recruitment-2026-peer-supporter-3095184) | - | New | 2026-12-30 09:33:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bharathiar-university-project-assistant-microbial-recruitment-2026-3095182) | - | New | 2026-12-30 09:33:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ohpc-medical-officer-recruitment-2026-3095176) | - | New | 2026-12-30 09:33:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mcd-glmh-recruitment-2026-senior-resident-3095178) | - | New | 2026-12-30 09:33:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-and-child-development-department-durg-recruitment-2026-cook-3095180) | - | New | 2026-12-30 09:33:09 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chf-cau-medical-officer-recruitment-2026-3095186) | - | New | 2026-12-30 09:33:09 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kharagpur-research-associate-recruitment-2026-apply-online-3095141) | - | New | 2026-12-30 08:40:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-cgcri-project-associate-i-pat-i-recruitment-2026-3095157) | - | New | 2026-12-30 08:40:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-consultant-recruitment-2026-apply-online-3095148) | - | New | 2026-12-30 08:40:43 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-30 08:40:44 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-haridwar-recruitment-2026-walkin-for-140-professor-assistant-professor-and-more-posts-3094909) | - | New | 2026-12-29 12:22:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/smtr-nature-conservation-practitioner-intern-recruitment-2026-3094902) | - | New | 2026-12-29 12:22:54 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-ranipet-support-person-recruitment-2026-apply-offline-for-20-posts-3094907) | - | New | 2026-12-29 12:22:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dcpu-tiruchirappalli-support-person-recruitment-2026-apply-offline-3094921) | - | New | 2026-12-29 12:22:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esis-hospital-thane-recruitment-2026-walkin-for-11-medical-officer-physician-and-more-posts-3094911) | - | New | 2026-12-29 12:22:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tmc-senior-resident-recruitment-2026-walkin-3094913) | - | New | 2026-12-29 12:22:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpkv-recruitment-2026-lab-field-assistant-young-professional-3094918) | - | New | 2026-12-29 12:22:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gtu-ipr-chair-recruitment-2026-apply-offline-3094905) | - | New | 2026-12-29 12:22:54 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-goa-recruitment-2026-junior-research-fellow-project-associate-3094898) | - | New | 2026-12-29 12:22:54 UTC |
