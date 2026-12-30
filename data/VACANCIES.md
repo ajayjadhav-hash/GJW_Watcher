@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-30 00:19:44 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-30 04:28:10 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-senior-section-officer-recruitment-2026-3095051) | - | New | 2026-12-30 04:28:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-project-research-scientist-i-medical-recruitment-2026-3095047) | - | New | 2026-12-30 00:19:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nainital-bank-hr-advisor-on-contract-recruitment-2026-3095043) | - | New | 2026-12-30 00:19:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nainital-bank-advisor-stc-on-contract-recruitment-2026-3095045) | - | New | 2026-12-30 00:19:43 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-30 00:19:44 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jncasr-research-associate-ra-i-recruitment-2026-3094820) | - | New | 2026-12-29 08:55:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iica-recruitment-2026-mts-project-associate-3094807) | - | New | 2026-12-29 08:55:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cabinet-secretariat-staff-car-driver-ordinary-grade-recruitment-2026-3094805) | - | New | 2026-12-29 08:55:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aau-scientific-helper-research-functionary-recruitment-2026-3094803) | - | New | 2026-12-29 08:55:40 UTC |
