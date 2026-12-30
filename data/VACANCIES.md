@@ -1,9 +1,24 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-30 13:43:31 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-30 14:38:43 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `opsc_odisha` | [link Download Admission Certificate](https://tinyurl.com/OCSPRE23) | - | New | 2026-12-30 14:38:43 UTC |
+| `opsc_odisha` | [id_card Admission Certificate NEW Download Your Admission Certificate chevron_right](https://www.opsc.gov.in/Public/OPSC/admission_certificate) | - | Updated (1x) | 2026-12-30 14:38:43 UTC |
+| `rojgarresult_latest` | [UKPSC Junior Engineer Online Form 2027 for 289 Post](https://rojgarresult.com/ukpsc-junior-engineer-2027/) | - | New | 2026-12-30 14:38:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kgmu-recruitment-2026-senior-resident-un-registered-3095338) | - | New | 2026-12-30 14:38:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pgich-recruitment-2026-chief-nursing-officer-nursing-superintendent-3095340) | - | New | 2026-12-30 14:38:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/idemi-recruitment-2026-fitter-carpenter-electrician-3095356) | - | New | 2026-12-30 14:38:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gbu-junior-research-fellow-jrf-recruitment-2026-3095342) | - | New | 2026-12-30 14:38:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/niper-ahmedabad-research-associate-ra-iii-recruitment-2026-3095348) | - | New | 2026-12-30 14:38:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-rmlims-project-research-scientist-iii-non-medical-recruitment-2026-3095336) | - | New | 2026-12-30 14:38:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-network-administrator-recruitment-2026-3095344) | - | New | 2026-12-30 14:38:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/neramac-field-executive-recruitment-2026-3095346) | - | New | 2026-12-30 14:38:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aphc-examiner-recruitment-2026-3095350) | - | New | 2026-12-30 14:38:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aphc-recruitment-2026-copyist-3095352) | - | New | 2026-12-30 14:38:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aphc-driver-light-vehicle-recruitment-2026-3095354) | - | New | 2026-12-30 14:38:41 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ap-high-court-typist-recruitment-2026-3095358) | - | New | 2026-12-30 14:38:41 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/052627_AFO_Recommendation_Notice.pdf) | - | New | 2026-12-30 13:43:31 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/062627_AHO_Recommendation_Notice.pdf) | - | New | 2026-12-30 13:43:31 UTC |
 | `opsc_odisha` | [assignment Results NEW View examination results chevron_right](https://www.opsc.gov.in/Public/OPSC/results) | - | Updated (1x) | 2026-12-30 13:43:31 UTC |
@@ -139,18 +154,3 @@ _Last updated: 2026-12-30 13:43:31 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-chandigarh-medical-officer-mch-under-nhm-recruitment-2026-3095055) | - | New | 2026-12-30 05:30:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rrc-ser-apprentice-recruitment-2027-3095059) | - | New | 2026-12-30 05:30:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-senior-section-officer-recruitment-2026-3095051) | - | New | 2026-12-30 04:28:08 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-project-research-scientist-i-medical-recruitment-2026-3095047) | - | New | 2026-12-30 00:19:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nainital-bank-hr-advisor-on-contract-recruitment-2026-3095043) | - | New | 2026-12-30 00:19:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nainital-bank-advisor-stc-on-contract-recruitment-2026-3095045) | - | New | 2026-12-30 00:19:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nainital-bank-advisor-it-on-contract-recruitment-2026-3095049) | - | New | 2026-12-30 00:19:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-chief-operations-manager-com-recruitment-2026-3095041) | - | New | 2026-12-29 22:25:58 UTC |
-| `sarkariresult_latest` | [Railway RRB Group D CEN 10/2026 Online Form 2027 / Last Date : 03/02/2027](https://www.sarkariresult.com/2027/rrb-group-d-cen-10-2026/) | - | New | 2026-12-29 20:23:11 UTC |
-| `sarkariresult_latest` | [UP Firozabad ECCE Educator Online Form 2026 / Last Date : 01/01/2027](https://www.sarkariresult.com/2026/up-firozabad-ecce-educator-dec26/) | - | New | 2026-12-29 20:23:11 UTC |
-| `sarkariresult_latest` | [UP Special Educator Various District Post Online Form 2026 / Last Date : 01/01/2027](https://www.sarkariresult.com/2026/up-special-educator-sep26/) | - | New | 2026-12-29 20:23:11 UTC |
-| `sarkariresult_latest` | [UP Special Educator Various Districts Post Online Form 2026 / Last Date : 31/12/2026](https://www.sarkariresult.com/2026/up-special-educator-dec26/) | - | New | 2026-12-29 20:23:11 UTC |
-| `sarkariresult_latest` | [Madras High Court Various Post Online Form 2027/Last Date:27/01/2027](https://www.sarkariresult.com/2027/madras-hc-various-post-dec/) | - | New | 2026-12-29 20:23:11 UTC |
-| `sarkariresult_latest` | [IOCL Gujarat Refinery Apprentice Online Form 2027 /Last Date:11/01/2027](https://www.sarkariresult.com/2027/iocl-gujarat-apprentice-dec26/) | - | New | 2026-12-29 20:23:11 UTC |
-| `sarkariresult_latest` | [DGE NCS Young Professional Online Form 2027/ Last Date:25/01/2027](https://www.sarkariresult.com/2027/ncs-young-professional-dec-2027/) | - | New | 2026-12-29 20:23:11 UTC |
-| `sarkariresult_latest` | [CGPSC State Service Exam SSE Online Form 2027/Last Date:02/02/2027](https://www.sarkariresult.com/2027/cgpsc-state-service-exam-sse-06-2026/) | - | New | 2026-12-29 20:23:11 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rcm-bhavnagar-monitoring-evaluation-expert-recruitment-2026-3095039) | - | New | 2026-12-29 19:37:23 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jut-ciie-deputy-chief-executive-officer-dy-ceo-recruitment-2026-3095035) | - | New | 2026-12-29 18:32:47 UTC |
