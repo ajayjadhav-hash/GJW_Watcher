@@ -1,9 +1,14 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-30 04:28:10 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-30 05:30:12 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `cdac_careers` | [Report the Problem](https://www.cdac.in/inc_files/application_warning.aspx) | - | New | 2026-12-30 05:30:12 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/pstcl-recruitment-2026-27-apply-online-for-637-assa-je-and-ldc-posts-3095066) | - | New | 2026-12-30 05:30:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dr-pdkv-recruitment-2026-laboratory-attendant-beldar-3095057) | - | New | 2026-12-30 05:30:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhm-chandigarh-medical-officer-mch-under-nhm-recruitment-2026-3095055) | - | New | 2026-12-30 05:30:11 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rrc-ser-apprentice-recruitment-2027-3095059) | - | New | 2026-12-30 05:30:11 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krcl-senior-section-officer-recruitment-2026-3095051) | - | New | 2026-12-30 04:28:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-new-delhi-project-research-scientist-i-medical-recruitment-2026-3095047) | - | New | 2026-12-30 00:19:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nainital-bank-hr-advisor-on-contract-recruitment-2026-3095043) | - | New | 2026-12-30 00:19:43 UTC |
@@ -149,8 +154,3 @@ _Last updated: 2026-12-30 04:28:10 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-project-assistant-admin-recruitment-2026-3094827) | - | New | 2026-12-29 08:55:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rlbcau-recruitment-2026-scientist-3094830) | - | New | 2026-12-29 08:55:40 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/prsc-recruitment-2026-geospatial-assistant-project-assistant-3094813) | - | New | 2026-12-29 08:55:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tahsildar-office-korpana-recruitment-2026-revenue-servant-kotwal-3094815) | - | New | 2026-12-29 08:55:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iim-indore-library-apprentice-trainee-recruitment-2026-3094832) | - | New | 2026-12-29 08:55:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/jncasr-research-associate-ra-i-recruitment-2026-3094820) | - | New | 2026-12-29 08:55:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iica-recruitment-2026-mts-project-associate-3094807) | - | New | 2026-12-29 08:55:40 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cabinet-secretariat-staff-car-driver-ordinary-grade-recruitment-2026-3094805) | - | New | 2026-12-29 08:55:40 UTC |
