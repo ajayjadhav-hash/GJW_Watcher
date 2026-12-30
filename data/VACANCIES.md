@@ -1,9 +1,13 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-30 18:02:45 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-30 23:34:11 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/raiganj-university-junior-research-fellow-jrf-recruitment-2026-3095424) | - | New | 2026-12-30 23:34:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-assistant-director-gramodyog-handloom-recruitment-2026-3095430) | - | New | 2026-12-30 23:34:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iav-accountant-recruitment-2026-3095426) | - | New | 2026-12-30 23:34:08 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/tripura-ica-young-professional-recruitment-2026-3095428) | - | New | 2026-12-30 23:34:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nhidcl-recruitment-2026-senior-expert-and-expert-3095422) | - | New | 2026-12-30 18:02:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lucknow-university-research-assistant-ra-recruitment-2026-3095408) | - | New | 2026-12-30 17:18:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-assistant-registrar-recruitment-2026-3095406) | - | New | 2026-12-30 17:18:19 UTC |
@@ -150,7 +154,3 @@ _Last updated: 2026-12-30 18:02:45 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mac-du-technical-assistant-media-lab-recruitment-2026-3095144) | - | New | 2026-12-30 08:40:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vmmc-safdarjung-hospital-project-technical-staff-1-recruitment-2026-walkin-3095159) | - | New | 2026-12-30 08:40:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-and-child-development-department-durg-data-recruitment-2026-3095137) | - | New | 2026-12-30 08:40:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/chief-medical-and-health-officer-korea-recruitment-2026-gynaecologist-3095165) | - | New | 2026-12-30 08:40:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-guwahati-assistant-project-engineer-civil-recruitment-2026-3095169) | - | New | 2026-12-30 08:40:43 UTC |
-| `rojgarresult_latest` | [MP NHM Staff Nurse Admit Card 2026 for 301 Post](https://rojgarresult.com/mp-nhm-staff-nurse-2026/) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmoh-murshidabad-recruitment-2026-apply-online-for-131-pharmacist-medical-officer-and-more-posts-3095111) | - | New | 2026-12-30 07:43:20 UTC |
