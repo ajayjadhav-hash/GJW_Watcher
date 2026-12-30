@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-30 11:12:29 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-30 11:54:06 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-programme-officer-shamli-recruitment-2026-anganwadi-helper-3095273) | - | New | 2026-12-30 11:54:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/up-anganwadi-barabanki-anganwadi-sahayika-recruitment-2026-3095275) | - | New | 2026-12-30 11:54:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/uoh-project-assistants-recruitment-2026-3095279) | - | New | 2026-12-30 11:54:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiit-hyderabad-assistant-manager-student-residences-recruitment-2026-3095281) | - | New | 2026-12-30 11:54:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiith-senior-executive-student-residences-recruitment-2026-3095283) | - | New | 2026-12-30 11:54:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpa-chief-engineer-hod-recruitment-2026-3095285) | - | New | 2026-12-30 11:54:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-raipur-faculty-recruitment-2026-apply-online-for-73-professor-associate-professor-and-more-posts-3095269) | - | New | 2026-12-30 11:54:05 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-imtech-project-research-scientist-ii-recruitment-2026-apply-online-3095277) | - | New | 2026-12-30 11:54:05 UTC |
 | `indgovtjobs_latest` | [PSTCL](https://www.indgovtjobs.in/2026/12/pstcl-various-posts-recruitment.html) | - | New | 2026-12-30 11:12:28 UTC |
 | `indgovtjobs_latest` | [Bank of Baroda](https://www.indgovtjobs.in/2026/12/bank-of-baroda-deputy-chief-officer.html) | - | New | 2026-12-30 11:12:28 UTC |
 | `indgovtjobs_latest` | [Bank of Baroda](https://www.indgovtjobs.in/2026/12/bank-of-baroda-experienced.html) | - | New | 2026-12-30 11:12:28 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-30 11:12:29 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iiser-bhopal-institute-post-doctoral-fellow-ipdf-recruitment-2026-3095009) | - | New | 2026-12-29 15:21:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gudm-water-supply-and-sewerage-expert-recruitment-2026-3094995) | - | New | 2026-12-29 15:21:29 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-sbi-young-professional-i-recruitment-2026-3095005) | - | New | 2026-12-29 15:21:29 UTC |
-| `rojgarresult_latest` | [BPSC Bihar Teacher TRE 4 Exam Date 2027 for 33320 Post](https://rojgarresult.com/bpsc-bihar-teacher-tre-4-0-2026/) | - | Updated (1x) | 2026-12-29 15:21:29 UTC |
-| `rojgarresult_latest` | [BPSC AEDO Online Form 2026 for 935 Post](https://rojgarresult.com/bpsc-aedo-2026/) | - | Updated (3x) | 2026-12-29 15:21:29 UTC |
-| `kvs_announcements` | [केन्द्रीय विद्यालय संगठन – प्रवेश समय-सारिणी 2027-28. नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122991.pdf) | - | New | 2026-12-29 14:26:20 UTC |
-| `rojgarresult_latest` | [SBI Probationary Officers PO Result 2026](https://rojgarresult.com/sbi-po-2026/) | - | New | 2026-12-29 14:26:20 UTC |
-| `rojgarresult_latest` | [UPSC CDS I OTA Final Result 2026](https://rojgarresult.com/upsc-cds-result/) | - | New | 2026-12-29 14:26:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csr-ti-recruitment-2026-project-assistant-3094961) | - | New | 2026-12-29 14:26:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-cmeri-coefm-project-assistant-ii-recruitment-2026-3094993) | - | New | 2026-12-29 14:26:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-kanpur-computer-analyst-recruitment-2026-3094967) | - | New | 2026-12-29 14:26:20 UTC |
