@@ -1,9 +1,12 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-30 15:32:17 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-30 16:26:17 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/luvas-veterinary-and-livestock-development-assistant-recruitment-2026-3095400) | - | New | 2026-12-30 16:26:15 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-recruitment-2026-pharmacist-medical-officer-3095402) | - | New | 2026-12-30 16:26:15 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-technician-it-recruitment-2026-3095404) | - | New | 2026-12-30 16:26:15 UTC |
 | `rojgarresult_latest` | [JIPMER Assistant Professor Online Form 2027](https://rojgarresult.com/jipmer-assistant-professor-2027/) | - | New | 2026-12-30 15:32:15 UTC |
 | `rojgarresult_latest` | [UPSSSC Combined Junior Engineer Electrical Eligibility Result 2026](https://rojgarresult.com/upsssc-junior-engineer-electrical-oct26/) | - | New | 2026-12-30 15:32:15 UTC |
 | `rojgarresult_latest` | [UPSSSC Combined Junior Engineer JE Mechanical Eligibility Result 2026](https://rojgarresult.com/upsssc-combined-junior-engineer-mechanical-24-exam/) | - | New | 2026-12-30 15:32:15 UTC |
@@ -151,6 +154,3 @@ _Last updated: 2026-12-30 15:32:17 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aps-mhow-recruitment-2026-apply-offline-for-ldc-tgt-and-more-posts-3095123) | - | New | 2026-12-30 07:43:20 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mp-anganwadi-recruitment-2026-27-3095131) | - | New | 2026-12-30 07:43:20 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krfb-recruitment-2026-site-supervisor-project-engineer-3095108) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rubber-board-secretary-level-12-recruitment-2026-3095116) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/sjd-kerala-recruitment-2026-apply-offline-for-23-clerk-program-officer-and-more-posts-3095120) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kea-motor-vehicle-inspector-recruitment-2026-apply-online-for-70-posts-3095109) | - | New | 2026-12-30 07:43:20 UTC |
