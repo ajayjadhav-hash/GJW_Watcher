@@ -1,9 +1,17 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-30 16:26:17 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-30 17:18:20 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/lucknow-university-research-assistant-ra-recruitment-2026-3095408) | - | New | 2026-12-30 17:18:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-assistant-registrar-recruitment-2026-3095406) | - | New | 2026-12-30 17:18:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-recruitment-2026-assistant-engineer-3095414) | - | New | 2026-12-30 17:18:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kudumbashree-district-mission-kollam-nrlm-office-recruitment-2026-3095420) | - | New | 2026-12-30 17:18:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/wapcos-recruitment-2026-computer-operator-nontechnical-3095416) | - | New | 2026-12-30 17:18:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpa-sr-accounts-officer-recruitment-2026-3095418) | - | New | 2026-12-30 17:18:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-mining-inspector-recruitment-2026-3095412) | - | New | 2026-12-30 17:18:19 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ossc-recruitment-2026-junior-executive-assistant-3095410) | - | New | 2026-12-30 17:18:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/luvas-veterinary-and-livestock-development-assistant-recruitment-2026-3095400) | - | New | 2026-12-30 16:26:15 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-recruitment-2026-pharmacist-medical-officer-3095402) | - | New | 2026-12-30 16:26:15 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hbch-rc-technician-it-recruitment-2026-3095404) | - | New | 2026-12-30 16:26:15 UTC |
@@ -146,11 +154,3 @@ _Last updated: 2026-12-30 16:26:17 UTC | Showing latest 150 entries._
 | `rojgarresult_latest` | [MP NHM Staff Nurse Admit Card 2026 for 301 Post](https://rojgarresult.com/mp-nhm-staff-nurse-2026/) | - | New | 2026-12-30 07:43:20 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/cmoh-murshidabad-recruitment-2026-apply-online-for-131-pharmacist-medical-officer-and-more-posts-3095111) | - | New | 2026-12-30 07:43:20 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-roorkee-recruitment-2026-project-associate-01-project-associate-02-3095127) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iit-ropar-postdoctoral-fellow-recruitment-2026-apply-online-3095129) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhubaneswar-recruitment-2026-laboratory-technician-3095113) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mpkv-recruitment-2026-field-assistant-lab-assistant-3095099) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vjti-ad-hoc-faculty-recruitment-2026-walkin-3095117) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/davv-visiting-faculty-recruitment-2026-apply-online-3095101) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aps-mhow-recruitment-2026-apply-offline-for-ldc-tgt-and-more-posts-3095123) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mp-anganwadi-recruitment-2026-27-3095131) | - | New | 2026-12-30 07:43:20 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/krfb-recruitment-2026-site-supervisor-project-engineer-3095108) | - | New | 2026-12-30 07:43:20 UTC |
