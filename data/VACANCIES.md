@@ -1,9 +1,10 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-30 23:34:11 UTC | Showing latest 150 entries._
+_Last updated: 2026-12-31 03:54:44 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `rojgarresult_latest` | [UKPSC Assistant Engineer Online Form 2027 for 198 Post](https://rojgarresult.com/ukpsc-assistant-engineer-2027/) | - | New | 2026-12-31 03:54:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/raiganj-university-junior-research-fellow-jrf-recruitment-2026-3095424) | - | New | 2026-12-30 23:34:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-assistant-director-gramodyog-handloom-recruitment-2026-3095430) | - | New | 2026-12-30 23:34:08 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iav-accountant-recruitment-2026-3095426) | - | New | 2026-12-30 23:34:08 UTC |
@@ -153,4 +154,3 @@ _Last updated: 2026-12-30 23:34:11 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-delhi-project-nurse-ii-recruitment-2026-walkin-3095139) | - | New | 2026-12-30 08:40:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mac-du-technical-assistant-media-lab-recruitment-2026-3095144) | - | New | 2026-12-30 08:40:43 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vmmc-safdarjung-hospital-project-technical-staff-1-recruitment-2026-walkin-3095159) | - | New | 2026-12-30 08:40:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/women-and-child-development-department-durg-data-recruitment-2026-3095137) | - | New | 2026-12-30 08:40:43 UTC |
