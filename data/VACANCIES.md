@@ -1,9 +1,15 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2026-12-31 19:21:40 UTC | Showing latest 150 entries._
+_Last updated: 2027-01-01 00:54:18 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `ibps_recruitments` | [APPLY](https://ibpsreg.ibps.in/ibpsvapdec26/) | - | New | 2027-01-01 00:54:17 UTC |
+| `ibps_recruitments` | [VIEW](https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf) | - | New | 2027-01-01 00:54:17 UTC |
+| `ibps_recruitments` | [VIEW](https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf) | - | New | 2027-01-01 00:54:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/district-health-society-tiruvannamalai-recruitment-2027-nursing-3095729) | - | New | 2027-01-01 00:54:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-assistant-director-industrial-health-and-safety-recruitment-2026-3095733) | - | New | 2027-01-01 00:54:17 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hssc-group-c-posts-cet-phase-ii-recruitment-2027-3095731) | - | New | 2027-01-01 00:54:17 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/172627_OCS26_Advt.pdf) | - | New | 2026-12-31 19:21:40 UTC |
 | `opsc_odisha` | [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/172627_OCS26_Syllabus.pdf) | - | New | 2026-12-31 19:21:40 UTC |
 | `rojgarresult_latest` | [Delhi DSSSB Nursing Officer and Various Post Online Form 2027 for 1994 Post](https://rojgarresult.com/delhi-dsssb-nursing-officer-2027/) | - | New | 2026-12-31 19:21:39 UTC |
@@ -148,9 +154,3 @@ _Last updated: 2026-12-31 19:21:40 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rvskvv-recruitment-2026-associate-professor-3095560) | - | New | 2026-12-31 11:54:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nabfid-senior-analyst-recruitment-2026-apply-online-for-19-posts-3095443) | - | New | 2026-12-31 11:54:12 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nabcons-recruitment-2026-finance-accounts-expert-3095463) | - | New | 2026-12-31 11:54:12 UTC |
-| `rojgarresult_latest` | [Assam Rifle Rally Online Form 2026 for 354 Post Re Open](https://rojgarresult.com/assam-rifle-rally-2026/) | - | Updated (1x) | 2026-12-31 11:54:12 UTC |
-| `rojgarresult_latest` | [Allahabad High Court Private Secretary Stage II Admit Card 2026](https://rojgarresult.com/allahabad-high-court-private-secretary-2026/) | - | Updated (3x) | 2026-12-31 11:54:12 UTC |
-| `rojgarresult_latest` | [UKPSC Assistant Engineer Online Form 2027 for 198 Post](https://rojgarresult.com/ukpsc-assistant-engineer-2027/) | - | New | 2026-12-31 03:54:43 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/raiganj-university-junior-research-fellow-jrf-recruitment-2026-3095424) | - | New | 2026-12-30 23:34:08 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/mppsc-assistant-director-gramodyog-handloom-recruitment-2026-3095430) | - | New | 2026-12-30 23:34:08 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/iav-accountant-recruitment-2026-3095426) | - | New | 2026-12-30 23:34:08 UTC |
