@@ -1,9 +1,22 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2027-01-01 16:13:37 UTC | Showing latest 150 entries._
+_Last updated: 2027-01-01 22:20:31 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/vbspu-recruitment-2027-guest-lecturer-3095975) | - | New | 2027-01-01 22:20:30 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-nabi-recruitment-2027-scientist-d-scientist-c-3095969) | - | New | 2027-01-01 22:20:30 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nam-medical-officer-unani-recruitment-2027-3095965) | - | New | 2027-01-01 22:20:30 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-goa-administrative-officer-training-placement-recruitment-2027-3095973) | - | New | 2027-01-01 22:20:30 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/okdiscd-field-investigator-recruitment-2027-3095971) | - | New | 2027-01-01 22:20:30 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/innovsource-technician-cssd-recruitment-2026-3095967) | - | New | 2027-01-01 22:20:30 UTC |
+| `rojgarresult_latest` | [RRB Railway Group D Online Form 2027 for 35600 Post](https://rojgarresult.com/rrb-railway-group-d-2027/) | - | Updated (2x) | 2027-01-01 22:20:30 UTC |
+| `rojgarresult_latest` | [Sahara Refund Portal Registration 2027](https://rojgarresult.com/sahara-refund-portal/) | - | Updated (2x) | 2027-01-01 22:20:30 UTC |
+| `rojgarresult_latest` | [UP CM Kamal Yojna Registration 2027 Online Form](https://rojgarresult.com/up-cm-kamal-yojana/) | - | Updated (3x) | 2027-01-01 22:20:30 UTC |
+| `rojgarresult_latest` | [UP Police Constable Online Form 2027 for 2954 Post](https://rojgarresult.com/up-police-constable-2026/) | - | Updated (1x) | 2027-01-01 22:20:30 UTC |
+| `rojgarresult_latest` | [IIIT Lucknow Various Post Recruitment 2027](https://rojgarresult.com/iiit-lucknow-teaching-non-teaching-2026/) | - | Updated (3x) | 2027-01-01 22:20:30 UTC |
+| `rojgarresult_latest` | [UKSSSC SI Sub Inspector Online Form 2027](https://rojgarresult.com/uksssc-si-2026/) | - | Updated (1x) | 2027-01-01 22:20:30 UTC |
+| `rojgarresult_latest` | [Railway RRB NTPC Under Graduate 10+2 Admit Card 2026](https://rojgarresult.com/railway-rrb-ntpc-under-graduate-2026/) | - | Updated (4x) | 2027-01-01 22:20:30 UTC |
 | `icmr_jobs` | [Expression of Interest (EoI) for DHR/ICMR Health Innovation Immersion Programme for Medical Innovations Patent Mitra/ MedTech Mitra Start-ups, Supported by Stanford Biodesign, USA](https://www.icmr.gov.in/icmrobject/uploads/Call/1798810019_eoi_dhr-icmrhealthinnovationimmersionprogramme_01-01-2027.pdf) | - | New | 2027-01-01 16:13:36 UTC |
 | `rbi_opportunities` | [Lateral Recruitment of Chief Technology Officer (CTO), Chief Artificial Intelligence Officer (CAIO), Chief FinTech Officer (CFTO) and Chief Information Security Officer (CISO) on a Full-time Contract Basis](https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5275) | - | New | 2027-01-01 16:13:36 UTC |
 | `sbi_careers` | [BIODATA](https://sbi.co.in/documents/77530/57941334/01012027_BIODATA_SPL+DRIVE_2026_27_16.pdf/c730834a-d0b5-ad68-77de-e95c4729ddb4?t=1798791898530) | - | New | 2027-01-01 16:13:36 UTC |
@@ -141,16 +154,3 @@ _Last updated: 2027-01-01 16:13:37 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-nirwoh-project-technical-support-iii-recruitment-2027-3095785) | - | New | 2027-01-01 07:51:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/kau-recruitment-2026-assistant-professor-3095743) | - | New | 2027-01-01 07:51:19 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/esic-mch-asramam-recruitment-2026-professor-assistant-professor-3095757) | - | New | 2027-01-01 07:51:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/csir-nidsa-recruitment-2026-project-assistant-project-associate-3095745) | - | New | 2027-01-01 07:51:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/j-k-health-medical-education-department-principal-recruitment-2026-3095769) | - | New | 2027-01-01 07:51:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/dhs-goa-recruitment-2027-multi-purpose-health-worker-anm-3095749) | - | New | 2027-01-01 07:51:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/goa-ayush-recruitment-2027-accountant-medical-superintendent-3095755) | - | New | 2027-01-01 07:51:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-raipur-field-worker-recruitment-2027-3095775) | - | New | 2027-01-01 07:51:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icar-iari-assam-young-professional-i-recruitment-2026-3095751) | - | New | 2027-01-01 07:51:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ibps-recruitment-2027-professor-3095735) | - | New | 2027-01-01 07:51:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/ibps-recruitment-2027-executive-secretary-to-director-3095737) | - | New | 2027-01-01 07:51:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rbi-liaison-officer-recruitment-2027-3095753) | - | New | 2027-01-01 07:51:19 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nabcons-gis-expert-recruitment-2026-3095777) | - | New | 2027-01-01 07:51:19 UTC |
-| `ibps_recruitments` | [APPLY](https://ibpsreg.ibps.in/ibpsvapdec26/) | - | New | 2027-01-01 00:54:17 UTC |
-| `ibps_recruitments` | [VIEW](https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf) | - | New | 2027-01-01 00:54:17 UTC |
-| `ibps_recruitments` | [VIEW](https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf) | - | New | 2027-01-01 00:54:17 UTC |
