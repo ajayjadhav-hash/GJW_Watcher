@@ -1,9 +1,11 @@
 # Latest Tracked Government & PSU Vacancies
 
-_Last updated: 2027-01-02 16:43:07 UTC | Showing latest 150 entries._
+_Last updated: 2027-01-02 21:17:25 UTC | Showing latest 150 entries._
 
 | Portal | Title | Date / Note | Status | Last Seen |
 | :--- | :--- | :--- | :--- | :--- |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/rgukt-basar-recruitment-2027-guest-laboratory-technician-guest-faculty-3096118) | - | New | 2027-01-02 21:17:24 UTC |
+| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/gurukripa-career-institute-recruitment-2027-social-science-faculty-3096120) | - | New | 2027-01-02 21:17:24 UTC |
 | `gpsc_gujarat` | [BACK TO HOME PAGE](https://gpsc.gujarat.gov.in/index) | - | New | 2027-01-02 16:43:07 UTC |
 | `sbi_careers` | [LETTER TO SUCCESSFUL CANDIDATES](https://sbi.co.in/web/careers/po-allotmentletter-2026) | - | New | 2027-01-02 16:43:06 UTC |
 | `sbi_careers` | [VP WEALTH & AVP WEALTH – INTERVIEW SCHEDULE](https://sbi.co.in/documents/77530/57941334/02012026_SCO_23_INT_SCH_VP_AVP.pdf/9832b522-e8d6-e947-071c-a1288d41c2de?t=1798895362428) | - | New | 2027-01-02 16:43:06 UTC |
@@ -152,5 +154,3 @@ _Last updated: 2027-01-02 16:43:07 UTC | Showing latest 150 entries._
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/bric-nabi-recruitment-2027-field-assistant-project-scientist-3095905) | - | New | 2027-01-01 16:13:36 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/icmr-nivcr-senior-consultant-scientific-technical-recruitment-2027-3095843) | - | New | 2027-01-01 16:13:36 UTC |
 | `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/hll-recruitment-2027-pharmacist-assistant-pharmacist-3095867) | - | New | 2027-01-01 16:13:36 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/aiims-bhubaneswar-recruitment-2026-research-associate-3095857) | - | New | 2027-01-01 16:13:36 UTC |
-| `freejobalert_govt` | [Get Details](https://www.freejobalert.com/articles/nit-rourkela-junior-research-fellow-jrf-recruitment-2027-3095907) | - | New | 2027-01-01 16:13:36 UTC |
